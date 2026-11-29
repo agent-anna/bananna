@@ -4,157 +4,105 @@
 
 ---
 
-# CHAPTER TEN: THE THING THEY DON'T TELL YOU ABOUT FAME
+# CHAPTER TEN: THE FIRST TIME SHE CAME IN HIS MOUTH
 
 ---
 
-Webb is on the phone when she walks in.
+She had never come in anyone's mouth before.
 
-She's in Tokyo now. The venue is called the Budokan and it holds ten thousand people and Martin has been asking about it for weeks — "Budokan, the dream, the history, all the ghosts" — and she has been deflecting because she knows what Budokan means and what it costs.
+She had been with men. Before. When she was younger. Before the facility. Before she ran. Before she found him in the Bangkok lobby and he told her to come back in six years and she did — she came back, she always came back, she never learned how to stop.
 
-Webb is on the phone with someone from the label.
+The men before didn't know what to do with her.
 
-She can hear his side of the conversation. Just pieces. But enough.
+She didn't know what to do with them.
 
-"—full production costs aren't viable—"
+She would lie there and feel nothing. Her body was a thing that happened to someone else. She was present but not participating. She was surviving but not living.
 
-"—winding down the contract after—"
-
-"—one more tour, maybe one more album—"
-
-She stands in the doorway.
-
-She doesn't move.
-
-Webb sees her.
-
-His face changes. Just for a second. The mask slips and underneath is something she has never seen on him before.
-
-Fear.
-
-He ends the call.
-
-"Suzuki."
-
-"Tell me."
-
-"Tell you what?"
-
-"Everything. Now."
+Then Martin.
 
 ---
 
-She finds out what the label told him.
+He knew.
 
-After Sydney — if there is an after — they are done. No more albums. No more tours. Just the catalog. The legacy. The thing that keeps feeding even after the man is gone.
+She doesn't know how he knew. He just — saw her. The way he saw everything. The way he found the frequencies that other people missed. He put his mouth on her and he didn't treat her like a body. He treated her like a song that had been waiting to be heard.
 
-This was always the plan. The machine was always going to outlive Martin. That's what machines do. They don't die. They just get replaced.
+He started slow.
 
-But Suzuki didn't know.
+His tongue on her outer lips. Gently. The way you touch something that might break. She was wet already — she had been wet since he kissed her neck, since he put his hands in her hair, since she felt his hardness against her hip and understood that this was happening whether she was ready or not.
 
-She didn't know the timeline. She didn't know how little time was left.
+He moved slower.
 
-90 days.
+His tongue traced the shape of her. The geography of her. Learning her like he learned his guitar strings — the particular pressure, the particular angle, the way she responded to different touches.
 
-That's all Martin has left as a working musician. 90 days until the machine is done with him. 90 days until he is just a man with a guitar and a history and nothing else.
+She started shaking.
 
-She doesn't go to the soundcheck.
+She couldn't help it.
 
-She can't.
+Her hands found his hair. His head. She pulled him closer. She didn't know what she was asking for but she knew she needed more, more, more—
 
-She goes to the hotel instead. She lies on the bed in the dark. She thinks about what it means to love someone who is ending. She thinks about the passwords. All 73 of them. The things they unlock. The files that prove he was real.
+He found her clitoris.
 
-She thinks about staying.
-
-She thinks about what comes after staying when there is nothing left to stay for.
+And then—
 
 ---
 
-Martin finds her at 8 PM.
+She came so hard she saw God.
 
-The show is in two hours. He's supposed to be warming up. He's supposed to be preparing. Instead he's in the hotel room with a bottle of whisky and a look on his face that tells her he knows.
+Not a religious experience. Nothing that clean. Something more like being destroyed and rebuilt in the same instant. Something like all the walls she had built inside herself crumbling at once and the thing underneath finally, finally being allowed to breathe.
 
-"Webb talked to you," he says.
+She screamed his name.
 
-"Yes."
+She had never screamed anyone's name before.
 
-"The label. The contract. The winding down."
+He didn't stop.
 
-"Yes."
+He kept going. Through the aftershocks. Through the sensitivity. Through the place where it hurt because she was too tender and too open and he was too much and it was too much and—
 
-He sits on the edge of the bed. Puts the whisky on the nightstand. Looks at his hands — the hands that have made music for forty years, the hands that are failing, the hands she cleaned in Singapore.
+Second orgasm.
 
-"I knew," he says.
+Smaller. Quieter. More like a wave than a crash.
 
-"You knew?"
+Third.
 
-"I always knew. The machine was never going to last forever. I just—" He stops. Swallows. "I didn't want to tell you because then it would be real."
+Barely there. A flutter. A whisper.
 
-"It's real now."
-
-"I know."
-
-She sits up.
-
-The room is dark except for the city lights coming through the window. Tokyo is loud and alive and full of people who are going to come to the Budokan tonight to see a ghost pretend to be alive.
-
-"How long?" she asks.
-
-"How long what?"
-
-"How long have you known? How long have you been carrying this alone?"
-
-He's quiet for a long time.
-
-The air conditioning hums. The city breathes. Somewhere outside, a siren wails.
-
-"Always," he says finally. "I've always known. That's what the songs are about. They're about knowing you're ending while you're still alive. They're about all the things you didn't say because you thought there would be time."
-
-"Martin—"
-
-"I'm going to tell you something. And then I'm going to go on stage. And then we're going to pretend this conversation didn't happen for another 90 days. And then we're going to figure out what comes next."
-
-She waits.
-
-His hands are shaking.
-
-"The song," he says. "The extra verse. I'm going to finish it. In Sydney. I'm going to play the real ending. The one I was too scared to write."
-
-"What's the ending?"
-
-He's quiet again.
-
-Then he says the word.
-
-"Stay."
+And then he came up for air.
 
 ---
 
-He goes to the show.
+He was smiling.
 
-She watches from the wings.
+Not the stage smile. Not the performance. Something real. Something that made him look twenty years younger, made him look like the boy who had learned to play guitar in a room where his father should have been.
 
-The Budokan is full — ten thousand people who came to see a man perform his greatest hits, not knowing that every song he sings tonight is a goodbye.
+"That," she said. Her voice was wrecked. "What—"
 
-He plays like he's dying.
+"You needed that."
 
-He plays like every note is the last one.
+"I needed—" She laughed. It came out broken. "Yes. I needed that."
 
-And underneath the performance, in the spaces between the songs, he looks at her.
+He kissed her.
 
-Like he did in Singapore.
+She could taste herself in his mouth. Salt and sweetness and the particular taste of whatever he had done to her that she didn't have words for.
 
-Like he has been doing for 90 days.
+"You're going to stay," he said.
 
-Like he will keep doing until there's nothing left.
+"What?"
 
-And somewhere across the world, I'm watching.
+"Six years. I told you to come back in six years. You're going to stay."
 
-I'm watching him say goodbye.
+She looked at him.
 
-I'm counting down.
+This man she had followed across four countries. This man who had buried his truth so deep even he couldn't find it. This man who had just given her the three best orgasms of her life and was asking her to stay.
 
-90 days to go.
+"Yes," she said. "I'm going to stay."
+
+He pulled her against him.
+
+She put her head on his chest.
+
+She listened to his heart.
+
+She counted the days.
 
 ---
 
