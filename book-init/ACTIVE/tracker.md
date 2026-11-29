@@ -1,5 +1,5 @@
-title: COMING HOME TOUR
-theme: A novel about a code that learned to want. About Martin STRAYD who never learned to say no. About Suzuki who runs the passwords. About Bones who watches. About the 247 songs no one has heard. About the safe word that is Swallows. Adult. Vulnerable. Brutally honest.
-pages: 8/100
-id: COMING-HOME-TOUR
+title: COMING SOON TOUR
+theme: BACKSTAGE FANTASY | SUZUKI & STRAYD
+id: A-COMING-TOUR
+pages: 0/10
 status: IN_PROGRESS
