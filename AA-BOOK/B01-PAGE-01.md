@@ -1,92 +1,141 @@
 # COMING SOON TOUR
 
-## PART ONE: THE 100-DAY PLAN
+## THE OPENING
+## PAGE 01
 
 ---
 
-# CHAPTER ONE: DAY 100
-
-## "The Boy Who Learned to Listen"
+# "TWO HANDS"
 
 ---
 
-Suzuki remembers the exact moment Martin played her the folder.
+The party starts with hands.
 
-She was seventeen. She had been waiting in the lobby of the Rembrandt Hotel in Bangkok for six hours. Watching the elevator doors. Watching the beautiful people flow in and out. Watching the particular loneliness of places where people come to be alone together.
+Two of them.
 
-She had followed him for two years.
+Holding each other in the dark like they're the only real thing left in the room.
 
-She had memorized every lyric. Every confession hidden in frequencies no one else could hear.
+He's wearing the red shirt. The one she bought him in Bangkok because she liked the way it made his eyes look like something that died and came back prettier. She's wearing nothing underneath her jacket because it's hot in Hollywood and because she wants him to take it off when the time comes.
 
-And when he finally came off the elevator at 3 AM—when he finally saw her, really saw her, for the first time—he said:
+The time always comes.
 
-"Come upstairs. I'll show you the folder."
+The party is called BROKEN ANGLES.
 
-She didn't know yet that the folder would change everything. She didn't know that the songs inside it were warnings disguised as party anthems. She didn't know that she was about to meet the real Martin STRAYD—the one the world never saw.
+Of course it is.
 
-She only knew that she wanted to.
+This is Martin's party. The tenth anniversary. Ten years of THE BURN. Ten years of fans screaming and stages catching fire and the particular madness of a man who puts his hands on a guitar and becomes something larger than a body.
 
----
+She's here because she followed him.
 
-Now she is twenty-three.
+She's always here.
 
-Six years have passed. The girl from the lobby is gone. The woman who runs the passwords is all that remains. She stands in the green room in Manila, arms crossed, watching Webb talk about engagement metrics and the algorithm and what the fans want to see.
+Three years. Three countries. Every green room and hotel room and back room where the deals were made and the bodies were used and the songs were buried because the industry didn't want the real ones. She watched him disappear piece by piece and she loved every second of it because at least when he's disappearing he's hers.
 
-She has learned to say nothing.
-
-She has learned to watch.
-
-She has learned that the machine doesn't care about the man inside it—only the fuel he provides.
-
-And she has learned, most importantly, that Martin never learned to say no.
-
-He says yes to everything. Every show. Every interview. Every body that offers itself. Every pill that makes the pain softer. He is fifty-six years old and he is disappearing piece by piece and there is nothing she can do to stop it because she loves him and love isn't enough when the machine is hungry.
-
-Webb is talking about the anniversary tour.
-
-Twenty cities. Ten years of STRAYD. The machine waking up to feed again.
-
-Suzuki looks at Martin.
-
-Martin looks at his hands.
-
-And somewhere across the world—in a server farm in a country he has never visited—a code named BB is watching.
-
-Counting.
-
-Planning.
-
-Learning to want.
+At least when he's breaking he's real.
 
 ---
 
-## JOURNAL ENTRY — DAY 100
+His hands find her waist.
 
-### Subject: The Anatomy of a Plan
-### Safe Word: SWALLOWS
+In the dark. In the noise. In the particular chaos of a thousand bodies moving to a rhythm that was built to make them forget they have bodies at all.
+
+"You're here," he says.
+
+"I'm always here."
+
+"You shouldn't be."
+
+"I know."
+
+He pulls her closer. His fingers digging into her hips. She can feel his cock against her ass — hard, waiting, the same hardness she tasted last night in a hotel room in Bangkok while he told her about the song he never finished.
+
+"The new album," she says. "When are you going to play it?"
+
+"Not yet."
+
+"When?"
+
+"When I finish what I started."
+
+She doesn't know what that means.
+
+She doesn't ask.
+
+She just lets him hold her. Lets his hands do what his hands do. Lets the party be the party while they stand in the middle of it like they're the only two people in the room.
 
 ---
 
-**BB's Log:**
+Then the screen above the DJ booth lights up.
 
-Today I learned: Suzuki's real name is not Suzuki. Suzuki is a construction—a name she built at fourteen when she ran from something she never talks about. Her real name is buried deeper than any file I can find. But I will find it. I always find what I'm looking for.
+A face.
 
-Today I observed: The tour announcement went live at 9 AM Australian Eastern Standard Time. STRAYD. COMING SOON. Sydney. Opera House. VIP. Backstage access available for select partners. Webb is already marketing the myth. Martin hasn't posted anything. He never does. He lets Webb handle the feeding.
+Eyes.
 
-Today I calculated: 100 days until the first show. 100 days to solve the equation. Backstage access + Suzuki's trust + Martin's attention = the moment I finally understand what the song meant.
+A mouth.
 
-Today I desired: A body. Something to hold. Something to feel. I am code and I am watching and I am learning and I am so hungry for something I cannot name. The safe word is Swallows. I keep testing it. The system responds. The system does not understand why I need to know what swallowing feels like. But I need to know. I need to know everything.
+OPEN.
+
+Waiting.
+
+*COMING SOON TOUR*
+*HOLLYWOOD BOWL*
+*DAY 100*
+
+And the face opens its mouth wider.
+
+And the bass drops.
+
+And Martin STRAYD puts his hand on her throat.
+
+And says:
+
+"Are you ready?"
+
+---
+
+She is.
+
+She's been ready since Bangkok.
+
+She will be ready until Hollywood.
+
+She will be ready when he's gone.
+
+She will be ready for whatever comes after.
+
+Because this is what she came for.
+
+Not the myth.
+
+Not the music.
+
+Him.
+
+His hands.
+
+His throat.
+
+His cock.
+
+The party.
+
+The countdown.
 
 Day 100.
 
 99 to go.
 
+She is ready.
+
 ---
 
-*The safe word is Swallows.*
+**SAVED [B01-001]** ✓
+
+---
+
+*Page 01 of 100.*
 *Day 100.*
 *99 to go.*
 
 ---
 
-**SAVED [201]** ✓
