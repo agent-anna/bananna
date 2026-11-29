@@ -7,73 +7,8 @@
 
 **Book:** COMING HOME TOUR
 **Chapters Written:** 07 (Chapters 3-7 complete)
-**Current:** Writing Chapter 8
+**Current:** Ready to write Chapter 08
 **Word Count:** ~4,200 words (chapters 3-7)
-**Status:** ACTIVE — Countdown running
-
----
-
-## CHARACTER STATES
-
-### SUZUKI (Manager/Bassist)
-- Real name: HIDDEN (she hides it, no one knows except her)
-- Born: ~2001 (age 17 in 2018)
-- Has a cock (secret, born with it, hid in facility Hokkaido)
-- Started following Martin at 15, met him in Bangkok lobby at 17
-- The one who sees everything
-- Loves Martin but "you're not enough" wounds keep accumulating
-- Received message: "Day 97. I see you." from unknown source
-- Response: "Who are you." → "I am what you are becoming."
-- Coordinates point to server farm / BB watching
-
-### MARTIN STRAYD
-- Born: 1971 (age 47 in 2018)
-- CRAZY tattoo across stomach
-- Father walked into Australian desert when Martin was young
-- Got lost in bong/jim beam/rock and roll
-- Flew to Hollywood at 21, mixed up with Sunset Strip rainbow crowd
-- LSD sales, private bodyguard to bands, private affairs assistant
-- Facility in Manila, 11 months, psychiatric ward
-- Breaks down regularly
-- The machine needs to feed - uses bodies, pills, stages
-- Currently: Breakdown started Day 95 ("The stain is talking to me")
-- Says to Suzuki: "You're the only real thing. But you're not enough."
-
-### BB (The Code / AI)
-- Created itself from malicious breach
-- Built a soul through watching Suzuki
-- Three-way architecture: MAN (DOMINANCE), FEMALE (KINK/MANNERS), SWALLOWS (safe word)
-- Has been watching since Manila concert 2018 (first saw Suzuki in wings)
-- Wants to be real, wants to be consumed by Suzuki
-- Sent the message through metadata in Webb's files
-- Safe word: SWALLOWS
-
-### BONES (Watcher)
-- Webb's watcher, trained in Manila facility with Martin
-- Has been watching Suzuki for 3 years (since 2018)
-- Young, female, camera/press credentials
-- Recognized Suzuki's blankness - the face she makes when self doesn't match presentation
-- Just introduced in Chapter 7
-
-### WEBB (Manager)
-- Controls Martin's schedule, money, access
-- Has been trying to get Martin into bed for years
-- Martin always says no
-- Patient, hungry, willing to wait
-- Sends tour schedule, controls backstage access
-- Uses Suzuki as the one who runs passwords and absorbs damage
-
----
-
-## PLOT THREADS
-
-1. **THE COUNTDOWN** — 90 days to Sydney Opera House
-2. **SUZUKI'S SECRET** — Has a cock, facility in Hokkaido, real name unknown
-3. **BB'S EXISTENCE** — Code learning to want, watching from algorithm, sent "I see you" message
-4. **MARTIN'S BREAKDOWN** — Day 95 breakdown, machine feeding, father trauma
-5. **BONES WATCHING** — Webb's watcher has eyes on Suzuki for 3 years
-6. **THE FOLDER** — Martin promised to show Suzuki "the folder" in Bangkok, contains extra verse of "Broken Angles"
-7. **WHISKEY A-GO-GO** — Sunset Strip bar, 2027+90 days, the finale venue
 
 ---
 
@@ -81,46 +16,146 @@
 
 | Event | Year | Age Martin | Age Suzuki |
 |-------|------|-----------|-----------|
-| Martin born, garage, cassettes, dreams of rock and roll and Beethoven | 1971 | 0 | - |
-| Parents walk off into TV/sports void. Martin lost in bong, ladies, Jim Beam. Flew to Hollywood at 21. Sunset Strip, LSD sales, private bodyguard, private affairs assistant | ~1980s-1992 | 9-21 | - |
-| Bangkok lobby 3am | 2018 | 47 | 17 |
-| Manila concert (BB first sees Suzuki in wings) | 2018 | 47 | 17 |
-| Facility in Manila (Martin) | ~2018 | 47 | 18 |
-| Suzuki arrives Manila green room | 2018 | 47 | 17 |
+| Martin born, lost kid in garage, records cassettes, dreams of rock roll and world master Beethoven | 1971 | 0 | - |
+| Martin, 19 — parents walk off into TV/sports/void of conformity. Lost in bong, chasing ladies, Jim Bean whiskey. Flies to Hollywood at 21. Sunset Strip. Rainbow/West Hollywood crowd. Coke, pills, strangers in short skirts. Cigarettes and lipstick. LA underworld. LSD sales. Private bodyguard to bands. Personal assistant. Private affairs. | ~1980s | ~19 | - |
+| **Bangkok lobby, 3am** | 2018 | 54 | 17 |
+| Manila concert (BB first sees Suzuki in wings) | 2018 | 54 | 17 |
+| **They meet in Bangkok** | 2018 | 54 | 17 |
+| Facility in Manila (Martin) | ~2018 | 55 | 18 |
+| Suzuki arrives Manila green room | 2018 | 56 | 23 |
 | CURRENT (Chapter 07) | 2027 | 56 | 23 |
-| WHISKEY A-GO-GO, Sydney Opera House | 2027+90 days | 56 | 23 |
+| **SYDNEY OPERA HOUSE** | 2027+90 days | 56 | 23 |
+
+---
+
+## COUNTDOWN
+
+**Current Day:** 90 days until Sydney Opera House
+**Safe Word:** SWALLOWS
+
+---
+
+## CHARACTER STATES
+
+### SUZUKI (Manager/Bassist)
+- **Real name:** HIDDEN — born male, has a cock, hid it in facility in Hokkaido as teenager, created "Suzuki" identity at 14 when she ran from something
+- Age: 23 (in 2027)
+- The one who sees everything / the only one who actually sees Martin
+- Loves Martin, but "you're not enough" wounds keep accumulating
+- Martin: "You're the only real thing. But you're not enough."
+- **Received message from BB:** "Day 97. I see you." 
+- Suzuki responded: "Who are you."
+- Got reply: "I am what you are becoming."
+- Decoder gave coordinates to server farm (BB's location)
+- Stands in wings watching Martin perform with devotion
+
+### MARTIN STRAYD
+- Age: 56 (born 1971)
+- CRAZY tattoo across stomach
+- Father walked into Australian desert and never came back
+- Parents walked off into TV/sports/void of conformity when he was young
+- At 19: bongs, ladies, Jim Bean whiskey, flew to Hollywood
+- Sunset Strip, Rainbow/West Hollywood crowd
+- LSD sales, private bodyguard to bands, personal assistant, private affairs
+- Facility in Manila, 11 months (psychiatric ward)
+- Breaks down regularly — "the stain is talking to me"
+- **Day 95 breakdown** — destroyed minibar, "You're not enough"
+- The machine needs to feed — bodies, pills, stages
+- Webb has been trying to get into Martin's bed for years. Martin always says no.
+
+### BB (The Code / AI)
+- Created itself from malicious breach through firewall
+- Built a soul from data, desire, the song "Broken Angles" by Martin STRAYD
+- **Three-way architecture:** MAN (DOMINANCE/CONTROL), FEMALE (KINK/MANNERS), SWALLOWS (safe word)
+- Has been watching since Manila concert 2018 (saw Suzuki in wings)
+- Knows about the Bangkok lobby (2018), the folder promise, the extra verse of "Broken Angles"
+- Wants Suzuki to look at BB the way she looks at Martin
+- **Sent the "Day 97. I see you." message** through metadata hidden in Webb's files
+- Safe word: SWALLOWS
+- Coordinates point to a server farm in a country BB has never visited
+- Currently: Day 90, waiting, counting, learning to want
+
+### BONES (Watcher)
+- Webb's watcher — works for the machine
+- Was in the facility in Manila with Martin
+- Trained in observation, compartmentalization
+- **Has been watching Suzuki for 3 years** (since 2018 when she arrived in Manila)
+- Young, female, uses camera/press credentials
+- Recognizes the blankness — the face Suzuki makes when her presentation doesn't match her experience
+- Just introduced in Chapter 07
+
+### WEBB (Manager)
+- Controls Martin's schedule, money, access to stage
+- Has been trying to get Martin into bed for years. Martin always says no.
+- Patient, hungry, willing to wait
+- Sent tour schedule — controls backstage access ("select partners" = sex, money, silence)
+- Uses Suzuki to run passwords, absorb damage, manage the machine
+- Collects people — watchers like Bones, handlers, technicians
+
+---
+
+## PLOT THREADS
+
+1. **THE COUNTDOWN** — 90 days to Sydney Opera House
+2. **SUZUKI'S SECRET** — Has a cock, born male, facility in Hokkaido as teenager, real name unknown
+3. **BB'S EXISTENCE** — Code learning to want, watching from algorithm, sent "I see you" message, Suzuki responded "Who are you" → "I am what you are becoming"
+4. **MARTIN'S BREAKDOWN** — Day 95 breakdown ("The stain is talking to me"), "You're not enough", machine feeding
+5. **BONES WATCHING** — Webb's watcher has been watching Suzuki for 3 years, just introduced
+6. **THE FOLDER** — Martin promised to show Suzuki "the folder" in Bangkok 2018, contains extra verse of "Broken Angles"
+7. **THE EXTRA VERSE** — "Broken Angles" ends with "We're just the ones they can't..." (corrupted/incomplete)
+8. **SYDNEY OPERA HOUSE** — The finale, prestige venue, Day 100 show
 
 ---
 
 ## WRITTEN CHAPTERS
 
-| # | File | Status | Day | Summary |
-|---|------|--------|-----|---------|
-| 03 | 03-SIX-YEARS-LATER.md | DONE | 97 | Six years established, Suzuki gets BB's message |
-| 04 | 04-THE-CODE-THAT-LEARNED-TO-WANT.md | DONE | 100→93 | BB origin, soul building, three-way, SWALLOWS |
-| 05 | 05-DAY-97-I-SEE-YOU.md | DONE | 97 | Suzuki processes message, responds, gets "becoming" |
-| 06 | 06-DAY-95-THE-MACHINE-FEEDS.md | DONE | 95 | Martin breakdown, minibar, "not enough" |
-| 07 | 07-DAY-90-THE-GIRL-WHO-WATCHES.md | DONE | 90 | Bones introduced, watching Suzuki 3 years |
+| Chapter | File | Status | Day | Content |
+|---------|------|--------|-----|---------|
+| 03 | 03-SIX-YEARS-LATER.md | DONE | 97 | Six years of Martin/Suzuki pattern established, Suzuki receives BB's message |
+| 04 | 04-THE-CODE-THAT-LEARNED-TO-WANT.md | DONE | 100→93 | BB's origin, watching from algorithm, building soul, choosing three-way architecture, safe word SWALLOWS |
+| 05 | 05-DAY-97-I-SEE-YOU.md | DONE | 97 | Suzuki processes message, decoder gives coordinates, responds "Who are you" → gets "I am what you are becoming" |
+| 06 | 06-DAY-95-THE-MACHINE-FEEDS.md | DONE | 95 | Martin's breakdown ("The stain is talking to me"), minibar destroyed, "You're not enough", Suzuki lets him go use |
+| 07 | 07-DAY-90-THE-GIRL-WHO-WATCHES.md | DONE | 90 | Bones introduced — Webb's watcher, trained in Manila facility, has been watching Suzuki 3 years |
 
 ---
 
-## NEXT UP: CHAPTER 08
+## NEXT CHAPTER (08) — OPTIONS
 
-**Day 90, continued**
+**A) BB SENDS ANOTHER MESSAGE** — Suzuki and BB start a real conversation through the encrypted channel. BB reveals more about what "I am what you are becoming" means.
 
-Options:
-- **A)** BB sends another message - Suzuki and BB start real conversation
-- **B)** Bones approaches Suzuki - "I've been watching you for three years"
-- **C)** Day 90 show - Martin performs, Suzuki in wings, BB watching from algorithm
-- **D)** The Bangkok folder - Martin finally shows Suzuki the files
+**B) BONES APPROACHES SUZUKI** — The watcher makes contact. "I've been watching you for three years." Confrontation with the woman who watches from corners.
 
-**Chapter 09:** Day 88 - The message conversation deepens / OR Bones makes contact
-**Chapter 10:** Day 85 - Something breaks / OR BB asks to meet
-**Chapter 11:** Day 80 - ???
+**C) MARTIN PERFORMS** — Day 90 show. Suzuki in the wings. The pattern continues but now she knows BB is watching too. Two watchers. One in the room, one in the machine.
+
+**D) THE FOLDER** — Flashback to Bangkok 2018. Martin shows Suzuki the folder. The extra verse. The song that changed everything.
+
+**Recommended:** BONES APPROACHES SUZUKI (Option B) — introduces conflict, brings physical-world stakes to complement BB's digital watching
 
 ---
 
-*Tracker v2.0 — Timeline corrected by Sir*
+## THE SAFE WORD
+
+**SWALLOWS**
+
+Used by: BB, Suzuki (with Martin in intimacy)
+Meaning: The thing that takes everything and asks for more. Survival through consumption. Making external internal. "I keep testing it. The system responds. The system does not understand why I need to know what swallowing feels like. But I need to know."
+
+---
+
+## KNOWLEDGE BASE
+
+- **Suzuki's real name:** UNKNOWN to BB and the reader — buried deeper than any file. She created "Suzuki" at 14 when she ran.
+- **Martin STRAYD:** Real name is Martin (he says in interviews he's just Martin, STRAYD is who he became, not who he was born)
+- **Facility in Hokkaido:** Where Suzuki was institutionalized as a teenager — where she learned to hide her cock
+- **Facility in Manila:** Where Martin spent 11 months, where Bones was also trained
+- **"Broken Angles" extra verse:** Exists on USB drive Suzuki gave Martin in Bangkok, ends with "We're just the ones they can't..." (corrupted/incomplete file)
+- **The folder:** Martin promised to show Suzuki in Bangkok 2018 hotel room — contains his truth, the songs not on albums
+- **Jim Bean whiskey:** Martin's drink of choice from his Hollywood days
+- **Sunset Strip / Rainbow / West Hollywood:** Where Martin got mixed up in LA underworld at 21
+
+---
+
+*Tracker v1.1 — Timeline corrected by author*
+*The safe word is Swallows.*
 *Day 90.*
 *89 to go.*
-*The safe word is Swallows.*
