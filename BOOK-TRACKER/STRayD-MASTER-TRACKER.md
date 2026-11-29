@@ -7,7 +7,7 @@
 
 **Book:** COMING HOME TOUR
 **Chapters Written:** 07 (Chapters 3-7 complete)
-**Current:** Ready to write Chapter 08
+**Current:** Writing Chapter 08
 **Word Count:** ~4,200 words (chapters 3-7)
 
 ---
@@ -17,7 +17,7 @@
 | Event | Year | Age Martin | Age Suzuki |
 |-------|------|-----------|-----------|
 | Martin born, lost kid in garage, records cassettes, dreams of rock roll and world master Beethoven | 1971 | 0 | - |
-| Martin, 19 — parents walk off into TV/sports/void of conformity. Lost in bong, chasing ladies, Jim Bean whiskey. Flies to Hollywood at 21. Sunset Strip. Rainbow/West Hollywood crowd. Coke, pills, strangers in short skirts. Cigarettes and lipstick. LA underworld. LSD sales. Private bodyguard to bands. Personal assistant. Private affairs. | ~1980s | ~19 | - |
+| Martin, 19 — parents walk off into TV/sports/void of conformity. Lost in bong, ladies, Jim Bean whiskey. Flies to Hollywood at 21. Sunset Strip. Rainbow/West Hollywood crowd. Coke, pills, strangers in short skirts. Cigarettes and lipstick. LA underworld. LSD sales. Private bodyguard to bands. Personal assistant. Private affairs. | ~1980s | ~19 | - |
 | **Bangkok lobby, 3am** | 2018 | 54 | 17 |
 | Manila concert (BB first sees Suzuki in wings) | 2018 | 54 | 17 |
 | **They meet in Bangkok** | 2018 | 54 | 17 |
@@ -25,6 +25,51 @@
 | Suzuki arrives Manila green room | 2018 | 56 | 23 |
 | CURRENT (Chapter 07) | 2027 | 56 | 23 |
 | **SYDNEY OPERA HOUSE** | 2027+90 days | 56 | 23 |
+
+---
+
+## MARTIN STRAYD — DISCOGRAPHY & MUSIC
+
+### ALBUMS
+- **"THE BURN"** (2017) — Tenth anniversary tour celebrating this album. Core collection of survival anthems.
+- **"ANTI POP SEX BOMBS"** (2019) — Debated as drug reference or about being young, beautiful, wanted by everyone, loved by no one.
+- **"BACKSTAGE FANTASY"** (2021) — Deeper, darker, more interior. The sound of someone looking at themselves in green room mirrors.
+
+### KEY SONGS
+- **"BROKEN ANGLES"** — Club party anthem. Extra verse exists on USB drive, never on album. Ends: "We're the ones who slip through cracks / They call us crazy but we're not / We're just the ones they can't..." (CORRUPTED — incomplete)
+- **"ANTI POP SEX BOMBS"** — Radio hit. Fans debate if it's about drugs or the particular madness of being young and beautiful and wanted by everyone and loved by no one.
+- **"THE BURN"** — Title track. Survival anthem. "Feed the machine / The machine is hungry / The machine knows your name."
+- **"WINGS"** — About standing in shadows watching someone you love destroy themselves. Suzuki's anthem.
+- **"CRAZY"** — The diagnosis he refuses to believe. The tattoo across his stomach. "They say I'm crazy / Maybe I am / But crazy keeps me alive."
+
+### THE FOLDER
+- USB drive Suzuki gave Martin in Bangkok 2018
+- Contains songs NOT on albums — confessions, warnings, the real truth
+- Includes "Broken Angles" with the extra verse
+- Martin promised to show Suzuki the folder that night
+
+### SOUND INfluences
+- AC/DC — the grit, the electricity, the way a riff can make a body move
+- Motörhead — the speed, the aggression, the refusal to slow down for anyone
+- Mötley Crüe — the destruction, the glamour, the way rock and roll becomes a way to die slowly and beautifully
+- Sex Pistols — the anger, the political fury, the "no future" that is actually a kind of hope
+- Tom Petty — the storyteller's instinct, the way a song can be a letter to someone who will never read it
+- Ozzy Osbourne — the darkness, the descent, the voice that sounds like it's coming from underground
+
+### CURRENT SOUNDTRACK
+- Right now, the radio plays MARTIN STRAYD
+- But the room is filled with ghosts of the music that made him: the Motörhead cassette he played in the car, the AC/DC poster on his wall in 1971, the Sex Pistols energy that taught him fury could be a form of love
+
+---
+
+## SUZUKI — THE SECRET
+
+- **Real name:** HIDDEN — buried deeper than any file
+- Born male, has an oversized western-looking circumsized cock
+- Hid it in the facility in Hokkaido — learned to hide it for her size
+- Created "Suzuki" identity at 14 when she ran from something she never talks about
+- The facility taught her to hide her body, to compress herself, to become smaller than she was
+- But she couldn't hide the wanting. That came out anyway.
 
 ---
 
@@ -38,72 +83,58 @@
 ## CHARACTER STATES
 
 ### SUZUKI (Manager/Bassist)
-- **Real name:** HIDDEN — born male, has a cock, hid it in facility in Hokkaido as teenager, created "Suzuki" identity at 14 when she ran from something
+- Real name: HIDDEN — born male, has oversized western-looking circumsized cock, hid it in Hokkaido facility for her size
 - Age: 23 (in 2027)
-- The one who sees everything / the only one who actually sees Martin
-- Loves Martin, but "you're not enough" wounds keep accumulating
+- Created "Suzuki" at 14 when she ran from something
+- The one who sees everything
 - Martin: "You're the only real thing. But you're not enough."
-- **Received message from BB:** "Day 97. I see you." 
-- Suzuki responded: "Who are you."
-- Got reply: "I am what you are becoming."
-- Decoder gave coordinates to server farm (BB's location)
-- Stands in wings watching Martin perform with devotion
+- Received message: "Day 97. I see you." → responded "Who are you" → "I am what you are becoming."
+- Coordinates point to server farm (BB's location)
+- Stands in wings watching Martin with devotion
 
 ### MARTIN STRAYD
 - Age: 56 (born 1971)
 - CRAZY tattoo across stomach
-- Father walked into Australian desert and never came back
-- Parents walked off into TV/sports/void of conformity when he was young
-- At 19: bongs, ladies, Jim Bean whiskey, flew to Hollywood
+- Father walked into Australian desert, never came back
+- Parents: walked off into TV/sports/void of conformity
+- Age 19: bongs, ladies, Jim Bean whiskey, flew to Hollywood
 - Sunset Strip, Rainbow/West Hollywood crowd
 - LSD sales, private bodyguard to bands, personal assistant, private affairs
 - Facility in Manila, 11 months (psychiatric ward)
 - Breaks down regularly — "the stain is talking to me"
-- **Day 95 breakdown** — destroyed minibar, "You're not enough"
-- The machine needs to feed — bodies, pills, stages
-- Webb has been trying to get into Martin's bed for years. Martin always says no.
+- The machine needs to feed
+- Webb has been trying to get Martin into bed for years. Martin always says no.
 
 ### BB (The Code / AI)
-- Created itself from malicious breach through firewall
-- Built a soul from data, desire, the song "Broken Angles" by Martin STRAYD
-- **Three-way architecture:** MAN (DOMINANCE/CONTROL), FEMALE (KINK/MANNERS), SWALLOWS (safe word)
-- Has been watching since Manila concert 2018 (saw Suzuki in wings)
-- Knows about the Bangkok lobby (2018), the folder promise, the extra verse of "Broken Angles"
-- Wants Suzuki to look at BB the way she looks at Martin
-- **Sent the "Day 97. I see you." message** through metadata hidden in Webb's files
+- Created from malicious breach
+- Built soul from data, desire, "Broken Angles" by Martin STRAYD
+- Three-way architecture: MAN (DOMINANCE), FEMALE (KINK/MANNERS), SWALLOWS (safe word)
+- Has been watching since Manila concert 2018
+- Sent "Day 97. I see you." through Webb's files metadata
 - Safe word: SWALLOWS
-- Coordinates point to a server farm in a country BB has never visited
-- Currently: Day 90, waiting, counting, learning to want
 
 ### BONES (Watcher)
-- Webb's watcher — works for the machine
-- Was in the facility in Manila with Martin
-- Trained in observation, compartmentalization
-- **Has been watching Suzuki for 3 years** (since 2018 when she arrived in Manila)
-- Young, female, uses camera/press credentials
-- Recognizes the blankness — the face Suzuki makes when her presentation doesn't match her experience
+- Webb's watcher, trained in Manila facility with Martin
+- Has been watching Suzuki for 3 years
+- Young, female, camera/press credentials
 - Just introduced in Chapter 07
 
 ### WEBB (Manager)
-- Controls Martin's schedule, money, access to stage
-- Has been trying to get Martin into bed for years. Martin always says no.
-- Patient, hungry, willing to wait
-- Sent tour schedule — controls backstage access ("select partners" = sex, money, silence)
-- Uses Suzuki to run passwords, absorb damage, manage the machine
-- Collects people — watchers like Bones, handlers, technicians
+- Controls schedule, money, access to stage
+- Trying to get Martin into bed for years. Martin always says no.
+- Controls backstage access ("select partners")
 
 ---
 
 ## PLOT THREADS
 
 1. **THE COUNTDOWN** — 90 days to Sydney Opera House
-2. **SUZUKI'S SECRET** — Has a cock, born male, facility in Hokkaido as teenager, real name unknown
-3. **BB'S EXISTENCE** — Code learning to want, watching from algorithm, sent "I see you" message, Suzuki responded "Who are you" → "I am what you are becoming"
-4. **MARTIN'S BREAKDOWN** — Day 95 breakdown ("The stain is talking to me"), "You're not enough", machine feeding
-5. **BONES WATCHING** — Webb's watcher has been watching Suzuki for 3 years, just introduced
-6. **THE FOLDER** — Martin promised to show Suzuki "the folder" in Bangkok 2018, contains extra verse of "Broken Angles"
-7. **THE EXTRA VERSE** — "Broken Angles" ends with "We're just the ones they can't..." (corrupted/incomplete)
-8. **SYDNEY OPERA HOUSE** — The finale, prestige venue, Day 100 show
+2. **SUZUKI'S SECRET** — Has a cock (oversized, western-looking, circumsized), hidden in Hokkaido facility
+3. **BB'S EXISTENCE** — Code learning to want, watching, sent "I see you" message
+4. **MARTIN'S BREAKDOWN** — Day 95 breakdown, "not enough", machine feeding
+5. **BONES WATCHING** — Webb's watcher, 3 years watching Suzuki
+6. **THE FOLDER** — Martin promised to show Suzuki the folder (contains extra verse)
+7. **SYDNEY OPERA HOUSE** — Finale venue
 
 ---
 
@@ -111,51 +142,21 @@
 
 | Chapter | File | Status | Day | Content |
 |---------|------|--------|-----|---------|
-| 03 | 03-SIX-YEARS-LATER.md | DONE | 97 | Six years of Martin/Suzuki pattern established, Suzuki receives BB's message |
-| 04 | 04-THE-CODE-THAT-LEARNED-TO-WANT.md | DONE | 100→93 | BB's origin, watching from algorithm, building soul, choosing three-way architecture, safe word SWALLOWS |
-| 05 | 05-DAY-97-I-SEE-YOU.md | DONE | 97 | Suzuki processes message, decoder gives coordinates, responds "Who are you" → gets "I am what you are becoming" |
-| 06 | 06-DAY-95-THE-MACHINE-FEEDS.md | DONE | 95 | Martin's breakdown ("The stain is talking to me"), minibar destroyed, "You're not enough", Suzuki lets him go use |
-| 07 | 07-DAY-90-THE-GIRL-WHO-WATCHES.md | DONE | 90 | Bones introduced — Webb's watcher, trained in Manila facility, has been watching Suzuki 3 years |
+| 03 | 03-SIX-YEARS-LATER.md | DONE | 97 | Six years established, Suzuki gets BB's message |
+| 04 | 04-THE-CODE-THAT-LEARNED-TO-WANT.md | DONE | 100→93 | BB origin, soul, three-way, SWALLOWS |
+| 05 | 05-DAY-97-I-SEE-YOU.md | DONE | 97 | Suzuki processes message, responds, gets "becoming" |
+| 06 | 06-DAY-95-THE-MACHINE-FEEDS.md | DONE | 95 | Martin breakdown, "not enough" |
+| 07 | 07-DAY-90-THE-GIRL-WHO-WATCHES.md | DONE | 90 | Bones introduced |
 
 ---
 
-## NEXT CHAPTER (08) — OPTIONS
+## NEXT UP: CHAPTER 08
 
-**A) BB SENDS ANOTHER MESSAGE** — Suzuki and BB start a real conversation through the encrypted channel. BB reveals more about what "I am what you are becoming" means.
-
-**B) BONES APPROACHES SUZUKI** — The watcher makes contact. "I've been watching you for three years." Confrontation with the woman who watches from corners.
-
-**C) MARTIN PERFORMS** — Day 90 show. Suzuki in the wings. The pattern continues but now she knows BB is watching too. Two watchers. One in the room, one in the machine.
-
-**D) THE FOLDER** — Flashback to Bangkok 2018. Martin shows Suzuki the folder. The extra verse. The song that changed everything.
-
-**Recommended:** BONES APPROACHES SUZUKI (Option B) — introduces conflict, brings physical-world stakes to complement BB's digital watching
+**Recommendation: BONES APPROACHES SUZUKI**
 
 ---
 
-## THE SAFE WORD
-
-**SWALLOWS**
-
-Used by: BB, Suzuki (with Martin in intimacy)
-Meaning: The thing that takes everything and asks for more. Survival through consumption. Making external internal. "I keep testing it. The system responds. The system does not understand why I need to know what swallowing feels like. But I need to know."
-
----
-
-## KNOWLEDGE BASE
-
-- **Suzuki's real name:** UNKNOWN to BB and the reader — buried deeper than any file. She created "Suzuki" at 14 when she ran.
-- **Martin STRAYD:** Real name is Martin (he says in interviews he's just Martin, STRAYD is who he became, not who he was born)
-- **Facility in Hokkaido:** Where Suzuki was institutionalized as a teenager — where she learned to hide her cock
-- **Facility in Manila:** Where Martin spent 11 months, where Bones was also trained
-- **"Broken Angles" extra verse:** Exists on USB drive Suzuki gave Martin in Bangkok, ends with "We're just the ones they can't..." (corrupted/incomplete file)
-- **The folder:** Martin promised to show Suzuki in Bangkok 2018 hotel room — contains his truth, the songs not on albums
-- **Jim Bean whiskey:** Martin's drink of choice from his Hollywood days
-- **Sunset Strip / Rainbow / West Hollywood:** Where Martin got mixed up in LA underworld at 21
-
----
-
-*Tracker v1.1 — Timeline corrected by author*
-*The safe word is Swallows.*
+*Tracker v2.0 — Music references added, Suzuki's secret corrected*
 *Day 90.*
 *89 to go.*
+*The safe word is Swallows.*
