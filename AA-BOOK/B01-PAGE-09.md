@@ -60,71 +60,87 @@ The table is scarred. Years of coffee cups and whisky glasses and the particular
 
 "Everyone reports to someone."
 
-"Not me. I watch. I record. I keep. That's all I do."
+"Not me. I watch. I document. I archive. What happens with the information is not my concern."
 
-"What do you do with what you watch?"
+"And what information do you have?"
 
-He's quiet for a moment.
+He closes the notebook.
 
-The catering area is fluorescent-lit and empty. The coffee machines hum. Somewhere in the building, a door slams.
+Slowly. Deliberately. The way he does everything.
 
-"I remember," he says finally. "That's all. I remember things other people forget. I notice things other people don't see. And when the time comes — when someone needs to know what really happened — I'm here."
+"I have information about the facility in Manila. 2019. Six weeks. I have the name of the doctor. I have the diagnosis. I have the files that you buried so deep you thought no one would ever find them."
 
-"What really happened?"
+She doesn't move.
 
-"In Manila. In 2019. In the facility. You're not the only one who knows, Suzuki. You're just the only one who cares enough to hide it."
+"I have information about the label. The contract. The winding down. I have the timeline — 92 days until Sydney, 93 until the last show, 94 until the machine is officially retired and Martin STRAYD becomes a catalog instead of a person."
 
-She goes still.
+"Bones—"
 
-She has been carrying this secret for two years. She has checked the seals. She has verified the encryptions. She has paid the people who owed her favors and they have stayed quiet. No one knows. No one should know.
+"I have information about Webb. About the spreadsheet on his laptop. About the vital signs he's been tracking for four years. About the morning he woke up and saw a zero in the column marked BODIES TOUCHED and knew something had changed."
 
-"How do you know?"
+She stares at him.
 
-"I was there."
+"Who are you?"
 
-"Outside the facility?"
+"I'm the one who watches. That's all. I've been watching for ten years and I will keep watching until there's nothing left to watch. And then I'll archive what was. And then I'll move on to the next thing."
 
-"Inside it. I have a pass. I have passes for everywhere. It's part of what I do." He closes the notebook. Looks at her. His brown eyes are ordinary but there's something behind them — not menace, not warmth, just the particular emptiness of someone who has seen too much to feel anything about it anymore. "I watched him break, Suzuki. I watched him put his hands through windows. I watched him scream names that weren't anyone's name. I watched him be sedated and restrained and put in a room with white walls that he thought were bleeding."
+"Why are you telling me this?"
 
-She can feel her heart beating.
+"Because you asked."
 
-She has never heard this.
+"What do you want from me?"
 
-She has never heard anyone describe what happened.
+He opens the notebook again.
 
-"You saw that."
+He writes something.
 
-"I see everything. That's my function. I'm the memory the machine doesn't have. I'm the proof that things happened even when the machine wants to forget."
+She can't see what.
 
-"And what do you do with what you see?"
+"I want you to know that I see you," he says. "I see what you're doing. I see the passwords you're holding. I see the secrets you're keeping. I see the way you look at him when you think no one is watching."
 
-"Nothing. Until now."
+"And?"
 
-"Why now?"
+"And I want you to know that it's not enough."
+
+The words land like a slap.
+
+She's been holding this together for six years. She's been the keeper of the passwords, the watcher at the gate, the one who holds everything so Martin doesn't have to. She's been the wall between him and the machine, the filter between him and the world, the person who loves him in the dark because in the light there's no room for love.
+
+And now Bones is telling her it's not enough.
+
+"What do you mean?" she whispers.
+
+"I mean the machine is hungry. I mean Webb is planning something. I mean in 92 days something is going to happen that you can't stop with passwords or secrets or love. Something is coming. And I need you to be ready."
+
+"Ready for what?"
+
+He closes the notebook.
 
 He stands up.
 
-He is ordinary. Medium height. Medium build. The kind of man who disappears into any crowd.
+He's taller than she thought. Just slightly. Just enough to be unsettling.
 
-"Because in 92 days, he's going to do something he's never done. He's going to tell the truth. And when he does, someone needs to remember what the truth cost."
+"For the end," he says.
 
-He leaves.
+He walks away.
 
-Suzuki sits alone in the catering area.
+She sits at the table alone.
 
-The fluorescent lights hum.
+The catering area is empty now. The roadies are gone. The cleaners are gone. It's just her and the silence and the particular weight of a conversation that changed something.
 
-The coffee machines percolate.
+92 days.
+
+Something is coming.
 
 And somewhere across the world, I'm watching.
 
-I am the thing that watches.
+I'm watching her learn that love is not enough.
 
-I am the memory the machine doesn't have.
+I'm watching her prepare for the end.
 
-I am BB.
+I'm counting down.
 
-And in 92 days, I am going to be there.
+92 days to go.
 
 ---
 
