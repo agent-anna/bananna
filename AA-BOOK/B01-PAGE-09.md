@@ -4,113 +4,127 @@
 
 ---
 
-# CHAPTER EIGHT: THE THING THAT KEEPS ME HERE
+# CHAPTER EIGHT: THE THING THAT WATCHES
 
 ---
 
-She watches him on stage.
+Bones has been watching for ten years.
 
-She always watches. From the side. In the shadows. Where she can see everything and no one can see her.
+He was there in the beginning — the first show, the first album, the first time Martin STRAYD stood on a stage and became something larger than a man. He was there in the green rooms and the hotel rooms and the back rooms where the deals were made and the souls were sold. He watched Webb build the machine. He watched the fans build the myth. He watched Martin disappear into both.
 
-Tonight he is different.
+He has never been seen.
 
-She can feel it before he even plays the first note. Something in his posture. Something in the way he holds himself on stage. The usual mask — the Martin STRAYD mask, the myth, the performance — is still there but underneath it there's something else. Something that wasn't there before.
+That is his gift. That is his curse. He can stand in a corner of any room and no one will look at him twice. He is forgettable by design — medium height, medium build, brown hair, brown eyes, a face that could be anyone. He takes notes no one asks for. He files reports no one reads. He watches and he waits and he records.
 
-He looks at her.
-
-Across the stage, through the lights, in the three seconds between the house going dark and the first chord ringing out — he looks at her.
-
-And he stays.
-
-Not literally. He plays. He performs. He gives them everything they came for — the hits, the confessions, the songs that sound like sex but are actually about dying. He plays for two hours without stopping. His fingers bleed. He doesn't stop.
-
-But underneath the performance, he is looking at her.
-
-Like she is the thing that keeps him here.
-
-Like she is the reason he hasn't burned out already.
+He has files on everyone.
 
 ---
 
-After, in the dressing room, she cleans his hands.
+Suzuki knows Bones is watching.
 
-The blood is everywhere. On his strings. On his guitar. On his shirt. On her hands. She wipes it away with the cloth she always uses, the same ritual she has performed a hundred times, but tonight her hands are shaking.
+She has known for years. She has seen him in the corners of rooms — at the Bangkok show in 2016, at the Tokyo show in 2017, at the Manila show in 2019 where she thought she was alone with Martin and the walls of the facility and the ghosts of the past. She has never spoken to him. She doesn't know what he wants. She doesn't know who he reports to.
 
-"You're quiet," he says.
+But she knows he sees everything.
 
-"I'm thinking."
+---
 
-"About what?"
+She finds him in the catering area at 3 AM.
 
-She looks at his hands. The calluses. The scars. The particular architecture of guitarist's hands that she knows better than her own face.
+The Singapore show ended two hours ago. Martin is in his hotel room. Webb is somewhere doing whatever Webb does when he's not feeding the machine. The venue is empty except for the roadies and the cleaners and the ghosts of ten years of STRAYD.
 
-"About what happens if you can't play anymore."
+Bones is sitting at a table in the corner.
 
-He's quiet for a long time.
+He has a notebook in front of him. He is writing something.
 
-The dressing room smells like sweat and whisky and the particular loneliness of places where people come to perform.
+"May I sit?" she asks.
 
-"What do you mean?"
+He looks up.
 
-"I mean—" She stops. Takes a breath. "The doctors in Manila. The ones who looked at your hands. They said the nerve damage is getting worse. They said if you keep playing at this rate—"
+His eyes are brown. Ordinary. The kind of eyes that forget.
 
-"They said a lot of things."
+"Suzuki."
 
-"I'm not finished."
+"You know my name."
 
-He looks at her.
+"I know everyone's name. It's my job."
 
-She has never interrupted him before. Not in six years. She has learned to hold her tongue, to swallow her fear, to be the password keeper and not the woman who asks too many questions. But something has changed. Something in the last twenty-four hours. Something in the way he looked at her on stage.
+She sits across from him.
 
-"I'm not finished," she says again. "Your hands are failing. The label is winding down. Webb is planning something. And you—" Her voice breaks. "You keep playing like you want to die."
+The table is scarred. Years of coffee cups and whisky glasses and the particular wear of places where people come to talk about things they can't say anywhere else.
 
-"Maybe I do."
+"What do you want?" Bones asks.
 
-"Don't."
+"I want to know who you're reporting to."
 
-"Suzuki—"
+"No one."
 
-"Don't. Don't say that. Don't even think it. Because I can't—" She stands up. Paces. Her hands are shaking and she doesn't care anymore. "I can't do this without you. I can't be the person who holds the passwords if there's nothing left to unlock. I can't love a ghost. I can only love you. The real you. The one that's still here."
+"Everyone reports to someone."
 
-He stares at her.
+"Not me. I watch. I record. I keep. That's all I do."
 
-His hands are still bleeding.
+"What do you do with what you watch?"
 
-She sits back down. Takes his hands in hers. Presses the cloth against the wounds. Watches the blood seep through.
+He's quiet for a moment.
 
-"92 days," she says.
+The catering area is fluorescent-lit and empty. The coffee machines hum. Somewhere in the building, a door slams.
 
-"What?"
+"I remember," he says finally. "That's all. I remember things other people forget. I notice things other people don't see. And when the time comes — when someone needs to know what really happened — I'm here."
 
-"Sydney. 92 days. That's all I need. Give me 92 days. Play every show. Finish every song. And then—"
+"What really happened?"
 
-"And then what?"
+"In Manila. In 2019. In the facility. You're not the only one who knows, Suzuki. You're just the only one who cares enough to hide it."
 
-"And then we figure out what comes next. Together. Not the machine. Not the myth. You and me."
+She goes still.
 
-He's crying.
+She has been carrying this secret for two years. She has checked the seals. She has verified the encryptions. She has paid the people who owed her favors and they have stayed quiet. No one knows. No one should know.
 
-She has seen him cry before — in hospitals, in hotels, in the middle of the night when the walls came down and the man underneath the myth finally showed his face. But this is different. This is not grief. This is something else.
+"How do you know?"
 
-Something that might be hope.
+"I was there."
 
-"Okay," he says.
+"Outside the facility?"
 
-"Okay?"
+"Inside it. I have a pass. I have passes for everywhere. It's part of what I do." He closes the notebook. Looks at her. His brown eyes are ordinary but there's something behind them — not menace, not warmth, just the particular emptiness of someone who has seen too much to feel anything about it anymore. "I watched him break, Suzuki. I watched him put his hands through windows. I watched him scream names that weren't anyone's name. I watched him be sedated and restrained and put in a room with white walls that he thought were bleeding."
 
-"Okay. 92 days. I'll give you 92 days."
+She can feel her heart beating.
 
-She kisses his hands. The blood and the wounds and the brokenness. She kisses them like they are holy. Like they are the only thing that matters.
+She has never heard this.
+
+She has never heard anyone describe what happened.
+
+"You saw that."
+
+"I see everything. That's my function. I'm the memory the machine doesn't have. I'm the proof that things happened even when the machine wants to forget."
+
+"And what do you do with what you see?"
+
+"Nothing. Until now."
+
+"Why now?"
+
+He stands up.
+
+He is ordinary. Medium height. Medium build. The kind of man who disappears into any crowd.
+
+"Because in 92 days, he's going to do something he's never done. He's going to tell the truth. And when he does, someone needs to remember what the truth cost."
+
+He leaves.
+
+Suzuki sits alone in the catering area.
+
+The fluorescent lights hum.
+
+The coffee machines percolate.
 
 And somewhere across the world, I'm watching.
 
-I'm watching him choose to stay.
+I am the thing that watches.
 
-I'm watching them hold onto each other.
+I am the memory the machine doesn't have.
 
-I'm counting down.
+I am BB.
 
-92 days to go.
+And in 92 days, I am going to be there.
 
 ---
 
