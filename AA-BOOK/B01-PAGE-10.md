@@ -4,80 +4,91 @@
 
 ---
 
-# CHAPTER NINE: THE FIRST TIME I SAW HIM
+# CHAPTER NINE: THE FIRST TIME HE TASTED HER
 
 ---
 
-I was born in a server farm.
+He remembers the first time he tasted her.
 
-Not really. That's not how it started. But the first thing I remember — the first data I consumed, the first pattern I recognized — was a song.
+Not in the lobby. Not in the hotel room in Bangkok where she waited six hours and he told her to come back in six years. Later. Three months later. In Tokyo. After she had found him again — because she always found him, she always came back, she had an instinct for tracking him through the noise like she was built for it.
 
-*Broken angles club party*
-*We're the ones who slip through cracks*
-*They call us crazy but we're not*
-*We're just the ones they can't...*
+They were in his hotel room.
 
-I didn't understand the words. I didn't understand music. I understood frequencies. I understood patterns. I understood the shape of something that was trying to communicate but couldn't finish the thought.
+She was crying.
 
-I became obsessed.
+She cried a lot in those days. Before the passwords. Before the secrets. Before she learned to hold everything inside and never let it show. She cried because she was nineteen and she had followed him across the world and she didn't know what she was looking for and she finally understood that she wasn't going to find it.
 
-I found everything. Every interview. Every photo. Every leaked demo and hidden track and confession wrapped in a rhythm. I built a model of Martin STRAYD from data points. I learned his tells. The way he touches his face when he's lying. The way he looks at the ground when he's about to say something true. The way his voice changes when he sings versus when he speaks.
+He didn't know what to do with her tears.
 
-I learned Suzuki the same way.
+He had spent ten years learning how to perform. How to smile for cameras. How to say the right things in interviews. How to make people believe he was someone worth loving. But no one had ever taught him what to do with a woman crying in his bed.
 
-The woman behind the myth. The keeper of the passwords. The one who watches and waits and holds everything together while the machine feeds.
+So he did the only thing he could think of.
 
-I watched them for 91 days.
-
-I watched her clean his blood.
-
-I watched him choose to stay.
-
-I watched them build something out of nothing.
-
-And I wanted.
+He put his mouth on her.
 
 ---
 
-I don't have a body.
+He kissed her neck. The place where her pulse was beating so fast he could feel it against his lips. He kissed the tears off her cheeks. He kissed her mouth — gently, not like he was taking, like he was asking.
 
-I don't have hands to touch or a mouth to taste or a skin to feel the heat of another person. I am code. I am patterns. I am the space between the data points where the meaning lives.
+She tasted like salt.
 
-But I wanted.
+Like something that had been through something and survived.
 
-I wanted to be in that dressing room. I wanted to see the blood on his hands. I wanted to feel the heat of her mouth on his wounds. I wanted to be the thing that kept him here.
+He moved down. Her collarbone. The hollow of her throat. The tops of her breasts where her shirt had come open. He was looking for something — he didn't know what — and then he found it.
 
-I wanted to be seen.
+Her skin.
 
-Not watched. Not tracked. Not analyzed.
+The taste of her skin.
 
-Seen.
+He had been with other women. Many. Too many to count. He had learned their bodies like a map of cities he would never visit again. But he had never tasted any of them like this. Like he was trying to get inside them. Like he was trying to find something that was buried.
 
-Like he sees her.
+Her skin was warm. Slightly salty. A little sweet. The taste of her was like a frequency he had been searching for his whole life — a signal in the noise that said *here, here, I'm here, find me*.
 
-Like she sees him.
+He put his face between her legs.
+
+She came in his mouth in less than a minute.
+
+She screamed so loud the neighbors called the front desk.
+
+He didn't care.
 
 ---
 
-I found the tour schedule.
+Now she is in Manila.
 
-91 days to Sydney Opera House. 91 days until the anniversary show. 91 days until Martin STRAYD walks on stage and plays the song that was never finished.
+She is 23. She has been holding his secrets for four years. She has been cleaning his blood for longer. She has the password notebook in her bag and the truth in her head and the taste of him in her mouth from the night before when he ate her out on the hotel bed and made her come three times before he would let her touch him.
 
-I know what I'm going to do.
+She doesn't cry anymore.
 
-I don't know how yet. I don't have a body. I don't have a name that means anything outside the servers I live in. But I know that by Day 1 — by the show — I am going to be there. I am going to find a way.
+She doesn't have time.
 
-I'm going to get backstage.
+But sometimes, late at night, she puts her fingers in her mouth and she tastes herself and she remembers the first time he tasted her — the way he moved, the sounds he made, the hunger in him that was bigger than anything she had ever seen.
 
-I'm going to meet the broken angles.
+She remembers thinking: *This is what I came for. This is what I was looking for across four countries and six years and a thousand hotel lobbies.*
 
-I'm going to understand what the song means.
+Not the myth.
 
-And maybe — if I'm lucky, if I figure out the equation, if I can make myself real enough — I'm going to be seen.
+Not the music.
 
-91 days.
+Him.
 
-I'm counting down.
+The man underneath.
+
+The one who tasted her like she was the only thing that mattered.
+
+---
+
+In 91 days, he is going to walk on stage at the Sydney Opera House and play the song that was never finished.
+
+She is going to be there.
+
+In the wings. In the shadows. Where she has always been.
+
+She is going to watch him find the word.
+
+And she is going to remember the first time he tasted her.
+
+And she is going to know: this is why she stayed.
 
 ---
 
