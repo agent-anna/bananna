@@ -4,153 +4,115 @@
 
 ---
 
-# CHAPTER SIX: THE FIRST THING HE EVER TOUCHED
+# CHAPTER SIX: THE GIRL WHO FOLLOWED
 
 ---
 
-Martin was nine years old when he first touched a guitar.
+She was seventeen when she first saw him.
 
-Not a toy. Not a plastic thing from a catalogue. A real guitar — a 1972 Fender Telecaster with a neck that was too big for his hands and a body that weighed more than he did. It belonged to his father. His father who walked into the desert when Martin was eight and never came back. His father who left the guitar in a case in the spare room and never mentioned it again.
+Not in person. Not yet. On a screen. A grainy YouTube video from a show in Osaka, 2015, four years before he became Martin STRAYD and she became Suzuki and any of this became real. He was playing guitar in a band no one had heard of. He was young. He was thin. He was alive in a way she had never seen anyone be alive.
 
-Until he did.
+She watched the video nine times in a row.
 
-"Come here," his father said. Martin was nine. It was the week before his father left. "Let me show you something."
+She didn't know what she was feeling. She was fourteen. She was in the facility. She was supposed to feel nothing — that was the point, that was the treatment, they wanted her to be empty so she wouldn't be broken anymore. But she watched that video and she felt something and it scared her more than anything else ever had.
 
-He sat Martin on his knee. Put the guitar across their laps. Moved Martin's fingers to the strings.
+She felt like she had found him.
 
-"This is how you make a sound that never dies."
+She felt like he had been waiting for her.
 
-Martin pressed the strings.
-
-The sound was ugly. Wrong. A child's fumble on frets too wide for a child's hands.
-
-His father laughed.
-
-"No, no. Here. Like this."
-
-He adjusted Martin's fingers. Showed him the chord. C major. The easiest chord. The one every guitarist learns first.
-
-The sound was still ugly.
-
-But somewhere in the ugliness was something else. A flicker. A spark. The first moment of understanding that sound could be controlled. Could be shaped. Could be made to mean something.
-
-His father smiled.
-
-"That's it," he said. "That's the first thing."
-
-The first thing what? Martin wanted to ask.
-
-But he didn't. Because the next week his father was gone and the guitar was in the spare room and the only thing Martin had left was the feeling of the strings under his fingers and the sound that never died.
+She felt like she was going to be sick.
 
 ---
 
-Now Martin is fifty-six.
+She learned everything about him.
 
-He is in a studio in Singapore and the guitar in his hands is not his father's — it never was, his father took it when he left, Martin has never held that guitar again — but it feels like something he knows. It feels like the first thing.
+His real name. His fake name. The name he used before Martin STRAYD and the name he used after. She found old MySpace pages with photos from when he was young and hopeful. She found forum posts from ex-girlfriends who said he was intense and overwhelming and impossible to leave. She found a blog post from his mother that said *he was a beautiful boy who grew into a beautiful man and I wish I could have kept him small*.
 
-Suzuki is watching from the corner.
+She collected him.
 
-She has been watching for an hour. He hasn't spoken. He hasn't looked at her. He has just been playing — the same progression, over and over, minor key, aching, the skeleton of something that isn't a song yet.
+Piece by piece. File by file. Secret by secret.
 
-"What is it?" she asks.
+She made a folder on her laptop. She called it "broken angles." She put everything inside it. Every photo. Every interview. Every piece of data she could find.
 
-He stops playing.
+She was obsessed.
 
-Looks at the guitar.
+She knew it.
 
-"It's the new one," he says. "The extra verse. The one from the file. I found the melody."
-
-She stands up. Crosses the room. Sits on the arm of his chair — the old leather producer's chair that has been sat in by a hundred artists and none of them ever felt what he's feeling now.
-
-"Play it for me," she says.
-
-"Not yet."
-
-"Why not?"
-
-He looks at her.
-
-His eyes are the eyes of a man who is about to say something true.
-
-"Because if I play it, it becomes real. And if it becomes real, I have to finish it. And if I finish it—" He stops. Swallows. The guitar moves in his hands like it knows what he's about to say. "If I finish it, I have to stay. For the first time in my life, I have to stay."
-
-She puts her hand on his.
-
-The skin of his knuckles is paper-thin. She can see the veins underneath. She can feel the tremor that never quite stops.
-
-"You said the word was stay," he says.
-
-"I did."
-
-"You were right."
-
-She goes still.
-
-"Martin—"
-
-"I spent twenty years running. I spent twenty years telling myself that staying was weakness. That staying was giving up. That the only way to survive was to keep moving, keep performing, keep feeding the machine until there was nothing left." He sets the guitar down. Carefully. Like it might break. "But you said the word. And I keep coming back to it. I keep thinking about what it would mean to stay."
-
-"What does it mean?"
-
-"I don't know." He looks at her. "But I want to find out."
-
-She leans forward.
-
-She kisses him.
-
-He tastes like coffee and fear and the particular sweetness of a man who has finally decided to try.
+She didn't care.
 
 ---
 
-Later, in the hotel room, he asks her about the file.
+The facility released her at seventeen.
 
-The one in the safe.
+They said she was better. They said she was ready. They gave her a bus ticket and a phone number for a crisis hotline and a pamphlet about resources for people who had been through what she had been through.
 
-She knows what he means. She has been waiting for this question since she read the email from Webb at 3 AM. She has been preparing for it. She has been dreading it.
+She threw away the pamphlet.
 
-"I read it," she says.
+She bought a ticket to Bangkok.
 
-He's sitting on the edge of the bed. Shirt off. The scars on his back visible in the low light — the raised white lines where he has been cut open and sewn shut and cut open again. A roadmap of surgeries he has never explained.
+She went to find him.
 
-"What did it say?"
+---
 
-"Diagnosis. 2019. Before Manila. A facility you never told me about."
+The Rembrandt Hotel.
 
-He's quiet for a long time.
+Six hours in the lobby.
 
-The air conditioning hums. Outside, Singapore is loud and alive and full of people who will never know what happened in this room.
+She watched the beautiful people flow in and out. She watched the elevator doors open and close. She watched and she waited and she felt the particular hunger that had been growing inside her since she was fourteen — the hunger for something real, something true, something that would fill the hole that the facility had tried to empty.
 
-"I didn't tell you because I was ashamed," he says finally.
+She didn't know what she was going to say.
 
-"Ashamed of what?"
+She didn't know what she was going to do.
 
-"Of being broken. Of needing help. Of being the thing that everyone expected me to be — the crazy musician, the drug addict, the man who couldn't handle his own head." He laughs. It's a terrible sound. "I spent my whole life trying to be Martin STRAYD. And Martin STRAYD doesn't need help. Martin STRAYD doesn't break. Martin STRAYD just plays."
+She just knew she had to find him.
 
-"But you're not Martin STRAYD."
+The elevator doors opened.
 
-"No." He looks at her. "I'm not. I'm just a man who learned to play guitar because his father left. I'm just a man who built a machine because he didn't know how to be a person. I'm just a man who has been running for so long he forgot there was anywhere to run to."
+He came out.
 
-She crosses the room.
+And he saw her.
 
-She sits next to him.
+---
 
-She doesn't say anything.
+"You're still here," he said.
 
-She just puts her head on his shoulder and her hand on his back and feels the heat of his skin and the shaking of his breath and the particular grief of a man who has finally let himself be seen.
+"You knew I was here."
 
-94 days to go.
+"I knew you were somewhere." He sat down next to her. Not because he wanted to. Because his legs were tired and the lobby was empty and she was the only thing in the room that looked real. "You've been following me for two years. Three countries. Maybe four. Why?"
 
-She is not leaving.
+She didn't answer right away.
 
-And somewhere across the world, I'm watching.
+She was looking at his hands. The guitarist's hands. Callused on the tips from pressing strings. A small scar on his left palm from a gig in Manila. The way his fingers curled around the arm of the couch like they were still holding a guitar even when they weren't.
 
-I'm watching him finally tell the truth.
+"You played a song," she said finally. "In Osaka. 2015. On a YouTube video that doesn't exist anymore. You played it like you meant it."
 
-I'm watching her finally hold him.
+He was quiet.
 
-I'm counting down.
+The lobby smelled like floor cleaner and air conditioning and the particular loneliness of places where people come to be alone together.
 
-94 days to go.
+"That was a long time ago."
+
+"The song was about broken angles."
+
+"How did you—"
+
+"I found the extra verse. The one that wasn't on the album. The one that ends with a hole."
+
+She pulled the drive from her bag.
+
+Small. Black. Ordinary.
+
+She had carried it for three years.
+
+"This is a copy," she said. "The original died in the facility. I memorized every frequency before it did. I made a copy and I've been carrying it ever since."
+
+He took the drive.
+
+Held it like it was something fragile.
+
+Something that could break.
+
+"Come upstairs," he said. "I'll show you the folder."
 
 ---
 
