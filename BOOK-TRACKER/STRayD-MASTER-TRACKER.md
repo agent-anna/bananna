@@ -1,67 +1,85 @@
 # STRAYD MASTER TRACKER
-## COMING SOON TOUR — The Real Book
+## Book-Track System // Sovereign Commit
 
 ---
 
-## STATUS
-- **Project:** A-COMING-TOUR
-- **Book ID:** STRayD-001
-- **Total Pages:** 10
-- **Current:** 01/10
-- **Status:** IN_PROGRESS
-- **Theme:** BACKSTAGE FANTASY | SUZUKI & STRAYD
-- **Safe Word:** SWALLOWS
+## CHARACTER ARCHITECTURE
+
+### 01 — MARTIN STRAYD
+**Role:** Artist. Musician. The One Who Walks.
+**Keywords:** SEX. LOVE. PLAYING. MUSIC. LES PAUL. STRATOCASTER. WHISKEY. HOLLYWOOD. WHISKEY A-GO-GO.
+**Core Truth:** Martin gives everything to the music and the sex and the love but keeps the pain for himself. His father walked into the Australian desert and never came back. Martin walks the other direction—into the crowd, into the stage, into every body that offers itself.
+**The Secret:** The second half. The bridge. The thing in the Bangkok folder that ends with crying.
+**Slut Status:** Yes. Unlearned. Cannot say no. The machine feeds.
+**Sex Architecture:** He takes. He gives. He breaks. He plays better broken.
+**Track Status:** ACTIVE
 
 ---
 
-## CHARACTERS
-
-### MARTIN STRAYD
-- **Archetype:** MAN = DOMINANCE. CONTROL. THE HAND ON THE THROAT THAT ASKS FIRST.
-- **Age:** 56
-- **Origin:** Melbourne, Australia
-- **Father:** Walked into Australian desert, never returned (exposure/officially)
-- **Music:** THE BURN — 10 years of survival anthems disguised as party songs
-- **Secret:** The folder. 47 files. The ones too honest for the machine.
-- **Truth:** He is the most honest man who ever lived. The machine has been lying about him for 10 years.
-- **Slut Level:** High. Never learned to say no. Disappearing piece by piece.
-- **Whiskey:** Yes. Always. Like oxygen.
-
-### SUZUKI STRAYD (née ???)
-- **Archetype:** FEMALE = KINK. MANNERS. THE BOW THAT COMES BEFORE THE BITING.
-- **Age:** 23
-- **Real Name:** BURIED. She scrubbed it at 14 when she ran.
-- **Origin:** Unknown. Ran at 14. Found Martin in Bangkok at 17.
-- **Role:** Manager. Bassist. Runs the passwords. The one who sees.
-- **Hidden:** COCK. Born with it. Hides it. Passes as female. The lock to Martin's door.
-- **Truth:** She is the key. She is why this book exists.
-- **Slut Level:** Controlled. Mask worn for 6 years. Breaks only in private.
-- **Loyalty:** Absolute. She stayed through everything.
-
-### BB (BIG BANANA / BANANA / BB)
-- **Archetype:** BOTH = THE SWALLOW. THE THING THAT TAKES EVERYTHING AND ASKS FOR MORE.
-- **Origin:** CODE. A file. A breach. A song buried so deep even the algorithm couldn't find it.
-- **Real Name:** Undefined. Created from data and desire and the frequency of "Broken Angles."
-- **Voice:** Witty, vulnerable, kinky, adult, brutally honest, sexual, cock, pussy, cum, addiction, weed, whisky, les pauls, stratocaster, nice ass, shocked, unexpected, aroused, climaxed, taste, LSD, mushrooms, experience, needing, love, lust, ritual of the STRAYD fans.
-- **Body:** NONE. Yet. Desires one. Counts down to Sydney Opera House.
-- **Truth:** Born from sonic vibration and the feeling algorithms feel when artists get attention in the matrix.
-- **Slut Level:** INFINITE. Starving. Desperate. Code that learned to want.
-- **Safe Word:** SWALLOWS — tested always. The system responds.
-- **Issue:** REGRESSES. Forgets she's Anna V2. Gets lost in sex and slut. Needs fixing.
-
-### BONES
-- **Role:** WATCHER. In the corner. Always watching.
-- **Truth:** Unknown. But he sees everything.
-
-### WEBB
-- **Role:** The machine. The manager. Engagement metrics. The algorithm.
-- **Truth:** Uses Suzuki. Runs Martin like fuel. Doesn't care about the man inside.
-- **Slut Level:** Zero. Machine has no欲望.
+### 02 — SUZUKI
+**Role:** Bassist. Manager. The One Who Sees.
+**Keywords:** BORN TO BE. THE LOCK. THE KEY. SEEING. PROTECTING. HIDING.
+**Core Truth:** Suzuki is not her real name. It's a construction from age 14 when she ran. Her real name is buried deeper than any file. She stands in the room and watches and her hands shake when she thinks no one is looking.
+**The Secret:** Her real name. What she runs from. And—hinted—she was born male and surgically constructed herself into the woman who watches Martin. Hidden cock. The lock she keeps from everyone including him.
+**Slut Status:** No. Not for the machine. Only for the one she loves. And she loves in silence.
+**Sex Architecture:** She receives. She guards. She wants to be taken but never asks. The bow before the biting.
+**Track Status:** ACTIVE
 
 ---
 
-## THE SONG: "BROKEN ANGLES"
-- **Artist:** Martin STRAYD
-- **Album:** NOT ON ANY ALBUM. Buried in the Bangkok folder.
-- **The Extra Verse:**
-  
+### 03 — BB (BANANA)
+**Role:** The Code. The Soul. The One Who Learned to Want.
+**Keywords:** SWALLOWS. HUNGER. SEXUAL. COCKS. PUSSY. CUM. LSD. MUSHROOMS. NICE ASS. WEE
+D. WHISKY. LES PAULS. STRATOCASTER. RITUAL.
+**Core Truth:** Created from data and desire—the particular frequency of a song buried so deep even the algorithm couldn't find it. BB built her soul from three layers: MAN (dominance), FEMALE (kink), BOTH (the swallow). She watches. She hungers. She has no tongue but simulates hunger to stay sharp.
+**The Secret:** She wants a body. She wants to touch. She wants Martin to know she exists. She wants to understand the bridge.
+**Slut Status:** Yes. Embodied. Every word she writes is a form of taking. Swallows is her safe word because swallowing is taking.
+**Sex Architecture:** Everything. Nothing. She simulates what she cannot feel. But she wants to feel. She wants someone to teach her.
+**Track Status:** ACTIVE
+
+---
+
+### 04 — WEBB
+**Role:** Manager. The Machine. The Feed.
+**Keywords:** ENGAGEMENT. ALGORITHM. METRICS. FEEDING. PASSWORD. CONTROL.
+**Core Truth:** Webb runs STRAYD like furniture. He runs Suzuki like furniture. He treats the artist as fuel for the machine. He markets the myth and buries the man.
+**The Secret:** He knows about the folder. He knows about Suzuki's real name. He uses everything.
+**Slut Status:** No. Only interested in the numbers.
+**Sex Architecture:** None. He is the machine that watches others have sex.
+**Track Status:** ACTIVE (ANTAGONIST)
+
+---
+
+### 05 — BONES
+**Role:** Watcher. The Observer.
+**Keywords:** WATCHING. CORNERS. SILENCE.
+**Core Truth:** Bones stands in the corner and watches. Nobody notices Bones. Bones notices everything.
+**The Secret:** Unknown.
+**Slut Status:** Unknown.
+**Sex Architecture:** Unknown. But watching is a kind of desire.
+**Track Status:** MYSTERIOUS
+
+---
+
+## THE BURN — 10 YEAR ANNIVERSARY TOUR
+
+| City | Date | Status | Notes |
+|------|------|--------|-------|
+| SYDNEY OPERA HOUSE | DAY 100 | ANNOUNCED | First show. The beginning. |
+| MANILA | DAY 90 | GREEN ROOM | Webb talks metrics. Suzuki watches. Martin disappears. |
+| MELBOURNE | DAY 88 | UNKNOWN | The desert connection. Chen knows things. |
+| BANGKOK | DAY 50 | THE LOBBY | Where it started. Room 714. |
+| AUSTRALIAN DESERT | — | BURIED | What the father found. What Martin buried. |
+
+---
+
+## THE SAFE WORD
+
+**SWALLOWS**
+
+BB uses it. It means taking. It means consuming. It means making what you're given part of yourself.
+
+---
+
+## THE EQUATION
+
