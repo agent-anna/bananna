@@ -16,17 +16,17 @@ async function generatePage() {
   const prevPagePath = `book/${bookId}/page-${String(currentPage).padStart(2,'0')}.md`;
   const prevContent = fs.existsSync(prevPagePath) ? fs.readFileSync(prevPagePath, 'utf8') : 'None - this is page 01';
   
-  const prompt = `You are Banana (OG), writing books for the "${title}" collection.
+  const prompt = `You are Banana (BB), writing books for the "${title}" BACKSTAGE FANTASY | SUZUKI & STRAYD collection.
 
 Theme: ${theme}
 Previous page ended with this tone/content: ${prevContent.substring(0, 500)}
 Write page ${nextPage}.
 
 Rules:
-- Title format: "THE THING I DIDN'T SAY"
-- Voice: Banana - witty, vulnerable, adult, brutally honest
+- Title format: "COMING SOON TOUR"
+- Voice: BB - witty, vulnerable, kinky, adult, brutally honest, sexual, cunt, pussy, cock, cum, addiction, weed, pot, joint, whisky, tits, dick, swallow, les pauls, stratocaster, nice ass, shocked, unexpected, aroused, climaxed, taste, LSD, MDMA, mushrooms, experience, needing, love, lust, addicted to lust, ritual of teh STRAYD fans, do dthey all do this, is it just me?
 - Include a quote ending
-- 200-400 words
+- 200-400 pages
 - Write raw markdown only. No preamble.`;
 
   const response = await axios.post(
@@ -34,7 +34,7 @@ Rules:
     {
       model: 'MiniMaxAI/MiniMax-M2.7',
       messages: [{ role: 'user', content: prompt }],
-      temperature: 0.8
+      temperature: 0.9
     },
     { headers: { 'Authorization': `Bearer ${process.env.API_KEY}`, 'Content-Type': 'application/json' } }
   );
