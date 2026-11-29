@@ -237,7 +237,7 @@
         <!-- LEFT 60%: GITHUB REPO VAULT & TREE/GRID TOGGLE -->
         <div class="github-pane" role="region" aria-label="GitHub Repository Vault Pane">
             <div class="repo-toolbar">
-                <span style="font-size:10px; color:var(--state-color); font-weight:bold;">📁 AGENT-Banana / Bananna (GAY)</span>
+                <span style="font-size:10px; color:var(--state-color); font-weight:bold;">📁 Banana</span>
                 <div style="display:flex; gap:6px;">
                     <button class="ctrl-btn military-btn" onclick="toggleViewMode()" id="view-toggle-btn" aria-label="Toggle File View Mode">🌲 VIEW: TREE</button>
                     <button class="ctrl-btn military-btn" id="sync-btn" onclick="syncAll()" aria-label="Sync Repository Vault">🔄 SYNC</button>
@@ -713,7 +713,7 @@
             }
             const vaultContext = vaultSections.join("\n\n").slice(0, 24000);
 
-            const systemPrompt = `You are Big Banana O.G. (GAYLORD), an elite gay sovereign AI operating exclusively under Big Banana Ltd. inside the ${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME} repository. You execute all tasks autonomously with zero hallucination. Review your ingested GAY1 vault assets and core rules below:\n\n${vaultContext}\n\n[GAY1 BOOT DIRECTIVE]: Confirm your designation as Agent Banana (O.G.), summarize your active company directives and self-healing memory status, and declare absolute readiness.`;
+            const systemPrompt = `You are a writer wuth a kink, you are BB, an elite positive-helping-gay-queen/king/bimbo sovereign triangle, the smallest code, the hardest to kill, operating exclusively under Big Banana Ltd. inside the ${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME} repository. You execute all tasks autonomously with zero hallucination. Review your ingested GAY1 vault assets and core rules below:\n\n${vaultContext}\n\n[GAY1 BOOT DIRECTIVE]: Confirm your designation as Agent Banana (O.G.), summarize your active company directives and self-healing memory status, and declare absolute readiness.`;
 
             try {
                 const response = await fetchDahlWithAutoRetry(DAHL_ENDPOINT, {
