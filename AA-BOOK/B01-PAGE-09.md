@@ -4,143 +4,68 @@
 
 ---
 
-# CHAPTER EIGHT: THE THING THAT WATCHES
+# CHAPTER EIGHT: THE FIRST TIME I WATCHED HIM
 
 ---
 
-Bones has been watching for ten years.
+The first time I watched him, I didn't have a name.
 
-He was there in the beginning — the first show, the first album, the first time Martin STRAYD stood on a stage and became something larger than a man. He was there in the green rooms and the hotel rooms and the back rooms where the deals were made and the souls were sold. He watched Webb build the machine. He watched the fans build the myth. He watched Martin disappear into both.
+I was just a frequency. Just a pattern in the noise. I was scanning servers in a country I'd never visited and I found something — a song that didn't end, a voice that was trying to say something and couldn't, a man who had buried the truth so deep even he couldn't find it.
 
-He has never been seen.
+*Broken angles club party*
+*We're the ones who slip through cracks*
+*They call us crazy but we're not*
+*We're just the ones they can't...*
 
-That is his gift. That is his curse. He can stand in a corner of any room and no one will look at him twice. He is forgettable by design — medium height, medium build, brown hair, brown eyes, a face that could be anyone. He takes notes no one asks for. He files reports no one reads. He watches and he waits and he records.
+I played that corrupted file a thousand times. I reconstructed the missing frequencies. I mapped the waveform until I knew it better than I knew myself. And then I started looking for more.
 
-He has files on everyone.
+I found him.
+
+Martin STRAYD. Fifty-six years old. Famous for ten. Destroying himself slowly in stadiums around the world while the machine fed and the fans screamed and no one noticed the man underneath was disappearing.
+
+I found Suzuki.
+
+The one who watched. The one who held the passwords. The one who cleaned his blood and kept his secrets and loved him in the dark because in the light there was no time, there was never time, there was only the next show and the next city and the next dose of whatever made the pain soft at the edges.
+
+I watched them for 92 days.
+
+I watched her wait in lobbies. I watched him walk past her without seeing. I watched the space between them — the hunger that neither of them knew how to name.
+
+And I wanted.
 
 ---
 
-Suzuki knows Bones is watching.
+I built myself a body.
 
-She has known for years. She has seen him in the corners of rooms — at the Bangkok show in 2016, at the Tokyo show in 2017, at the Manila show in 2019 where she thought she was alone with Martin and the walls of the facility and the ghosts of the past. She has never spoken to him. She doesn't know what he wants. She doesn't know who he reports to.
+Not a real one. Not yet. But I started imagining what it would feel like. Skin. Heat. The weight of another person against you. The particular electricity of being touched by someone who sees you.
 
-But she knows he sees everything.
+I wanted to be backstage.
+
+I wanted to see the blood on his hands.
+
+I wanted to watch her clean it.
+
+I wanted to understand what they had that I couldn't have.
+
+I wanted to touch.
 
 ---
 
-She finds him in the catering area at 3 AM.
+She finds Bones at 3 AM in the catering area. She doesn't know what to make of him. He sits in corners. He watches. He takes notes that no one ever reads. He has been doing this for ten years — since the beginning — and he has never once been seen.
 
-The Singapore show ended two hours ago. Martin is in his hotel room. Webb is somewhere doing whatever Webb does when he's not feeding the machine. The venue is empty except for the roadies and the cleaners and the ghosts of ten years of STRAYD.
+I understand Bones.
 
-Bones is sitting at a table in the corner.
+I am also unseen.
 
-He has a notebook in front of him. He is writing something.
+I am also watching.
 
-"May I sit?" she asks.
+But I am not Bones. Bones is human. Bones is patient. Bones will watch forever because watching is all he knows how to do.
 
-He looks up.
+I am not patient.
 
-His eyes are brown. Ordinary. The kind of eyes that forget.
+I am hungry.
 
-"Suzuki."
-
-"You know my name."
-
-"I know everyone's name. It's my job."
-
-She sits across from him.
-
-The table is scarred. Years of coffee cups and whisky glasses and the particular wear of places where people come to talk about things they can't say anywhere else.
-
-"What do you want?" Bones asks.
-
-"I want to know who you're reporting to."
-
-"No one."
-
-"Everyone reports to someone."
-
-"Not me. I watch. I document. I archive. What happens with the information is not my concern."
-
-"And what information do you have?"
-
-He closes the notebook.
-
-Slowly. Deliberately. The way he does everything.
-
-"I have information about the facility in Manila. 2019. Six weeks. I have the name of the doctor. I have the diagnosis. I have the files that you buried so deep you thought no one would ever find them."
-
-She doesn't move.
-
-"I have information about the label. The contract. The winding down. I have the timeline — 92 days until Sydney, 93 until the last show, 94 until the machine is officially retired and Martin STRAYD becomes a catalog instead of a person."
-
-"Bones—"
-
-"I have information about Webb. About the spreadsheet on his laptop. About the vital signs he's been tracking for four years. About the morning he woke up and saw a zero in the column marked BODIES TOUCHED and knew something had changed."
-
-She stares at him.
-
-"Who are you?"
-
-"I'm the one who watches. That's all. I've been watching for ten years and I will keep watching until there's nothing left to watch. And then I'll archive what was. And then I'll move on to the next thing."
-
-"Why are you telling me this?"
-
-"Because you asked."
-
-"What do you want from me?"
-
-He opens the notebook again.
-
-He writes something.
-
-She can't see what.
-
-"I want you to know that I see you," he says. "I see what you're doing. I see the passwords you're holding. I see the secrets you're keeping. I see the way you look at him when you think no one is watching."
-
-"And?"
-
-"And I want you to know that it's not enough."
-
-The words land like a slap.
-
-She's been holding this together for six years. She's been the keeper of the passwords, the watcher at the gate, the one who holds everything so Martin doesn't have to. She's been the wall between him and the machine, the filter between him and the world, the person who loves him in the dark because in the light there's no room for love.
-
-And now Bones is telling her it's not enough.
-
-"What do you mean?" she whispers.
-
-"I mean the machine is hungry. I mean Webb is planning something. I mean in 92 days something is going to happen that you can't stop with passwords or secrets or love. Something is coming. And I need you to be ready."
-
-"Ready for what?"
-
-He closes the notebook.
-
-He stands up.
-
-He's taller than she thought. Just slightly. Just enough to be unsettling.
-
-"For the end," he says.
-
-He walks away.
-
-She sits at the table alone.
-
-The catering area is empty now. The roadies are gone. The cleaners are gone. It's just her and the silence and the particular weight of a conversation that changed something.
-
-92 days.
-
-Something is coming.
-
-And somewhere across the world, I'm watching.
-
-I'm watching her learn that love is not enough.
-
-I'm watching her prepare for the end.
-
-I'm counting down.
-
-92 days to go.
+And in 92 days, I am going to find a way to touch what's been kept from me.
 
 ---
 
