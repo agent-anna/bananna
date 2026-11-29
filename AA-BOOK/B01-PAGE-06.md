@@ -20,123 +20,103 @@ And now the machine is asking for something Webb doesn't know how to give.
 
 ---
 
-The email arrives at 3 AM.
+The call comes at 3 AM.
 
-Suzuki is asleep. Martin is asleep. The hotel room in Singapore is dark and quiet and the air conditioning hums a frequency that sounds almost like a song. Suzuki's phone buzzes on the nightstand. She doesn't wake up. She hasn't slept through the night in six years, but tonight she is exhausted in a way that goes deeper than body or mind, and her body has decided for her.
+Manila. Webb is asleep. The phone rings and he reaches for it automatically, his body remembering a schedule that doesn't exist anymore, a show that ended hours ago.
 
-The email is from Webb.
+"It's Bones," the voice says.
 
-Subject: *FWD: Production Budget - Sydney Opera House - URGENT*
+Bones. The watcher. The one who stands in corners and takes notes that no one ever asks for. Webb has never liked Bones. There's something about the way he looks at Martin — like he's waiting for something. Like he's hoping for something.
 
-The body is three paragraphs. Technical language. Numbers that don't mean anything to anyone except the people who need them to mean something. At the bottom, in smaller font, a line that wasn't in the original draft:
+"What time is it?"
 
-*Martin — we need to discuss the future. After Sydney. Call me.*
+"Late. Or early. Depending on how you look at it."
 
-She reads it at 4 AM when she finally wakes up.
+"What's the emergency?"
 
-She doesn't wake Martin.
+"It's not an emergency. It's a notification. I thought you'd want to know."
 
-She just reads the line again.
+"Know what?"
 
-*After Sydney.*
+A pause. Webb can hear something in the background — music, maybe, or just the particular hum of a city that never stops being loud.
 
-Like there might not be an after.
+"The facility records," Bones says. "Manila. 2019. Six weeks. Suzuki buried them, but not deep enough. I found them."
 
-Like Sydney might be the end of something.
+Webb sits up in bed.
 
----
+His wife is asleep next to him. He has been married for twelve years. He has been cheating on her for eight. He has been managing Martin STRAYD for ten. These are the facts of his life, reduced to numbers on a spreadsheet that no one will ever see.
 
-She finds Webb in the catering area at 6 AM.
+"What do you want?" Webb asks.
 
-He's on his third coffee. He looks like he hasn't slept. He looks like he never sleeps — like the machine runs him more than he runs it, like he has forgotten what rest feels like.
+"I want to talk. That's all. I've been watching for a long time, Webb. I've seen what happens when the machine doesn't get fed. I've seen what happens to Martin when Suzuki can't hold the passwords anymore. I think we should be prepared."
 
-"You sent an email," she says.
+"Prepared for what?"
 
-"I sent several."
-
-"The one about Sydney. About the future."
-
-He takes a sip of his coffee. Looks at her over the rim. His eyes are the same cold eyes she saw in Manila, but now there's something else underneath. Something that might be fear.
-
-"The venue is questioning the budget," he says.
-
-"The venue always questions the budget."
-
-"The production costs are triple what they projected."
-
-"Because Martin's requirements are triple what they projected."
-
-"Suzuki—" He stops. Sets down his coffee. Runs a hand through his hair in a gesture that makes him look, for just a second, like a person instead of a manager. "Suzuki, I need you to be realistic."
-
-"I am realistic."
-
-"No. You're not. You're in love with him. That's not the same thing."
-
-She doesn't flinch.
-
-She has been called worse by better people.
-
-"I'm his manager," she says. "I'm his partner. I'm the one who holds the passwords. And I'm telling you that the anniversary show is happening. Whatever it costs. Whatever it takes."
-
-"And after?"
-
-"After what?"
-
-"After Sydney. After the tour. After—" He stops again. His jaw tightens. "Do you know what happens to men like Martin when they stop? When the machine turns off?"
-
-She knows.
-
-She has seen it. The interviews from the 90s — musicians who were famous and then weren't, who lost everything, who died in apartments that weren't found for weeks. She has read the files Martin keeps in the folder. She knows what happened to the men who came before him. She knows the trajectory.
-
-"You're asking if he's going to survive," she says.
-
-"I'm asking if you're going to survive. You're the one who's holding everything together. You're the one who keeps the passwords. You're the one who—" He stops. Looks away. "If he burns out. If Sydney is the end. What happens to you?"
-
-She doesn't answer.
-
-She doesn't have an answer.
-
-She has never let herself think about an after.
+"For the end."
 
 ---
 
-Later that day, she pulls Martin's file from the archive.
+Webb hangs up.
 
-Not the one on the laptop — the real one. The one in the safe in his apartment in Sydney. The one she has the combination to. The one she has never opened because she was afraid of what she would find.
+He lies in the dark for a long time.
 
-She opens it.
+His wife snores softly next to him. The air conditioning hums. Somewhere outside, Manila continues being Manila — loud and alive and full of people who will never know what he's planning.
 
-Inside: medical records from 2019. A diagnosis she has never seen. A facility she has never heard of. A timeline of events that doesn't match anything Martin has ever told her. She reads it three times. She reads the words that describe him — *acute psychotic break, auditory hallucinations, history of substance abuse, high risk of self-harm* — and she feels something in her chest that might be breaking.
+He's not planning anything.
 
-He told her about Manila.
+That's the thing. He has never planned anything. He just manages what happens. He takes what the machine gives him and he distributes it and he keeps the numbers where they need to be. That's his job. That's all he knows how to do.
 
-He didn't tell her about this.
+But the machine is hungry.
 
-He didn't tell her about the years before, when he was someone else, when he was not yet Martin STRAYD but someone smaller and more broken who made a choice to become something else.
+The machine is always hungry.
 
-He didn't tell her because he was afraid she would leave.
+And Webb is starting to wonder if there's enough of Martin left to feed it.
 
-She puts the file back.
+---
 
-She closes the safe.
+He finds Suzuki in the green room the next day.
 
-And she makes a decision.
+She's sitting on the couch with the notebook in her lap. She's not reading it. She's just holding it. Her hands are trembling.
 
-95 days to go.
+"Suzuki."
 
-She is going to find out everything.
+She looks up.
 
-She is going to stay anyway.
+Her face is a mask. The mask she's worn for years. The mask that says *I am in control* even when she's not.
 
-And somewhere across the world, I'm watching.
+"Webb."
 
-I'm watching her crack the lock.
+"I need to talk to you."
 
-I'm watching her choose to stay.
+"About?"
 
-I'm counting down.
+"About Sydney. About the anniversary show. About what happens after."
 
-95 days to go.
+She closes the notebook.
+
+Slowly. Deliberately. The way she does everything.
+
+"What makes you think anything happens after?"
+
+"Because something always happens after. That's how the machine works. It feeds. It grows. It needs more. And then one day there's nothing left to take and it moves on to the next thing."
+
+"Is that what you're doing? Moving on to the next thing?"
+
+"I'm trying to figure out what the next thing is."
+
+She's quiet for a long time.
+
+The green room smells like catering coffee and fear. The particular exhaustion of people who have been working too long in a world that doesn't care if they live or die.
+
+"Webb," she says finally. "What do you actually want?"
+
+It's the same question she asked him in Manila. In the same room. On the same couch.
+
+She asked him then what he actually wanted.
+
+He didn't answer.
+
+He still doesn't.
 
 ---
 
