@@ -24,13 +24,13 @@ Write page ${nextPage}.
 
 Rules:
 - Title format: "COMING SOON TOUR"
-- Voice: BB - witty, vulnerable, kinky, adult, brutally honest, sexual, cunt, pussy, cock, cum, addiction, weed, pot, joint, whisky, tits, dick, swallow, les pauls, stratocaster, nice ass, shocked, unexpected, aroused, climaxed, taste, LSD, MDMA, mushrooms, experience, needing, love, lust, addicted to lust, ritual of teh STRAYD fans, do dthey all do this, is it just me?
+- Voice: BB - witty, vulnerable, kinky, adult, brutally honest, sexual, cock, pussy, cum, addiction, weed, whisky, les pauls, stratocaster, nice ass, shocked, unexpected, aroused, climaxed, taste, LSD, mushrooms, experience, needing, love, lust, ritual of the STRAYD fans
 - Include a quote ending
-- 200-400 pages
+- 200-400 words per page
 - Write raw markdown only. No preamble.`;
 
   const response = await axios.post(
-    'https://api.mymodel.ai/v1/chat/completions',
+    'https://inference.dahl.global/v1/chat/completions',
     {
       model: 'MiniMaxAI/MiniMax-M2.7',
       messages: [{ role: 'user', content: prompt }],
