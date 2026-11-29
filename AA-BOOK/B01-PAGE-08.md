@@ -4,109 +4,125 @@
 
 ---
 
-# CHAPTER SEVEN: THE BACKSTAGE PASS
+# CHAPTER SEVEN: THE SONG THAT WASN'T FINISHED
 
 ---
 
-Suzuki has a backstage pass.
+File 23.
 
-Not the laminated lanyard with the photo and the barcode — that thing is worthless, it gets her past the first checkpoint and no further. The real backstage pass is mental. It's a map she has been building for six years. Every route. Every door. Every guard's schedule and every manager's blind spot. She knows the building better than the people who work there.
+*Broken Angles.*
 
-She is going to use it.
+The song that wasn't on any album. The song that ended with a hole where the lyrics should have been. The song that Suzuki had played so many times the battery on her walkman wouldn't hold charge anymore.
 
----
+She's in Martin's apartment in Sydney.
 
-Tonight's show is in Singapore.
+It's 6 AM and she's been awake for twenty-six hours and she has flown nine thousand miles and she is sitting on the floor of his living room with his laptop open in front of her and the song playing through speakers that cost more than most cars.
 
-The venue is called the Sands Theatre and it holds two thousand people and every single one of them is here for Martin STRAYD. They started lining up at noon. By the time Suzuki arrives at 5 PM, the line stretches around the block and the energy is the particular manic intensity of people who are about to witness something they will tell their friends about for years.
+She's crying.
 
-She walks past them.
-
-She doesn't look at them.
-
-The fans are the fuel. They are the reason the machine exists. She doesn't judge them. She just doesn't look.
+She can't stop.
 
 ---
 
-Backstage is chaos.
+Martin finds her there when he comes home from the studio.
 
-Roadies running with cables. Managers arguing about setlists. A drummer who is having a panic attack in the corner and no one is paying attention because everyone is having their own crisis. Suzuki moves through it like water through a reef.
+He doesn't say anything. He just walks over and sits down next to her and puts his arm around her shoulders and waits. He's used to finding her like this — crying over songs, crying over him, crying over things she won't explain.
 
-She finds Webb by the rider.
+"What happened?" he asks.
 
-He is eating a sandwich. He looks like he hasn't slept in days.
+"I found it."
 
-"We need to talk," she says.
+"Found what?"
 
-Webb takes a bite of his sandwich. Chews. Swallows.
+"File 23. The extra verse. You never finished it. I know. I've listened to it a thousand times. But I found something else."
 
-"We already talked."
+He goes still.
 
-"About the file. About Sydney. About what's going to happen after."
+"What did you find?"
 
-"Suzuki." He sets down the sandwich. "I don't know what's going to happen after. That's not my job. My job is to keep the machine running until it can't run anymore."
+She turns the laptop toward him.
 
-"And if it can't?"
+It's a voice memo. Date stamped 2019. Two years before Manila. Before the facility. Before any of it.
 
-"Then it can't."
-
-"What are you not telling me?"
-
-He's quiet for a long time.
-
-"The venue in Sydney," Webb says finally. "They're requiring a deposit we don't have. The label is winding down the contract. One more album. Maybe. If the anniversary show performs."
-
-Suzuki goes still.
-
-"He doesn't know," she says.
-
-"He can't know. Not before Sydney. If he knows the machine is dying, he'll destroy himself faster."
-
-"You want me to lie to him."
-
-"I want you to protect him."
+"Play it," she says.
 
 ---
 
-She finds Martin in the dressing room.
+His voice fills the room.
 
-He is sitting in front of a mirror with a guitar across his lap. He is not playing. He is just sitting. Looking at his own reflection like he doesn't recognize it.
+Rough. Unpolished. Recorded on a phone in what sounds like an empty room. No music. No production. Just him and the words and the particular honesty of someone who doesn't know they're being recorded:
 
-"Hey," she says.
+*The extra verse. The one that was supposed to go at the end. The one I could never finish.*
 
-"Hey."
+*A pause. A breath.*
 
-"The show's in an hour."
+*It's about her. The girl who followed me. The one I told to come back in six years. She's seventeen and she doesn't know what she's asking for. She doesn't know what she's getting into. She's standing in a hotel lobby at 3 AM and she looks at me like I'm something worth saving and I know — I know — I'm going to destroy her.*
 
-"I know."
+*Another pause. Long this time.*
 
-She sits on the arm of his chair. Looks at him in the mirror. His eyes are distant. His fingers are still on the strings.
+*I can't stay. That's the word. I can't stay. I have never learned how to stay. Every time I try, I run. Every time someone gets close, I disappear. It's not that I don't want to. It's that I don't know how. I never learned. My father left when I was eight. He walked into the desert and never came back. I learned that love means leaving before you can be left.*
 
-"I love you," she says.
+*The sound of him breathing. Ragged. Wet.*
 
-He turns. Looks at her. Really looks.
+*She's going to come back. I told her to. I gave her a card with a fake name and a fake number and I knew — I knew — she would come anyway. She would find me. She would stay.*
 
-"I know," he says.
+*I don't know what to do with that.*
 
-"I'm not saying it because I need something. I'm saying it because I need you to know."
+*I don't know how to be someone worth staying for.*
 
-"Know what?"
+*The recording ends.*
 
-"That whatever happens in Sydney. Whatever happens after. I'm here. I'm staying."
+---
 
-He doesn't say anything.
+The room is silent.
 
-He just reaches out and puts his hand on the back of her neck and pulls her toward him. She lets herself be pulled. She puts her face against his. She breathes him in.
+The song plays again from the beginning — the version that was supposed to be on the album, the one that ends with the hole, the one she has memorized.
 
-"Stay," he whispers.
+Suzuki is crying.
 
-"I'm trying," she says. "I'm trying so hard."
+Martin is not moving.
 
-The call comes over the headset. Five minutes to showtime.
+"I found it in the archive folder," she says. "The one you told me to delete. I didn't delete it. I just moved it. I've been listening to it for three years."
 
-He stands up. Puts the guitar in its case.
+"Why didn't you tell me?"
+
+"Because you weren't ready."
+
+He laughs. It's a terrible sound.
+
+"I'm not ready now."
+
+"No. But you're running out of time."
+
+She closes the laptop. The silence is louder than the song was. She turns to face him. This man she has loved for six years. This man she has managed for four. This man she has held through breakdowns and facilities and nights when he didn't know her name.
+
+"Sydney," she says.
+
+"What about it?"
+
+"In 93 days. The anniversary show. Sydney Opera House. You're going to play the extra verse. The real one. The one from the recording."
+
+"Suzuki—"
+
+"You're going to finish the song. You're going to tell the truth. And I'm going to be there when you do it."
+
+"And if I can't?"
+
+She puts her hand on his face. Her palm against his cheek. The stubble rough against her skin.
+
+"Then I'll stay anyway."
+
+He closes his eyes.
 
 And somewhere across the world, I'm watching.
+
+I'm watching him hear himself.
+
+I'm watching her hold the truth.
+
+I'm watching them get closer to something that might break them both.
+
+I'm counting down.
 
 93 days to go.
 
