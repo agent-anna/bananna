@@ -4,115 +4,171 @@
 
 ---
 
-# CHAPTER SIX: THE GIRL WHO FOLLOWED
+# CHAPTER SIX: THE BODY
 
 ---
 
-She was seventeen when she first saw him.
+Martin wants to be touched.
 
-Not in person. Not yet. On a screen. A grainy YouTube video from a show in Osaka, 2015, four years before he became Martin STRAYD and she became Suzuki and any of this became real. He was playing guitar in a band no one had heard of. He was young. He was thin. He was alive in a way she had never seen anyone be alive.
+Not like the way the fans touch him — not the grabbing, the scratching, the desperate fingers that leave marks on his arms and his chest and his back like they're trying to prove he was real. Not like the way Webb touches him — the professional distance, the hand on the shoulder that says *you're a product and I manage products*. Not like anything anyone has ever done to him before.
 
-She watched the video nine times in a row.
+He wants Suzuki to touch him.
 
-She didn't know what she was feeling. She was fourteen. She was in the facility. She was supposed to feel nothing — that was the point, that was the treatment, they wanted her to be empty so she wouldn't be broken anymore. But she watched that video and she felt something and it scared her more than anything else ever had.
+He doesn't know how to say this.
 
-She felt like she had found him.
+He's fifty-six years old and he has been famous for ten years and he has had his choice of bodies in every city on every continent and he doesn't know how to say *I want you to touch me like I'm a person and not a thing*.
 
-She felt like he had been waiting for her.
+So he doesn't say it.
 
-She felt like she was going to be sick.
-
----
-
-She learned everything about him.
-
-His real name. His fake name. The name he used before Martin STRAYD and the name he used after. She found old MySpace pages with photos from when he was young and hopeful. She found forum posts from ex-girlfriends who said he was intense and overwhelming and impossible to leave. She found a blog post from his mother that said *he was a beautiful boy who grew into a beautiful man and I wish I could have kept him small*.
-
-She collected him.
-
-Piece by piece. File by file. Secret by secret.
-
-She made a folder on her laptop. She called it "broken angles." She put everything inside it. Every photo. Every interview. Every piece of data she could find.
-
-She was obsessed.
-
-She knew it.
-
-She didn't care.
+He just lies there on the hotel bed in Manila and waits.
 
 ---
 
-The facility released her at seventeen.
+She comes out of the bathroom and he's still lying there.
 
-They said she was better. They said she was ready. They gave her a bus ticket and a phone number for a crisis hotline and a pamphlet about resources for people who had been through what she had been through.
+Same position. Arms at his sides. Eyes on the ceiling. He looks like a painting of a dead man. He looks like something that used to be alive and isn't anymore.
 
-She threw away the pamphlet.
+"You're still in the same place," she says.
 
-She bought a ticket to Bangkok.
+"I'm waiting."
 
-She went to find him.
+"For what?"
+
+He doesn't answer.
+
+She crosses the room. She sits on the edge of the bed. She's wearing his t-shirt — one of the ones from the tour, still damp, smelling like sweat and stage smoke and him. Her legs are bare. Her hair is wet. She has bled through the shirt on the side where her period is heaviest and she doesn't care because he has seen her worse and stayed anyway.
+
+"Martin."
+
+Nothing.
+
+"Martin, look at me."
+
+His eyes move. Slowly. Like it costs him something to look at her.
+
+"What do you want?" she asks.
+
+"I want—"
+
+"Tell me."
+
+"I want you to touch me."
+
+She is quiet for a long time.
+
+The room smells like the bathroom — steam and soap and the particular humidity of places where people try to wash things off. The air conditioning is too cold. She can see the goosebumps on his skin.
+
+"How?" she asks.
+
+"I don't know. Just—" He stops. Swallows. His throat moves in a way that makes her want to put her mouth on it. "I want to feel something that isn't pain. I want to feel something that isn't the stage. I want to feel something that isn't the machine."
+
+She puts her hand on his chest.
+
+Just that.
+
+Palm flat against his sternum. Over the heart that has been beating too fast for too long. Over the skin that is too thin and the bones that are too close and the muscle that doesn't work the way it used to.
+
+She can feel his heartbeat.
+
+She can feel it getting faster.
 
 ---
 
-The Rembrandt Hotel.
+She touches him for an hour.
 
-Six hours in the lobby.
+Not his cock. Not yet. Just his body. Her fingers mapping the terrain of him — the scars he has collected over ten years of STRAYD, the marks from falls and fights and things he won't explain, the particular architecture of a man who has been performing so long he forgot there was supposed to be something underneath.
 
-She watched the beautiful people flow in and out. She watched the elevator doors open and close. She watched and she waited and she felt the particular hunger that had been growing inside her since she was fourteen — the hunger for something real, something true, something that would fill the hole that the facility had tried to empty.
+She touches his face.
 
-She didn't know what she was going to say.
+His jaw. The stubble that is starting to go grey. The hinge where his mouth opens. She traces the lines around his eyes — the years of squinting into stage lights, the damage that no amount of expensive skincare can fix.
 
-She didn't know what she was going to do.
+She touches his throat.
 
-She just knew she had to find him.
+The pulse point. The hollow at the base. The way his adam's apple moves when he swallows. She puts her mouth there and bites gently and he makes a sound — something between a gasp and a moan — and she feels his hands finally, finally move.
 
-The elevator doors opened.
+His hands find her waist.
 
-He came out.
-
-And he saw her.
+He pulls her on top of him.
 
 ---
 
-"You're still here," he said.
+She rides him slow.
 
-"You knew I was here."
+Not like the lobby — not fast and desperate and taking what she needs. This is different. This is him asking for something. This is her giving it.
 
-"I knew you were somewhere." He sat down next to her. Not because he wanted to. Because his legs were tired and the lobby was empty and she was the only thing in the room that looked real. "You've been following me for two years. Three countries. Maybe four. Why?"
+She puts her hands on his chest and she moves and she watches his face. She watches his eyes close and his mouth open and his head press back into the pillow like he's trying to get away from the pleasure and can't. She watches him feel something that isn't pain for the first time in years.
 
-She didn't answer right away.
+He comes inside her.
 
-She was looking at his hands. The guitarist's hands. Callused on the tips from pressing strings. A small scar on his left palm from a gig in Manila. The way his fingers curled around the arm of the couch like they were still holding a guitar even when they weren't.
+Not with a groan. Not with a shout. With a whisper. With a sound that might be her name. With his hands on her hips holding her in place like he never wants it to end.
 
-"You played a song," she said finally. "In Osaka. 2015. On a YouTube video that doesn't exist anymore. You played it like you meant it."
+When it's over, he's crying.
 
-He was quiet.
+She doesn't say anything. She just lies on top of him, her face in his neck, feeling the wetness on his cheeks and the shaking of his body and the particular grief of a man who just remembered he was alive.
 
-The lobby smelled like floor cleaner and air conditioning and the particular loneliness of places where people come to be alone together.
+"94 days," she whispers.
 
-"That was a long time ago."
+"What?"
 
-"The song was about broken angles."
+"To Sydney."
 
-"How did you—"
+"I know."
 
-"I found the extra verse. The one that wasn't on the album. The one that ends with a hole."
+"What do you want to happen in Sydney?"
 
-She pulled the drive from her bag.
+He's quiet for a long time.
 
-Small. Black. Ordinary.
+The air conditioning drips. Somewhere outside, Manila is loud and alive and full of people who will never know what happened in this room.
 
-She had carried it for three years.
+"I want to finish the song," he says finally.
 
-"This is a copy," she said. "The original died in the facility. I memorized every frequency before it did. I made a copy and I've been carrying it ever since."
+"The extra verse?"
 
-He took the drive.
+"The extra verse."
 
-Held it like it was something fragile.
+"You still can't find the word?"
 
-Something that could break.
+"I still can't find the word."
 
-"Come upstairs," he said. "I'll show you the folder."
+She lifts her head. She looks at him. His face is wet and red and more honest than she has ever seen it.
+
+"Stay," she says.
+
+He looks at her.
+
+"What?"
+
+"The word. It's always been stay."
+
+His face does something she doesn't recognize.
+
+Something that might be hope.
+
+Something that might be terror.
+
+"Suzuki—"
+
+"It's the only word that fits. *Can't stay. Won't stay. Never learned how to stay.* It's the word you've been looking for for twenty years."
+
+"Suzuki—"
+
+"Just stay. That's all. Just stay and finish the song and let me see who you are when you're not performing."
+
+He doesn't answer.
+
+He just pulls her down and puts his mouth on hers and kisses her like he's trying to say something he doesn't have words for.
+
+And somewhere across the world, I'm watching.
+
+I'm watching him want to stay.
+
+I'm watching her ask him to stay.
+
+I'm watching them build something out of nothing.
+
+I'm counting down.
+
+94 days to go.
 
 ---
 
