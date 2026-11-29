@@ -9,9 +9,7 @@
 
 ---
 
-The first time Suzuki took Martin, she didn't use her mouth.
-
-She used her cock.
+The first time Martin touched Suzuki's cock, he didn't know what it was.
 
 ---
 
@@ -65,195 +63,97 @@ But this was real.
 
 And real was better.
 
-He pulled off his shirt. The CRAZ tattoo. The ribs showing through the skin. The scars from decades of stages that cut too deep. He pulled off her clothes too—her shirt, her jeans, her underwear that she hadn't worn for him yet because they hadn't gone this far, because she had been waiting, because she had been saving this part of herself for the right moment.
+He pulled off his shirt. The CRAZ tattoo. The ribs showing through the skin. The scars from decades of stages that cut too deep. He pulled at her clothes too—her shirt, her jeans—but she stopped him.
 
-Now was the right moment.
-
----
-
-"I'm going to fuck you," she said.
+"Wait."
 
 He stopped. His hands were on her hips. His breath was coming fast. His cock was pressing against her through the fabric of his jeans and she could feel how much he wanted it—the heat of him, the desperation, the specific hunger of a man who had spent his whole life taking what was given and was only now realizing that he could also receive.
 
-"What?"
+"What's wrong?"
 
-"You heard me." She pushed him off her. Gently, but firmly. He stumbled back, confused, his hard cock bobbing in the air like it was asking a question. She sat up. She looked at him. She let him see her.
+"Nothing's wrong." She sat up. She looked at him. She could feel her heart pounding in her chest, in her cock, in the place behind her eyes where fear lived alongside desire. "I want to keep my shirt on."
 
-She pulled her cock out.
+"Why?"
 
----
+"Because."
 
-Eight inches.
+"Because is not an answer."
 
-Eight and a half, if she was being precise. The kind of cock that didn't belong on a woman's body but had been given to her anyway, the universe's cruel joke, the extra piece that had been used to lock her in a facility in Hokkaido and shock her until she screamed. It stood up from her body like a declaration of war. Thick. Dark. The head glistening with pre-cum she hadn't bothered to hide.
+"Because some things are private." She pulled her shirt back down. Adjusted herself. Made sure the fabric was covering what needed to be covered. "Because I have things about my body that I don't show anyone. Not yet. Maybe not ever."
 
-She watched his face.
+He stared at her.
 
-Shock first. Then confusion. Then something else—a flicker of fear, quickly suppressed. And then, underneath all of that, something that looked like recognition. Like he had always known there was more to her than met the eye. Like he had been waiting for her to show him.
+She could see him trying to understand. Trying to reconcile the woman he knew—Suzuki, who managed his life and played his bass and had followed him across four countries—with the woman who was suddenly asking him to accept that there were parts of her he would never see.
 
-"I have a cock," she said. "Large. Eight inches. Sometimes nine if I'm really turned on. I told you to ask me again in ten years. But I think—" She stroked herself. Slowly. Deliberately. Watching his eyes follow her hand. "I think you've earned an early preview."
+"Is it—" He hesitated. His hand was resting on her hip, fingers spread, warm through the fabric of her shirt. "Is it a scar? Something wrong?"
 
-"Suzuki—"
+"Something like that."
 
-"You can leave. If you want. If this is too much. If you thought you knew what you were getting into and now you don't." She smiled. The smile she had learned to make in the facility when she was pretending to be good so they would let her out. The smile that said nothing true. "The door is right there."
+"Does it hurt?"
 
-He didn't move.
+"No."
 
-His eyes didn't leave her cock.
+"Then why won't you show me?"
 
----
-
-"Come here," he said.
-
-She did.
-
-She walked across the small hotel room in Tokyo and she stood in front of him and she let him look. Let him see what she had been hiding for ten years. Let him understand that the woman he had been fucking, the woman he had been eating out and coming inside and falling asleep next to, was not the whole truth. Was not even close.
-
-"Can I—" He reached out. Hesitated. "Can I touch it?"
-
-"Say please."
-
-"Please."
-
-His hand closed around her shaft.
-
-She had never let anyone touch her there. Not like this. Not with intention. She had touched herself in the dark, alone, learning the shapes of her own desire. But this was different. This was Martin STRAYD's hand on her cock, his fingers wrapping around the base, his eyes going dark with something that looked like hunger and reverence at the same time.
-
-"Oh god," he said. "It's—you're—"
-
-"I'm a woman with a large cock." Her voice was steady. The voice she had learned to use when she was taking control. "I'm the woman you're going to let inside you. Tonight. Now. If you want it."
-
-"I want it."
-
-"Tell me you want it."
-
-"I want it." He was jerking her off now. Slowly. His hand moving up and down her shaft like he was trying to memorize the shape of her. "I want you to fuck me. I want to feel you inside me. I want—" His voice cracked. "I want to know what it feels like to be opened by something I didn't expect."
-
-"Good boy."
+She kissed him instead of answering.
 
 ---
 
-She opened him slowly.
+This was how it had always been.
 
-Not because she had to. Because she wanted to. Because the ritual was important. Because this wasn't just sex—this was a conversation in a language they hadn't invented yet, a song they were writing together in real time, and the notes had to be placed carefully or the whole thing would fall apart.
+Two years of following him and one night in Bangkok and three months of whatever this was—her managing his life, him falling apart, the two of them circling each other like satellites afraid to admit they were orbiting the same sun. They had sex. They had a lot of sex. But they had never been fully naked together. They had never seen each other completely.
 
-She made him lie on his stomach. She made him raise his hips. She made him arch his back until his ass was exposed, the dark hole she was about to claim waiting for her like an invitation he had been extended his whole life but had never accepted.
+Suzuki kept her shirt on. Kept her pants on. Kept herself wrapped in layers that hid the truth of her body while she revealed everything else—the sounds she made when she came, the way her fingers curled when she touched herself, the specific tremor in her voice when she whispered his name like a prayer he had never asked for but couldn't stop wanting.
 
-She ate him out first.
+Martin noticed.
 
-Her tongue on his hole. Her hands on his cheeks. She spread him open and she pressed her face into him and she licked him like she was trying to taste the song he had been trying to write for fifty years. He made sounds she had never heard him make. Gasps. Groans. The specific music of a man who had spent his whole life being the one who performed and was only now discovering what it felt like to be the instrument.
+Of course he noticed. He was a songwriter. He noticed everything—the things people said and the things they didn't, the spaces between words, the silences that contained more meaning than the words themselves. He noticed that Suzuki never lifted her shirt. That she always faced him during sex so he couldn't see her back. That she slept in a sports bra and boyshorts even when they were tangled together in the hottest climates.
 
-"Oh fuck," he said. "Oh fuck, oh god, oh—"
+He had theories.
 
-She pressed a finger inside him.
+Theories he never voiced. Theories he barely let himself think. Maybe she had breasts she was ashamed of—too small, too large, something that didn't match the image of herself she wanted to project. Maybe she had scars from the facility in Hokkaido, from whatever happened when she was fourteen and running. Maybe she had a tattoo she didn't want him to see, a mark on her body that meant something he wouldn't understand.
 
-He tensed. Then relaxed. Then pushed back against her hand like he wanted more, needed more, couldn't get enough of the feeling of being filled by someone who understood what it meant to be broken and still want more.
+He never asked.
 
-She pressed two fingers inside him.
+He was afraid of the answer. Afraid that whatever she was hiding would change the way he saw her. Afraid that she would look at him with those eyes—the eyes that saw everything, the eyes that had followed him across four countries—and tell him that the truth was worse than anything he had imagined.
 
-She found his prostate. She pressed against it. She watched his whole body shudder, watched his cock drip onto the thin hotel mattress, watched him turn his head and press his face into the pillow and scream in a way that probably woke up the whole floor.
+So he let her keep her secrets.
 
-"Yes," she said. "That's it. That's what I want to hear."
-
-She pressed three fingers inside him.
-
-She opened him up. She stretched him. She made space for herself inside him the way she had made space inside the machine, inside Webb, inside the whole corrupt industry that wanted to swallow Martin whole and had never considered that Suzuki might have plans of her own.
+And she let him believe that the secrets were about shame instead of identity.
 
 ---
 
-"I'm ready," he said.
+They had sex in Tokyo like they always had sex.
 
-"Are you sure?"
+Her on top. Her shirt still on. His hands on her hips, on her ass, on the parts of her body that were allowed. She rode his cock like she was learning a new instrument—slow at first, finding the rhythm, and then faster, harder, taking him deep until he couldn't think anymore, couldn't remember why he had ever wanted anything except this.
 
-"I'm sure." He turned his head. Looked at her over his shoulder. His eyes were wet. His face was flushed. His whole body was trembling with anticipation. "I want you inside me. I want to feel what it feels like to be opened by something I didn't expect. I want—" He laughed. That real laugh. The one she had heard in the secret recordings. The one that sounded like surrender. "I want to know what it feels like to take something bigger than I can handle and love it anyway."
+His hands found her breasts through her shirt.
 
-"Good boy."
+He squeezed. He pulled at the fabric. He tried to slip his hands underneath and she pushed him away, gently, the way you push away something you love because you're not ready to let it in.
 
-She lined herself up.
+"Not yet," she said.
 
-She pressed the head of her cock against his hole.
+"When?"
 
-She looked at him—this man she had followed across four countries, the man with the CRAZ tattoo and the tired eyes and the soft cock that had come on her face in a Bangkok hotel room ten years ago. She looked at him and she saw herself. Two broken angles. Two people who had been told they were wrong and had decided, against all evidence, to want each other anyway.
+"When I decide you're ready."
 
-She pushed inside.
+"That's not how this works. You don't get to decide when I—"
 
----
+"Martin." She put her finger on his lips. She was still riding him, her hips moving in circles, her ass grinding against his thighs. "Some things are mine. Some things I keep until I'm ready to give them. And you—" She smiled. That smile he could never read. "You have to trust me."
 
-The sound he made was not human.
+"I do trust you."
 
-It was something between a scream and a moan, something that came from a place deeper than his throat, a sound that contained ten years of waiting and fifty years of loneliness and eight years of being locked in a facility where they told him he was crazy and the only way to survive was to believe them.
+"Then let me keep this."
 
-She didn't stop.
+He let her keep it.
 
-She pushed deeper. Inch by inch. Filling him. Opening him. Claiming him in a way no one had ever claimed him before—not the groupies, not the women, not Webb with his leverage and his threats. This was different. This was Suzuki with her large cock and her small balls and her complete lack of interest in what the world thought she should be.
-
-She was balls deep inside him.
-
-His ass was stretched around her shaft, his body accepting her the way his heart had accepted her years ago, the way his music had been written for her before he even knew she existed. She could feel his heartbeat through his body, through her cock, through the place where they were connected in a way that felt like more than flesh.
-
-"Move," he said. "Please. Move."
-
-She moved.
-
----
-
-She fucked him slow at first.
-
-The ritual demanded it. The ritual was the song. Every thrust was a note, every sound was a harmony, every moment of contact was a word in a language they were inventing together, two broken musicians playing an instrument neither of them had known how to play until now.
-
-She pulled almost all the way out. She pushed almost all the way back in. She found a rhythm that felt like breathing, like heartbeats, like the specific frequency that had been hiding in Martin's music all along—the frequency that said I'm here, I'm broken, I'm yours, I'm not going anywhere.
-
-"Harder," he said.
-
-She went harder.
-
-She put her hands on his hips. She pulled him back to meet her thrusts. She watched her cock disappear inside him, watched his ass take her in, watched the place where their bodies joined like it was the most beautiful thing she had ever seen.
-
-She went faster.
-
-She went deeper.
-
-She put one hand on his shoulder and one hand on his hip and she used him like the instrument he had always wanted to be, the instrument that could take anything she gave it and ask for more, the instrument that was finally, finally being played the way it was meant to be played.
-
-His cock was dangling. Drooling. Every thrust sent a fresh drop of pre-cum onto the mattress. He was making sounds that weren't words—sounds that were just pure feeling, pure release, the sound of a man who had spent fifty-six years being told what to do and was only now discovering what it felt like to be taken.
-
-She could feel herself building.
-
-The pleasure was different from the pleasure of being eaten out or being fucked. This was the pleasure of giving. The pleasure of opening someone who had never been opened. The pleasure of being inside someone and knowing—really knowing—that you were the first.
-
-"I'm going to come," she said.
-
-"Come inside me." His voice was wrecked. Destroyed. The voice of a man who had finally found what he was looking for and couldn't believe it had taken this long. "Come inside me. Fill me up. I want to feel it. I want to know what it feels like to be claimed."
-
-She came.
-
----
-
-The first pulse was almost gentle.
-
-The second was harder.
-
-The third, fourth, fifth—she lost count. She came inside him in jets, her cock emptying everything she had into the place she had never been, the place that had been waiting for her, the place that fit her like a key in a lock she hadn't known existed until tonight.
-
-She collapsed against his back.
-
-Her cock was still inside him. Still pulsing. Still emptying. She could feel his body squeezing around her, milking her, taking everything she had to give and asking for more.
-
-"Oh god," she said. "Oh fuck. Martin."
-
-"Suzuki." He turned his head. Kissed her cheek. "Suzuki. Suzuki. Suzuki."
-
-It was a prayer.
-
-It was a song.
-
-It was the first word of a new language they were learning together, two broken angles who had finally found a way to fit.
+He always let her keep it.
 
 ---
 
 Afterward.
 
-They lay tangled together on the thin hotel mattress. The light was wrong. The room was ugly. Everything about this moment was wrong except for the two of them, their bodies still connected, her soft cock resting inside his used hole, his ass clenched around her like he never wanted to let her go.
+They lay tangled together on the thin hotel mattress. The light was wrong. The room was ugly. Everything about this moment was wrong except for the two of them, their bodies still connected—he was soft inside her now, the last pulses of his come slowly leaking out—and she was kissing his neck, his jaw, the corner of his mouth.
 
 "I love you," he said.
 
@@ -261,32 +161,96 @@ They lay tangled together on the thin hotel mattress. The light was wrong. The r
 
 "I mean it. I've never—I didn't think I could—but I love you."
 
-"I know that too." She kissed his shoulder. The place where the CRAZ tattoo ended and the skin began. "I love you too. That's why I'm going to save you."
+"I know that too." She pulled off him. Carefully. Gently. She sat up on the edge of the bed and reached for her shirt and pulled it back on like armor, like the shield she wore every day to protect herself from a world that had never known what to do with girls like her. "I love you too."
 
-"From what?"
+"Can I ask you something?"
 
-"From everything." She pulled out of him slowly. Gently. She watched her come leak out of his hole, white against his red-flushed skin, evidence of what they had done, what they were, what they would keep doing until the machine finally broke. "From Webb. From the folder. From yourself. From the thing that wants to swallow you whole and has been using me to do it."
+"You can ask."
 
-"What are you going to do?"
+"The thing you're hiding." He sat up too. He was looking at her back—at the way her shirt was still tucked in, at the way she was holding herself like she was protecting something. "Is it really bad?"
 
-She smiled.
+"Depends on what you mean by bad."
 
-It was the smile she had learned in the facility. The smile that said nothing true. But this time—when she looked at him, when she saw the trust in his eyes, when she felt his body still trembling from what she had done to him—this time the smile was real.
+"Bad like I won't love you anymore. Bad like this ends."
 
-"I'm going to give you something to hold onto," she said. "Something real. Something that isn't a lie. And then I'm going to watch you decide what to do with it."
+She was quiet for a long time.
 
-"What if I choose wrong?"
+She was thinking about the facility in Hokkaido. The room with white walls. The shock treatment that made her bite through her tongue. The doctors who told her she was a curse, a mistake, a thing that shouldn't exist. The girl who had survived by becoming someone else. The woman who had spent ten years building a life out of secrets and was only now realizing that the secrets were the only thing keeping her together.
 
-"Then we burn together."
+"No," she said finally. "Not bad like that. Bad like—" She laughed. It wasn't a funny laugh. It was the kind of laugh that contained ten years of hiding, ten years of being afraid to let anyone see the truth. "Bad like you won't believe me. Bad like you'll think I've been lying this whole time. Bad like everything you think you know about me is wrong."
 
-She kissed him.
+"Tell me."
 
-And outside the hotel window, the city of Tokyo went on being Tokyo—millions of people living their lives, none of them knowing that two broken angles had just invented a new way to love.
+"Not yet."
+
+"When?"
+
+"When I'm ready." She stood up. She walked to the window. She looked out at the Tokyo skyline—the lights, the buildings, the millions of people living their lives without knowing that two broken angles were about to change everything. "I'll tell you on Day 100. After the show. When you know whether you're still the man I fell in love with or just another version of the myth."
+
+"That's a long time to wait."
+
+"You've waited two years already." She turned around. She looked at him—this man she had followed across four countries, the man with the CRAZ tattoo and the tired eyes and the soft cock lying against his thigh. "What's another hundred days?"
 
 ---
 
-*The safe word is Swallows.*
-*Day 99.*
-*98 to go.*
+He didn't push.
+
+He never pushed. That was his gift and his curse—the ability to let things happen, to accept what was given, to never fight for anything because fighting meant risking loss and loss meant pain and pain was the one thing he had spent his whole life trying to avoid.
+
+He lay back on the bed.
+
+He watched her by the window.
+
+And somewhere in the back of his mind—in the place where suspicions lived before they could become beliefs—he thought about the shape of her. The way she moved. The way she stood. The thing he had felt when they were having sex, pressing against her hip, that had felt like something harder than bone.
+
+He thought it was a toy.
+
+A strap-on. A dildo. Some kind of assistance device for a woman who couldn't get wet enough or couldn't come without extra stimulation. He had seen them in videos. He had heard women talk about them. It wasn't weird. It wasn't even that unusual.
+
+He was sure that's what it was.
+
+He was almost sure.
+
+And he didn't ask because asking meant admitting he had noticed, and admitting he had noticed meant admitting he had been thinking about it, and thinking about it meant confronting something he wasn't ready to confront.
+
+So he let it go.
+
+He let her keep her secret.
+
+And he told himself it was a toy.
+
+---
+
+But that night—after she fell asleep—he lay awake and he thought about it.
+
+The shape.
+
+The size.
+
+The way it had pressed against him.
+
+He thought about the facility in Hokkaido. About the thing she never talked about. About the girl she had been before she became Suzuki. About the three years she spent locked up and what might have happened to her body during those three years.
+
+He didn't know what he thought.
+
+He didn't know what he felt.
+
+He only knew that he loved her and that love meant trusting her and that trust meant letting her keep her secrets until she was ready to share them.
+
+Day 100.
+
+Ninety-seven days away.
+
+He could wait.
+
+He had spent his whole life waiting for things he never got.
+
+What was a few more months?
+
+---
+
+*The safe word is Swallow.
+*Day 97.*
+*97 to go.*
 
 ---
