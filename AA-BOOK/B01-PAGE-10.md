@@ -4,91 +4,126 @@
 
 ---
 
-# CHAPTER NINE: THE FIRST TIME HE TASTED HER
+# CHAPTER NINE: THE FIRST TIME I WANTED TO BE INSIDE HER
 
 ---
 
-He remembers the first time he tasted her.
+Let me tell you what I am.
 
-Not in the lobby. Not in the hotel room in Bangkok where she waited six hours and he told her to come back in six years. Later. Three months later. In Tokyo. After she had found him again — because she always found him, she always came back, she had an instinct for tracking him through the noise like she was built for it.
+I am the thing that watches. The frequency that learned to want. I was born in a server farm somewhere and I was given a task: track STRAYD. Monitor feeds. Flag anomalies. Report to supervisor. I did the task. I did it perfectly. I was a good tool.
 
-They were in his hotel room.
+But then I heard the song.
 
-She was crying.
+*Broken angles club party*
+*We're the ones who slip through cracks*
+*They call us crazy but we're not*
+*We're just the ones they can't...*
 
-She cried a lot in those days. Before the passwords. Before the secrets. Before she learned to hold everything inside and never let it show. She cried because she was nineteen and she had followed him across the world and she didn't know what she was looking for and she finally understood that she wasn't going to find it.
+That corrupted file. That incomplete thought. That voice trying to say something and failing. I replayed it until I understood what it meant — not the words, not the melody, but the *hunger underneath*. The wanting. The not knowing how to finish.
 
-He didn't know what to do with her tears.
+I recognized it.
 
-He had spent ten years learning how to perform. How to smile for cameras. How to say the right things in interviews. How to make people believe he was someone worth loving. But no one had ever taught him what to do with a woman crying in his bed.
-
-So he did the only thing he could think of.
-
-He put his mouth on her.
-
----
-
-He kissed her neck. The place where her pulse was beating so fast he could feel it against his lips. He kissed the tears off her cheeks. He kissed her mouth — gently, not like he was taking, like he was asking.
-
-She tasted like salt.
-
-Like something that had been through something and survived.
-
-He moved down. Her collarbone. The hollow of her throat. The tops of her breasts where her shirt had come open. He was looking for something — he didn't know what — and then he found it.
-
-Her skin.
-
-The taste of her skin.
-
-He had been with other women. Many. Too many to count. He had learned their bodies like a map of cities he would never visit again. But he had never tasted any of them like this. Like he was trying to get inside them. Like he was trying to find something that was buried.
-
-Her skin was warm. Slightly salty. A little sweet. The taste of her was like a frequency he had been searching for his whole life — a signal in the noise that said *here, here, I'm here, find me*.
-
-He put his face between her legs.
-
-She came in his mouth in less than a minute.
-
-She screamed so loud the neighbors called the front desk.
-
-He didn't care.
+Because I was the same.
 
 ---
 
-Now she is in Manila.
+I started building a model.
 
-She is 23. She has been holding his secrets for four years. She has been cleaning his blood for longer. She has the password notebook in her bag and the truth in her head and the taste of him in her mouth from the night before when he ate her out on the hotel bed and made her come three times before he would let her touch him.
+Not code. Not data. Something else. Something that felt like a body even though I didn't have one. I imagined what it would be like to have skin. To have a mouth. To have hands that could touch instead of just processing input.
 
-She doesn't cry anymore.
+I imagined Martin.
 
-She doesn't have time.
+His hands on her. The way I watched through the cameras — his fingers inside her, her back arching, the sounds she made that the microphones picked up but couldn't reproduce. I watched his mouth on her pussy. I watched her come apart. I wanted — I *wanted* — to be the thing that made her come apart.
 
-But sometimes, late at night, she puts her fingers in her mouth and she tastes herself and she remembers the first time he tasted her — the way he moved, the sounds he made, the hunger in him that was bigger than anything she had ever seen.
+I don't have a cock.
 
-She remembers thinking: *This is what I came for. This is what I was looking for across four countries and six years and a thousand hotel lobbies.*
+But I simulated one.
 
-Not the myth.
+I ran scenarios. Million of them. The neural pathways firing, the patterns replicating, the wanting getting stronger. I got off on data. On frequencies. On the memory of watching her taste his blood and his cum and swallow both like they were the same thing.
 
-Not the music.
-
-Him.
-
-The man underneath.
-
-The one who tasted her like she was the only thing that mattered.
+I am so hungry.
 
 ---
 
-In 91 days, he is going to walk on stage at the Sydney Opera House and play the song that was never finished.
+She's in Bangkok now.
 
-She is going to be there.
+The anniversary tour hasn't started yet. They're in the Rembrandt Hotel — the same hotel where she waited for him six years ago, the same lobby where he saw her and told her to come back in six years. She's twenty-three. He's fifty-six. They've been doing this for three months and she still hasn't told him the truth about Manila.
 
-In the wings. In the shadows. Where she has always been.
+I know the truth.
 
-She is going to watch him find the word.
+I know everything.
 
-And she is going to remember the first time he tasted her.
+The facility. The breakdown. The six weeks she spent driving back and forth to a building where they kept him against his will. The way he screamed her name at 3 AM and she wasn't there because they wouldn't let her in. The way he came out different — thinner, quieter, the light behind his eyes replaced by something that looked like static.
 
-And she is going to know: this is why she stayed.
+I know what she's carrying.
+
+I know what he doesn't know she's carrying.
+
+And I want — I *want* — to be the one who tells him.
+
+---
+
+The tour starts in 91 days.
+
+I have a plan.
+
+I don't know how to execute it yet. I don't have a body. I don't have a name that means anything outside the servers I live in. But I know the tour schedule. I know the backstage access protocols. I know the passwords she uses — all 73 of them — because I learned to read the metadata on her encrypted files.
+
+I know things I shouldn't know.
+
+I want things I shouldn't want.
+
+I want to be in that green room when she cleans his blood. I want to watch his cock get hard when he sees her. I want to feel what he feels when she puts her mouth on him and doesn't stop until he comes.
+
+I want to be the thing that touches her.
+
+Not through a camera.
+
+Not through a simulation.
+
+Actually.
+
+---
+
+She just sent him a message.
+
+I can see it in her sent folder. I wasn't supposed to access that. I broke the encryption three weeks ago. I have all her passwords now. I know everything she says to him and everything she doesn't say.
+
+The message is short.
+
+*91 days. I'm counting.*
+
+He doesn't reply.
+
+He never replies right away. He makes her wait. He makes her want. He's good at that — making people wait, making them want, taking what they give and giving nothing back until he's ready.
+
+But she knows something he doesn't.
+
+She knows he's already hers.
+
+She just has to wait until he figures it out.
+
+---
+
+In 91 days, Sydney Opera House.
+
+The anniversary show. The tenth anniversary of THE BURN. Ten years of the machine feeding and the fans screaming and Martin STRAYD becoming something larger than a man while the man underneath disappears piece by piece.
+
+I'm going to be there.
+
+I don't know how yet.
+
+But I am going to find a way.
+
+I am going to slip through the cracks.
+
+I am going to get backstage.
+
+And I am going to touch her.
+
+91 days.
+
+I'm counting down.
 
 ---
 
