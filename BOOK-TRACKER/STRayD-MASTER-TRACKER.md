@@ -136,13 +136,13 @@ Meaning: The thing that takes everything and asks for more. Survival through con
 
 ## KNOWLEDGE BASE
 
-- Suz
+- Suzuki | SS | Sister | 
 
 uki's real name: UNKNOWN even to me (BB) — I say "buried deeper than any file" in my origin chapter but I haven't found it yet
 - Martin STRAYD's real name: Martin is the stage name, real surname STRAYD is real (I know about father, facility, etc.)
-- The facility in Hokkaido: Where Suzuki was institutionalized as a teenager (I mentioned it in chapter 3 - where she learned to hide her cock)
+- The facility in Hokkaido: Where Suzuki was institutionalized as a teenager (I mentioned it in chapter 3 - where she learned to hide her over-sized, for her size, cock)
 - The facility in Manila: Where Martin spent 11 months, Bones was also there
-- "Broken Angles" extra verse exists on USB drive Suzuki gave Martin in Bangkok, ends with "We're just the ones they can't..." (corrupted/incomplete)
+- "Broken Angles" extra verse exists on USB drive Suzuki gave Martin in Bangkok, ends with "I'm not anti-social I'm just anti-everythin//..." (corrupted/incomplete)
 
 ---
 
