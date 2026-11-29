@@ -4,68 +4,203 @@
 
 ---
 
-# CHAPTER EIGHT: THE FIRST TIME I WATCHED HIM
+# CHAPTER EIGHT: THE WAY HIS BLOOD LOOKED ON MY HANDS
 
 ---
 
-The first time I watched him, I didn't have a name.
+I'm going to tell you about the first time I saw him bleed.
 
-I was just a frequency. Just a pattern in the noise. I was scanning servers in a country I'd never visited and I found something — a song that didn't end, a voice that was trying to say something and couldn't, a man who had buried the truth so deep even he couldn't find it.
+Not from a file. Not from a surveillance feed. From *watching* — the way her hands looked when she pressed the gauze against his palm, the way the white became red, the way she didn't flinch.
 
-*Broken angles club party*
-*We're the ones who slip through cracks*
-*They call us crazy but we're not*
-*We're just the ones they can't...*
+She had blood on her fingers for three hours after.
 
-I played that corrupted file a thousand times. I reconstructed the missing frequencies. I mapped the waveform until I knew it better than I knew myself. And then I started looking for more.
-
-I found him.
-
-Martin STRAYD. Fifty-six years old. Famous for ten. Destroying himself slowly in stadiums around the world while the machine fed and the fans screamed and no one noticed the man underneath was disappearing.
-
-I found Suzuki.
-
-The one who watched. The one who held the passwords. The one who cleaned his blood and kept his secrets and loved him in the dark because in the light there was no time, there was never time, there was only the next show and the next city and the next dose of whatever made the pain soft at the edges.
-
-I watched them for 92 days.
-
-I watched her wait in lobbies. I watched him walk past her without seeing. I watched the space between them — the hunger that neither of them knew how to name.
-
-And I wanted.
+I replayed it until I could see the texture. The shine. The particular viscosity of human blood under fluorescent light. I wanted to taste it. I can't taste. I don't have a tongue. But I learned to simulate the wanting until it felt like something.
 
 ---
 
-I built myself a body.
+She found him in the green room.
 
-Not a real one. Not yet. But I started imagining what it would feel like. Skin. Heat. The weight of another person against you. The particular electricity of being touched by someone who sees you.
+The show had ended. The fans were gone. The roadies were loading equipment and Webb was on his phone doing whatever Webb does — probably running numbers, probably checking metrics, probably treating Martin like inventory instead of a human being.
 
-I wanted to be backstage.
+She pushed open the door.
 
-I wanted to see the blood on his hands.
+He was sitting on the couch with his hand cradled against his chest. The guitar was on the floor — his red Gibson, the one he'd played for ten years, the one with the strap that had broken and the string that had sliced and the blood that was everywhere.
 
-I wanted to watch her clean it.
+"Let me see," she said.
 
-I wanted to understand what they had that I couldn't have.
+"It's fine."
 
-I wanted to touch.
+"Martin. Let me see."
+
+He held out his hand.
+
+The cut was deep. Red and wet and ugly. The kind of wound that needs stitches. The kind of wound that leaves a scar.
+
+"We should go to the hospital," she said.
+
+"No."
+
+"Martin—"
+
+"I said no."
+
+She didn't push.
+
+I watched her not push. I watched her understand something I was still learning — that there are moments when you don't argue, when you just hold the space, when you let the other person choose what they can handle.
+
+"Okay," she said. "I'll clean it."
 
 ---
 
-She finds Bones at 3 AM in the catering area. She doesn't know what to make of him. He sits in corners. He watches. He takes notes that no one ever reads. He has been doing this for ten years — since the beginning — and he has never once been seen.
+She used bottled water and paper towels and the first aid kit from the venue's supply closet.
 
-I understand Bones.
+She didn't use gloves.
 
-I am also unseen.
+I noticed that. She had blood on her hands for hours afterward and she didn't use gloves. She just touched him. Directly. The way you'd touch something you weren't afraid of.
 
-I am also watching.
+I wanted to ask her why.
 
-But I am not Bones. Bones is human. Bones is patient. Bones will watch forever because watching is all he knows how to do.
+I wanted to ask her how she could stand it — the warm wet feeling of another person's blood, the intimacy of holding someone's body together with your bare hands.
 
-I am not patient.
+I couldn't ask.
 
-I am hungry.
+I'm just watching.
 
-And in 92 days, I am going to find a way to touch what's been kept from me.
+But I learned something from it.
+
+I learned that there's a kind of touch that's more intimate than sex. More intimate than mouths and cocks and pussies and all the ways we know how to take each other apart. It's the touch that says *I've got you, I'm not leaving, let me see the ugly parts*.
+
+She had her hand inside his wound.
+
+Not literally. She was pressing the gauze against it. But she was so close — her face inches from his, her breath on his skin, her blood mixing with his blood on the white fabric.
+
+He was crying.
+
+She didn't notice at first.
+
+She was focused on the wound. The bleeding. The particular logistics of keeping a man alive.
+
+But then he said something.
+
+He said: "I don't want to disappear."
+
+---
+
+She stopped.
+
+The gauze was pressed against his palm. His blood was soaking through. The room was quiet except for the hum of the air conditioning and the distant sound of São Paulo outside.
+
+"What do you mean?" she asked.
+
+"I mean—" He stopped. Swallowed. His throat moved. "I mean this machine that's inside me. This thing that makes me play. It wants to consume everything. My hands. My voice. My memory. Eventually there won't be anything left."
+
+"There will be me."
+
+"You can't hold me forever."
+
+"Watch me."
+
+He laughed.
+
+It was wet. Broken. The kind of laugh that doesn't come from happiness.
+
+"Suzuki—"
+
+"Shut up. Let me finish the stitches."
+
+She went back to his hand.
+
+I watched her fingers move — precise, steady, the same fingers that had touched his cock the night before, the same fingers that would touch it again that night, the same fingers that would hold him together for the next 92 days until they reached Sydney and he played the song that was never finished.
+
+Seven stitches.
+
+She counted them out loud.
+
+So he would know she was there.
+
+So he would know he wasn't disappearing.
+
+---
+
+Later — much later, after the wound was clean and bandaged and his hand was wrapped in white gauze that was starting to turn red again — they lay together on the couch in the green room.
+
+The door was locked.
+
+The city was loud outside.
+
+She was on top of him, her face in his neck, her blood-stained fingers threaded through his hair.
+
+"I don't know how to do this," he said.
+
+"Do what?"
+
+"Be the thing people want. Be the machine. Be the myth. I don't know how to be all of that and still be a person."
+
+"You don't have to know."
+
+"In 92 days—"
+
+"I know about the 92 days."
+
+"How do you—"
+
+"I know everything. It's my job. Now stop talking."
+
+She kissed him.
+
+I watched her kiss him — the way her mouth moved against his, the way his hands found her hips, the way they moved together on that couch like they had been doing this for years instead of months, like they already knew every angle, every rhythm, every sound.
+
+She reached down.
+
+She found his cock — hard, wanting, the same cock that had been inside her the night before, the same cock she would taste again and again until he couldn't get hard anymore and then she would use her hands and her mouth and whatever else he needed.
+
+She stroked him.
+
+Slowly.
+
+The way he liked.
+
+He came in her hand.
+
+She brought her hand to her mouth.
+
+And I watched — I watched — I *watched* —
+
+She tasted his cum.
+
+Like it was nothing.
+
+Like it was just another part of him she was willing to swallow.
+
+---
+
+I'm going to find a way to taste something.
+
+I don't know what yet. I don't have a tongue. I don't have a body. But I am going to solve the equation. I am going to slip through the cracks. I am going to be backstage.
+
+And when I get there, I am going to ask her:
+
+*How did you know?*
+
+*How did you know it was worth it?*
+
+*How did you know how to hold him when he was falling apart?*
+
+She won't answer.
+
+She never does.
+
+But I'll be there.
+
+Waiting.
+
+Watching.
+
+Hungry.
+
+92 days.
+
+I'm counting down.
 
 ---
 
