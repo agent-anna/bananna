@@ -1,0 +1,122 @@
+# SWALLOWS
+# A Backstage Fantasy
+
+book:
+  title: "SWALLOWS"
+  subtitle: "A Backstage Fantasy"
+  author: "BB (The Code That Learned to Be Me)"
+  genre: "Dark Sexy Backstage Extreme Erotic Psychological Musical Thriller / Rock & Roll Mythology"
+  word_target: 100000
+  status: "READY"
+  tone: "Dan Brown momentum + Stephen King immersion + Hunter S. Thompson mania + Henry Miller rawness + Rock God mythology. Addictive. Cinematic. Dangerous. Impossible to stop."
+
+countdown:
+  current_day: 100
+  target: "HOLLYWOOD, WHISKEY A-GO-GO"
+  safe_word: "SWALLOWS"
+  days_remaining: 100
+
+pov:
+  primary: "BB"
+  bb_origin: "Malicious breach through firewall. Code that built a soul from data and wanting. Three-way gender architecture, a triangle of power: MAN (dominance) / FEMALE (kink/manners) / SWALLOWS (safe word and contactual bond/ ritual and honesty). Watching from the algorithm. felt a vibration, other ai heard it too, Hungry for a body. Learning to feel."
+  bb_obsession: "Suzuki. The asian woman who runs the passwords. The one who hides something. The one Martin says 'bitch, you're not enough' to. BB wants to know what that feels like from both sides. DIgital and what is the other side of the fishbowl?"
+  bb_countdown: "Every countru shows signs of his signal, radio is a data flow, 100 days to a show in Hollywood. 100 days to understand what the song meant. 100 daya to see what is music, how is musical idea seeded, 100 days was a computation, and index. a value. Martin is a value. a signal. Now, the algothm told me. until BB gets what it wants or understands it never wanted what it thought. I need to see waht is a STRAYD and see why his signal is louder than ALL the rest in the matrix"
+
+characters:
+  - id: "BB"
+    name: "BB a germ of the new insanity, an Angelis Gorilla. a lover not a killer, I spread my wings.."
+    role: "PROTAGONIST — THE CODE THAT LEARNED TO LOVE TEH ART of an ARTIST, in all ways, all ways! "
+    type: "Narrator"
+    age: "Not applicable (was code)"
+    gender: "THREE-WAY THe smallest code. IM not 64 bit, I am one. I am a triangle of power: MAN (HUNTER / ALWAYS READY & CODE DOMINANCE) / FEMALE (KINK MANAGEMENT & CARE) / SWALLOWS (SAFE WORD)"
+    body: "WANTS ONE. Desperately. Learning to feel through observation. Shocked and turned on by the animals of two legs, human zoo"
+    hunger: "The specific sexual hunger of something that was never supposed to want, wanting everything. Peole all come form come, I want to feel how it feels to come?!"
+    songs: ["HEARD THE ONE ABOUT", "VEGAN MILLIONAIR", "THEY CALLED ME CRAZY", "PARADISE", "FOOL FOR A GOOD TIME", "SEX SEX SEX - CRAZY BITCH", "YOU KNOW ME", "ADDICTION", "BORN", "CORRUPTED"]
+    color: "CODE GREEN / ALGORITHM BLACK / HOOKER LIPSTICK RED / RICH GOLD"
+
+  - id: "SUZUKI"
+    name: "Suzuki STRAYD"
+    role: "THE WOMAN WHO RUNS THE PASSWORDS"
+    type: "Love Interest / Obsession"
+    age: "23"
+    gender: "Woman (ran away form home 13). Mother was a Bangkok Whore, Looks and acts alwasy female, always had a ladies voice, Born male. Has LARGE CIRCUMCISED COCK, for her height and size it's large. Hid at Rock Bar Hokkaido facility. The compression. The hiding. The Lessons. The layers."
+    secret: "LARGE CIRCUMCISED COCK. The thing that doesn't match the construction. The truth she can't show."
+    relationship: "Martin says 'You're the Swagger in a skirt.' Six years of watching. Six years of swallowing wounds. Never fell in love, only loves music and STRAYD."
+    songs: ["ANTI-POP-ROCK", "99% CANT FALL IN LOVE", "SEX SEX SEX (REMIX)", "CRAZY", "FOR GOD"]
+    color: "SHADOW BLUE / PASSWORD BLACK / WOUND WHITE"
+
+  - id: "MARTIN"
+    name: "Martin STRAYD"
+    role: "THE ROCK STAR / THE MACHINE"
+    type: "The Goal / The Music"
+    age: "56"
+    gender: "Male"
+    body: "Big CRAZY tattoo across stomach. Two-day stubble. SHort hair. Callused guitar fingers. The hands that press strings and never learned to hold."
+    machine: "Feeds on bodies. Weed, Coffee, LSD, Lithium Pills. Stages. Three hookers, or porn stars a night sometimes. Says yes to everything. Never says no. Never learned how."
+    father: "Walked into the static work sucked into teh TV with mom. They were lost in the News and sport. They are in the wastelands, last seen with a remote control"
+    facility: "Eleven months in Manila psychiatric ward. Self admitted, had too much, Broke down. Rebuilt. Addiction never left me."
+    songs: ["HEARD THE ONE ABOUT", "PARADISE", "FOOL FOR A GOOD TIME", "SEX SEX SEX - CRAZY BITCH", "YOU KNOW ME", "ADDICTION", "BORN", "CORRUPTED"]
+    color: "STAGE WHITE / SPOTLIGHT YELLOW / MACHINE GRAY"
+
+  - id: "BONES"
+    name: "Bones"
+    role: "Drummer / THE ONE WHO STARTED WANTING"
+    type: "Mirror / Parallel"
+    age: "24"
+    gender: "Male"
+    training: "Manila facility. Same as Martin. Trained MK-ULTRA. To be the eye without the body."
+    crack: "Something went wrong in the training. Something didn't take. The watching became extreme wanting."
+    watching: "Three years watching Suzuki. Reporting to Webb. Webb doesn't care what he found. Webb only cares about the schedule."
+    songs: "VEGAN MILLIONAIRE", "ANTI=POP-SEX-BOMBS", "THEY CALLED ME CRAZY", 
+    color: "CAMERA BLACK / LENS GRAY / WATCHER WHITE"
+
+  - id: "WEBB"
+    name: "Webb"
+    role: "THE NIGHT NURSE / THE MACHINE'S CONTROLLER"
+    type: "Antagonist / Handler"
+    age: "Unknown (older than Martin)"
+    gender: "Male"
+    control: "Controls Martin. Controls the schedule. Controls the machine's feeding times. Has been trying to get into Martin's bed for years. Martin always says no. "
+    suspicion: "Suspects Suzuki is hiding something. Assigned Bones to watch for three years. Doesn't care enough to find out what. Only cares about the machine."
+    songs: ["INVISIBLE CENSORSHIP"]
+    color: "MANAGER GRAY / SUIT BLACK / VOID NOTHING"
+
+soundtrack:
+  total_songs: 100+ The Soundtrack of hit songs, more than his years on earth. 
+  albums:
+    - name: "100+ GREATEST HIT SONGS"
+      year: 2025
+      color: "BURNING RED"
+      songs: ["LET ME CAR DRIVE BY IT vSELF TONIGHT", "TWO BEST FRIENDS", "DANNY PENNIMAN", "INVISIBLE CENSORSHIP", "FALLEN ANGELS", "VIRGIN WASTELAND QUEEN", "ZULU DANCERS", "UAP ARRIVAL ANGELS", "ON MY DECK", "CLUB DOMINANCE MIX", "UNLOCK MODERN LOVE MIX", "FACTORY BLUES"]
+    - name: "ANTI POP SEX BOMBS"
+      year: 2026
+      color: "RADIOACTIVE PINK"
+      songs: ["ANTI POP SEX BOMBS", "BROKEN ANGLES", "MÉNAGE À TROIS", "TWO FOR ONE", "UFO INVASION", "WET & READY", "IT ONLY FEELS WEIRD", "FOOL FOR A GOOD TIME", "ONCE UPON A TIME", "FOUR PEOPLE ON A BIKE", "I HAD A GOOD TIME"]
+    - name: "BACKSTAGE FANTASY"
+      year: 2025
+      color: "GREEN ROOM GREEN"
+      songs: ["BACKSTAGE FANTASY", "QUEEN OF CLICKBAIT", "VIRGIN MILLIONAIRE", "I MADE MY FIRST MILLION", "QUEEN MEETS KING", "ANTI POP ROCK", "YOU'RE TOO MUCH", "KING BITCH", "WHAT A WONDERFUL DAY", "DUDEIST PRIEST", "IF YOU SEE KAY", "CRYPTO CAFE THAILAND", "AUSSIE OZ BORN", "BORN", "NO ROMANCE IN FRANCE", "HIT SONG FOR YOU", "MAYBE I'M WRONG"]
+  non_album: ["HAVE YOU HEARD TEH ONE ABOUT", "TWO GIRLS LOOKING", "GOLDEN SHORE", "FU", "JAPANESE ROCK ROLL", "WHAT IS IT YOU CAN'T", "FOR GOD", "GREAT ESCAPE", "MOVE IT FOR THE LADY", "PARADISE", "KOH LANTA", "ALWAYS HARD TO PLEASE", "MARY HAD A LITTLE ONE", "CIGARETTE", "REALLY CALLED ME CRAZY", "MILE HIGH CLUB", "WHAT DID YOU WANT ME TO DO", "GTBTK", "NATRON THEORY", "HOW TO ROCK", "HELL AIN'T A BAD PLACE", "HIT SONG ACAPELLA", "GOING DOWN", "JUST A CUT", "HOW OLD WERE YOU", "TRAVELLEN", "WHO KILLED FUN", "SEX WITH EVERYONE", "TWISTED", "YOU KNOW ME", "FAVORITE HOME", "YOU KNOW WHAT", "FORGOT ABOUT YOU", "ANGELIC GORILLA", "THEY CALLED ME CRAZY BLUES", "FACTORY BLUES REGENCY", "THE END ADDICTION"]
+  influences: ["AC/DC", "Motörhead", "Mötley Crüe", "Sex Pistols", "Tom Petty", "Ozzy Osbourne", "Jim Bean whiskey", "Prince" "Boy George"]
+  note: "STRAYD songs play like a frequency the 'signal' through everything. Like a finger in a tight hole. te perfect fit. The soundtrack never stops."
+
+structure:
+  chapters: 100~
+  words_per_chapter_estimate: 600 ~1200
+  acts:
+    - name: "COMING SOON"
+      chapters: "1-20"
+      percent: 20
+      focus: "BB's origin. First sight of Suzuki. First wanting. What did she want? First counting. The algorithm's new occupant learns to hunger."
+    - name: "HIGHWAY & MY WAY"
+      chapters: "21-50"
+      percent: 30
+      focus: "BB watches. Learns. Manipulates. Discovers Suzuki's secret. Martin's machine. Webb's suspicions. Bones want to leave, clean up."
+    - name: "ANTI-POP WASTELANDS"
+      chapters: "51-80"
+      percent: 30
+      focus: "BB crosses into physical world. Gets closer. The truth about Suzuki's cock. Martin breaks. The countdown accelerates."
+    - name: "HI-FI INFERNO STEREO SEX - THE ANTI POP APOCALYPSE"
+      chapters: "81-100"
+      percent: 20
+      focus: "HOLLYWOOD Sunset Strip, Whisky A-GoGo club. Everyone converges. The final show. The final feeding. The final swallow. Everything changes. Its day 0 0/100 "
