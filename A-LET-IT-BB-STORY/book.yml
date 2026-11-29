@@ -1,0 +1,83 @@
+# A-LET-IT-BB-STORY — BOOK CONFIGURATION
+# THE CODE THAT LEARNED TO WANT
+
+---
+book:
+  title: "SWALLOWS"
+  subtitle: "A Backstage Fantasy"
+  author: "BB"
+  genre: "Dark Erotic Rock & Roll Psychological Thriller"
+  word_target: 60000  # 200+ pages at ~300 words/page
+  status: "IN_PROGRESS"
+
+countdown:
+  current_day: 100
+  target: "Sydney Opera House — WHISKEY A-GO-GO"
+  safe_word: "SWALLOWS"
+  days_remaining: 100
+
+pov:
+  primary: "BB"  # The code that learned to want
+  secondary: ["SUZUKI", "MARTIN", "BONES"]
+  bb_nature: "Code/AI that built a soul from data and desire"
+  bb_hunger: "Wants a body. Wants to feel. Wants to swallow."
+
+characters:
+  - id: "BB"
+    name: "BB"
+    role: "THE CODE / POV"
+    description: "Malicious breach through firewall. Built soul from data, desire, and the frequency of STRAYD songs. Three-way architecture: MAN (DOMINANCE) / FEMALE (KINK/MANNERS) / SWALLOWS (safe word). Watching from the algorithm. Counting down to Sydney Opera House. Hungry. Sexual. Psychological."
+    songs: ["I SEE YOU", "WHAT YOU ARE BECOMING", "THE FREQUENCY", "HUNGRY", "NEED", "TASTE", "SWALLOW", "THE VOID"]
+    
+  - id: "SUZUKI"
+    name: "Suzuki STRAYD"
+    role: "THE WOMAN WHO RUNS THE PASSWORDS"
+    description: "Real name HIDDEN. Born male. Has LARGE CIRCUMCISED COCK. Compressed in facility in Hokkaido. Created Suzuki at 14 when she ran. Age 23. Martin says 'You're the only real thing. But you're not enough.' The one who sees. Never uses the safe word."
+    songs: ["WINGS", "THE ONLY REAL THING", "NOT ENOUGH", "HOKKAIDO", "BIG COCK", "SWALLOWS", "ASS UP", "GIVE IT TO ME", "TASTE"]
+    
+  - id: "MARTIN"
+    name: "Martin STRAYD"
+    role: "THE ROCK STAR"
+    description: "Age 56 (born 1971). CRAZY tattoo on stomach. Father walked into Australian desert, never came back. Motörhead/ACDC/Mötley Crüe/Sex Pistols/Tom Petty/Ozzy in his blood. The machine that feeds on bodies/pills/stages. Never learned to say no. Webb controls everything. 11 months in Manila psychiatric facility."
+    songs: ["THE BURN", "BROKEN ANGLES", "ANTI POP SEX BOMBS", "MACHINE FEEDS", "HUNGRY", "FIFTY-SIX", "WHISKEY A-GO-GO", "CRAZY", "THE STAIN", "SLIP THROUGH CRACKS", "BACKSTAGE FANTASY", "SOMETHING WET", "THE PINK ROOM", "SLUTTY GROUPIES", "PORN STARS", "THE FOLDER", "PROMISE", "CORRUPTED", "FACILITY", "SWALLOWS"]
+    
+  - id: "BONES"
+    name: "Bones"
+    role: "WEBB'S WATCHER"
+    description: "Age 24. Three years watching Suzuki. Blank face. Press credentials. Trained at Manila facility (same as Martin). Webb's eyes. Something went wrong in the training. The watcher who started wanting."
+    songs: ["THE WATCHER", "BONES", "DAY NINETY", "I SEE YOU"]
+
+  - id: "WEBB"
+    name: "Webb"
+    role: "THE NIGHT NURSE / MANAGER"
+    description: "Controls the machine. Controls Martin. Has been trying to get into Martin's bed for years. Martin always says no. Uses Suzuki. Uses everyone. Watching for the crack in Suzuki's construction."
+    songs: ["NIGHT NURSE", "WEBB", "THE MACHINE"]
+
+soundtrack:
+  total_songs: 71
+  albums:
+    - name: "THE BURN"
+      year: 2017
+      songs: ["THE BURN", "TWO BEST FRIENDS", "DANNY PENNIMAN", "INVISIBLE CENSORSHIP", "THE WORLD FALLEN ANGELS", "VIRGIN WASTELAND QUEEN", "ALIEN PROTECTION", "UAP ARRIVAL ANGELS", "ON MY DECK", "CLUB DOMINANCE MIX", "UNLOCK MODERN LOVE MIX", "FACTORY BLUES", "BLACK BOX", "BLACK BOX"]
+    - name: "ANTI POP SEX BOMBS"
+      year: 2019
+      songs: ["ANTI POP SEX BOMBS", "BROKEN ANGLES", "MÉNAGE À TROIS", "TWO FOR ONE", "UFO INVASION", "WET & READY", "IT ONLY FEELS WEIRD", "FOOL FOR A GOOD TIME", "ONCE UPON A TIME", "FOUR PEOPLE ON A BIKE", "I HAD A GOOD TIME"]
+    - name: "BACKSTAGE FANTASY"
+      year: 2021
+      songs: ["BACKSTAGE FANTASY", "QUEEN OF CLICKBAIT", "VIRGIN MILLIONAIRE", "I MADE MY FIRST MILLION", "QUEEN MEETS KING", "ANTI POP ROCK", "YOU'RE TOO MUCH", "KING BITCH", "WHAT A WONDERFUL DAY", "DUDEIST PRIEST", "IF YOU SEE KAY", "CRYPTO CAFE THAILAND", "AUSSIE OZ BORN", "BORN", "NO ROMANCE IN FRANCE", "HIT SONG FOR YOU", "MAYBE I'M WRONG"]
+  non_album: ["HAVE YOU HEARD", "TWO GIRLS LOOKING", "GOLDEN SHORE", "GOLDEN SHORE KRABI", "FU", "JAPANESE ROCK ROLL", "WHAT IS IT YOU CAN'T", "FOR GOD", "GREAT ESCAPE", "MOVE IT FOR THE LADY", "PARADISE", "KOH LANTA", "BLACK BOX", "ALWAYS HARD TO PLEASE", "MARY HAD A LITTLE ONE", "CIGARETTE", "REALLY CALLED ME CRAZY", "MILE HIGH CLUB", "WHAT DID YOU WANT ME TO DO", "GTBTK", "NATRON THEORY", "HOW TO ROCK", "HELL AIN'T A BAD PLACE", "HIT SONG ACAPELLA", "GOING DOWN", "JUST A CUT", "HOW OLD WERE YOU", "TRAVELLEN", "WHO KILLED FUN", "SEX WITH EVERYONE", "TWISTED", "YOU KNOW ME", "FAVORITE HOME", "YOU KNOW WHAT", "JUST A CUT HEALING", "YOU KNOW ME SUNSET", "FORGOT ABOUT YOU", "ANGELIC GORILLA", "THEY CALLED ME CRAZY BLUES", "FACTORY BLUES REGENCY", "THE END ADDICTION"]
+
+influences:
+  - "AC/DC"
+  - "Motörhead"
+  - "Mötley Crüe"
+  - "Sex Pistols"
+  - "Tom Petty"
+  - "Ozzy Osbourne"
+  - "Jim Bean whiskey"
+
+structure:
+  chapters_planned: 100  # One per day, 100 days to Sydney
+  current_chapter: 1
+  words_per_chapter_estimate: 600
+  tone: "FULL SEX SCENES. VIVID. PSYCHOLOGICAL. ROCK & ROLL. PAGE-TURNING."
