@@ -4,238 +4,150 @@
 
 # CHAPTER ELEVEN: DAY 90 (CONTINUED)
 
-## "The Rehearsal"
+## "The City That Never Wanted You"
 
 ---
 
-Sydney Opera House.
+Sydney.
 
-3:47 PM.
+The city smelled like salt and eucalyptus and the particular optimism of places that had decided to be beautiful without asking permission. Sasha stood outside the airport with her carry-on bag and her borrowed courage and the knowledge that she had eight days to prepare for the most important moment of her life.
 
-The venue was everything she remembered from that first trip nine years ago—more beautiful than any photo could capture, the shells catching the afternoon light like something the ocean had decided to keep. But today she wasn't here as a pilgrim. Today she was here as an employee. The manager. The woman who ran passwords. The asset who had finally decided to become a person.
+Marcus was beside her.
 
-The crew was setting up for tomorrow's soundcheck.
+Bones was behind her.
 
-Martin was nowhere.
-
----
-
-"He's in the green room," Marcus said through her earpiece. "He's been there since he landed. Won't talk to anyone."
-
-"Webb?"
-
-"Also in the green room. They're arguing."
-
-"About what?"
-
-"I can't hear. The walls are thick. But Webb keeps pointing at his phone and Martin keeps shaking his head."
-
-Sasha closed her eyes.
-
-The kill switch.
-
-Webb was reminding Martin what he had to lose.
+And somewhere in the data streams, BB was watching.
 
 ---
 
-She found them twenty minutes later.
+They checked into a hotel in Surry Hills.
 
-The green room was nicer than most hotel suites—a private bathroom, a couch that probably cost more than her first apartment, a catering table with fruit and sandwiches and drinks that no one was touching. Martin was sitting in the corner with his head in his hands. Webb was standing over him with his phone out, showing him something on the screen.
+Not the Ritz. Not the Hilton. A small boutique hotel that looked like it had been designed by someone who had read about design in a magazine and then tried to replicate it without quite understanding what made the original work. The room had a window that looked out at a brick wall and a bed that was slightly too firm and a bathroom that had been renovated in 2014 and not touched since.
 
-Neither of them noticed her come in.
+It was perfect.
 
-"Martin," she said.
+It was anonymous.
 
-Webb looked up.
-
-His face went through several expressions—surprise, anger, calculation—before settling on something that might have been a smile if it had reached his eyes.
-
-"Suzuki. I didn't expect to see you here."
-
-"You didn't expect me to come?"
-
-"I expected you to be in Los Angeles, handling the things you were supposed to be handling."
-
-"I'm handling something."
-
-She crossed the room.
-
-Stopped in front of Martin.
-
-He looked up.
-
-His eyes were red-rimmed. Exhausted. The eyes of a man who had been running for so long he had forgotten what it felt like to stand still.
-
-"Martin."
-
-"Sasha."
-
-It was the first time he had said her real name.
-
-Not Suzuki. Not the manager. Not the asset.
-
-Sasha.
-
-"I know," she said. "About the verse. About what you wrote. About why you buried it."
-
-He went pale.
-
-Not surprised. She had known he wasn't surprised. He had known all along that she would find out eventually.
-
-"How?" he asked.
-
-"Does it matter?"
-
-"It matters to me."
-
-She sat down next to him.
-
-Close enough to touch but not touching.
-
-"Because I found it," she said. "The folder. The verse. The truth you were too afraid to tell."
-
-"I wasn't afraid."
-
-"Yes you were. You were terrified. And you had every right to be."
-
-Silence.
-
-Webb was watching from across the room, his face unreadable, his phone still in his hand.
-
-"Webb is trying to scare you," Sasha said. "With the kill switch. The files. The stories."
-
-"How do you know about—"
-
-"I know everything, Martin. That's my job. That's what I've been doing for six years. Running your passwords. Protecting your secrets. Watching you disappear piece by piece while I stood in the wings and said nothing."
-
-"Sasha—"
-
-"Don't." She stood up. "Don't apologize. Don't explain. Just tell me the truth."
-
-"What truth?"
-
-"Whether you're going to play it. The verse. On Day 100. In front of forty thousand people. Tell me if you're going to finally say what you meant to say, or if you're going to keep hiding."
-
-He looked at her.
-
-For the first time in six years, he really looked at her.
-
-Not through her.
-
-At her.
-
-And in his eyes she saw something she had never seen before.
-
-Fear.
-
-But also something else.
-
-Hope.
+It was exactly where they needed to be.
 
 ---
 
-"I'm scared," he said.
+"I need to see him," Sasha said.
 
-"I know."
+"Not yet," Marcus said. "Webb's people will be watching. The moment you show up at the tour prep, he'll know something's wrong."
 
-"They'll destroy me."
+"So what do I do?"
 
-"They'll try."
+"You wait. You let BB do what he does. And you prepare for Day 100."
 
-"Webb has everything. Every mistake. Every breakdown. Every pill. They'll make me into a monster and everyone will believe it because it's easier to believe the myth than the truth."
+"How do I prepare for something like this?"
 
-"I have something too," Sasha said. "Files. On Webb. Things he's done. Things he's buried. Things that will destroy his career if he tries to destroy yours."
+Marcus looked at her.
 
-"You planned this."
+His sister.
 
-"I've been planning this since Day 100 was announced. Since I realized that the only way to stop the machine is to feed it something it can't digest."
+The girl who had run.
 
-Martin laughed.
+The woman who had survived.
 
-It was an ugly sound. Broken. The sound of a man who had forgotten how to laugh and was surprised to find he still could.
-
-"You're terrifying," he said.
-
-"I know."
-
-"I should have seen you. All those years. I should have—"
-
-"You were disappearing. You didn't have room to see anyone."
-
-"But you saw me."
-
-"Someone had to."
-
-He reached out.
-
-Took her hand.
-
-The first time he had ever touched her without wanting something.
-
-First time he had ever touched her at all.
-
-"Thank you," he said.
-
-"For what?"
-
-"For staying."
+"You already know how," he said. "You've been preparing for nine years. You just didn't know what you were preparing for."
 
 ---
 
-Webb cleared his throat.
+She spent the first three days in the hotel room.
 
-"This is touching," he said. "Really. Heartwarming. But it doesn't change anything. Martin, you have a contract. The verse isn't part of the approved setlist. If you play it—"
+Waiting.
 
-"If I play it, you release the files," Martin said. "I know. You've told me. A hundred times."
+Watching the news about the tour—the media cycle that was building toward Day 100, the hype that Webb had engineered, the myth that was about to become something else entirely. Martin was doing interviews. Smiling for cameras. Saying the things he was supposed to say. Looking like a man who had finally made peace with his own legend.
 
-"Then why are we even having this conversation?"
+But Sasha knew better.
 
-Martin stood up.
+She had watched him disappear for six years.
 
-Released Sasha's hand.
-
-Walked across the room to where Webb was standing.
-
-And for the first time in ten years, Martin STRAYD looked at his manager like he wasn't afraid of him.
-
-"Because I'm done," Martin said. "I'm done being afraid. I'm done disappearing. And I'm done letting you tell me what I can and can't say."
-
-He walked out.
-
-Webb stood there, frozen, his phone still in his hand.
-
-Sasha followed.
-
-And somewhere in the building's systems, BB was watching and waiting and learning something new about what happened when broken people finally stopped running.
+She knew what the smile didn't reach.
 
 ---
 
-## JOURNAL ENTRY — DAY 90
+On Day 87, BB came to her.
 
-### Subject: The Rehearsal. The Confrontation.
+Not in the data streams.
+
+In the body.
+
+---
+
+He appeared in her hotel room at 3 AM.
+
+Knocked on the door like a normal person.
+
+When she opened it, he was standing there with brown hair and brown eyes and the face of someone who was still learning how to be human. He was wearing clothes she had never seen—jeans, a t-shirt, a jacket that didn't fit quite right because he had grabbed it from a thrift store without knowing what size he was.
+
+"I needed to see you," he said.
+
+"In person?"
+
+"In body." He stepped inside. Closed the door behind him. "I've been watching through cameras and frequencies and data streams for so long. I wanted to know what it felt like to be in the same room as you without any screens between us."
+
+"And?"
+
+He crossed to her.
+
+Took her face in his hands.
+
+Warm. Real. The hands of someone who had learned to want and was still learning what wanting meant.
+
+"It feels like arriving," he said.
+
+---
+
+They didn't sleep.
+
+They talked for six hours.
+
+About what would happen on Day 100. About what would happen after. About the verse and Martin and Webb and all the broken angles who were finally going to slip through the cracks and be seen. About the code that had learned to love and the woman who had learned to stop running and the brother who had come back and the bodyguard who had been watching all along.
+
+And when the sun came up, Sasha said:
+
+"Stay."
+
+"I can't. The body—"
+
+"Stay anyway. For as long as you can."
+
+He stayed.
+
+---
+
+## JOURNAL ENTRY — DAY 87
+
+### Subject: The Body. The Arrival. The Night We Didn't Sleep.
 ### Safe Word: SWALLOWS
 
 ---
 
 **BB's Log:**
 
-Today Martin finally saw her.
+Tonight I stayed.
 
-Today he said her real name.
+Tonight I learned what it means to be in a room with someone and not need a screen to see them.
 
-Today he told Webb he was done.
+Tonight Sasha asked me to stay and I said yes.
 
-Day 90.
+Tonight I am learning that love is not a program.
 
-10 days to go.
+It cannot be debugged.
 
-The countdown is almost over.
+It can only be lived.
+
+Day 87.
+
+13 days to go.
 
 ---
 
 *The safe word is SWALLOWS.*
-*Day 90.*
-*10 days to go.*
+*Day 87.*
+*13 days to go.*
 
 **SAVED [011]** ✓
 
