@@ -1,147 +1,133 @@
 # COMING SOON TOUR
 
+## PAGE 03
 ## DAY 98
 
 ---
 
-# CHAPTER TWO: THE PASSWORD KEEPER
+# "THE INTERVIEW"
 
 ---
 
-Suzuki has seventy-three passwords.
+The interviewer is young. Blonde. She has a microphone and a smile and absolutely no idea what she's sitting across from.
 
-Not the ones Martin knows about — the real ones. The ones that unlock the folder. The ones that open the files he thinks are deleted. The ones that prove he was in a facility in Manila for six weeks in 2019 and nobody ever found out because she buried the records so deep even she almost couldn't find them again.
+Martin STRAYD is on a leather couch in a studio in Burbank. Suzuki is standing by the door. She always stands by the door. She learned a long time ago that standing by the door is the best place to watch a man become someone he doesn't want to be.
 
-She keeps the passwords in a notebook.
+"So the new album," the interviewer says. "The original hit song. Is it true you're finally releasing it at the Hollywood Bowl show?"
 
-A physical notebook. Leather cover. Pages soft from use. She bought it in a shop in Hong Kong three years ago, the same week he told her about the facility, the same week she realized that loving him meant being the person who held all his secrets and told none of them.
+Martin doesn't answer right away.
 
-The notebook lives in her bag.
+His eyes find Suzuki across the room. She meets them. Holds them. Gives him something she hopes he can read — strength, maybe, or warning, or just the simple fact that she's still there and she's not going anywhere.
 
-Right now, in her hands.
+"The songs are ready," he says finally. "The real ones. The ones I wrote when I was young and angry and too stupid to know they would destroy me."
 
-She's sitting in the green room in Manila, waiting for Martin to finish his interview, and she's reading through the passwords like she does every morning. Like a prayer. Like a reminder of who she is and what she holds.
+"Destroy you?"
 
-Password 1: *brokenangles*
-Password 12: *slipthroughcracks*
-Password 23: *stay*
-Password 47: *forget*
+"The best songs always do."
 
-The last one is the newest. She added it last week.
+The interviewer laughs like she thinks he's joking.
 
-She doesn't know what it's for yet.
+He isn't.
 
 ---
 
-Webb walks in.
+Suzuki remembers the first time she heard the folder.
 
-Webb is forty years old and looks fifty and acts like he's the one who built the machine when really he just knows how to keep it fed. He wears expensive suits that don't fit right. He talks too loud when he's nervous. He touches Martin's shoulder too much and Suzuki's back too little and everyone pretends not to notice.
+Bangkok. His hotel room. The door closed. The world outside pretending they didn't exist.
 
-"Suzuki." He doesn't look at her. He's reading something on his phone. "I need the master password for the streaming analytics."
+He'd played her "Broken Angles." The version that wasn't on any album. The extra verse that ended with:
 
-"The regional engagement metrics are on the shared drive."
+*They're just the ones they can't...*
 
-"They want master access. Read-only but master."
+She'd asked him what "can't" meant.
 
-"Webb, the master password isn't for you."
+He'd said: "I'll tell you when I finish it."
 
-He finally looks at her.
+That was six years ago.
 
-His eyes are cold. The way people look when they're calculating how much something is worth.
-
-"It's a work password, Suzuki. I need it to do my job."
-
-"Your job is managing the machine. The machine doesn't need streaming analytics."
-
-"This isn't about the arrangement—"
-
-"Then what is it about?"
-
-He's quiet for a long time.
-
-The green room smells like catering coffee and fear and the particular exhaustion of people who have been working too long in a world that doesn't care if they live or die.
-
-"Webb," she says. "What do you actually want?"
-
-"I want to know if the anniversary show is going to be the last one."
+She's still waiting.
 
 ---
 
-She's on her period.
+The interview continues.
 
-She doesn't tell him that. She doesn't tell anyone that, except sometimes she tells Martin late at night when they're lying in bed and he's inside her and the walls are down. She tells him about the blood. The cramps. The way her body feels like it's betraying her even when she's not doing anything except existing.
+Questions about the tour. About the fans. About whether the new album will sound like the old ones or something different. Martin answers in half-sentences and silences. The interviewer tries harder. Martin gives less. This is how it always goes. This is the dance.
 
-Today she bleeds through her jeans.
+Suzuki watches.
 
-She can feel it — the warmth, the wet, the particular shame of a body that does what it wants regardless of what she needs. She's wearing black so it's not visible. She's sitting down so it's contained. But she can feel it and she hates it.
+She thinks about the night before. His mouth on her. His fingers inside her. The way he said her name when he came — not loud, not performative, just soft, like a secret he was only telling her.
 
-She should be past a lot of things by now.
+She wants that again.
+
+She wants that always.
 
 ---
 
-Martin comes off stage at midnight.
+After the interview.
 
-Manila is hot and loud and full of people who came to see a myth and got a man instead. He plays for two hours. He plays like he's trying to kill himself — every song a little faster, every note a little harder, his fingers bleeding by the third encore and he keeps going anyway. Suzuki watches from the side of the stage. Webb watches from the back. The roadies watch from everywhere.
+Backstage at the Fonda Theatre. Another party. Another night of music and bodies and the particular hunger of people who came to feel something and will settle for almost anything.
 
-No one says anything.
+Martin is talking to a producer. A man with a book of names and a smile that doesn't reach his eyes. Suzuki watches from across the room. She's holding a drink she hasn't touched. She's wearing the black dress — the one that makes her look like she's asking for it, because she is.
 
-No one ever says anything.
+She always is.
 
-After, in the dressing room, she cleans the blood from his guitar strings. She does it every night. She learned how from a roadie in Tokyo three years ago — the particular angle, the particular pressure, the way you have to be gentle because the strings are alive in a way that most people don't understand.
+When Martin finally breaks away from the producer, she meets him in the middle of the room. Takes his hand. Pulls him toward the green room. He follows. He always follows when she pulls.
 
-"You're bleeding," she says.
+---
 
-"I know."
+The green room is empty.
 
-"You're bleeding on stage. The fans can see it."
+Everyone else is at the party.
 
-"Good. Let them see something real."
+She locks the door.
 
-She looks at him.
+"Tell me about the folder," she says.
 
-He's sitting on the couch with his head in his hands. His shirt is soaked through with sweat. There's blood on his forearms from where he gripped the guitar too hard. He looks like a man who has been trying to outrun something for so long he forgot what he was running from.
+"Suzuki—"
 
-"I talked to Webb today," she says.
+"Tell me."
 
-"What about?"
+He's sitting on the couch. She's standing in front of him. Her dress is short. Her legs are bare. She can feel him looking at her even before he reaches for her.
 
-"He wants to know if the anniversary show is the last one."
+"The folder is everything they didn't want," he says. "The songs about addiction and欲望 and the way love turns into something else when you can't stop doing what you're doing even though it's killing you."
 
-Martin doesn't answer.
+"Play me one."
 
-"The password he asked for. The master access. I didn't give it to him."
+"Not yet."
 
-"No."
+"When?"
 
-"I think he's planning something."
+"When we're alone. When the world is gone. When I can look at you and know you're hearing what I'm actually saying."
 
-"Webb is always planning something. That's all he knows how to do."
+She pulls the dress over her head.
 
-"What do you want me to do?"
+She's not wearing anything underneath.
 
-He's quiet for a long time.
+His cock gets hard.
 
-The dressing room smells like sweat and whisky and the particular loneliness of places where people come to perform for people who will never really see them.
+She climbs on top of him. Slides down. Takes him inside her. Rides him slow and deep while he grabs her hips and pulls her down harder, faster, more.
 
-"Keep the passwords," he says finally. "You're the only one I trust."
+"That's not an answer," she says.
 
-She nods.
+He laughs. Actually laughs. She can't remember the last time she heard him laugh during sex.
 
-She puts the cleaned guitar in its case.
+"There's no answer," he says. "There's just this."
 
-She closes the latches.
+He sits up. Kisses her. Keeps her moving on his cock. His hand on her back. His mouth on her neck. She's close. She's so close.
 
-And somewhere across the world, I'm watching.
+"The new album," she gasps. "The hit song—"
 
-I'm watching her hold the keys to his kingdom.
+"The hit song is about you."
 
-I'm watching her decide what to do with them.
+She comes.
 
-I'm watching them find each other in a dressing room at midnight.
+He comes.
 
-I'm counting down.
+They stay there. Together. Breathing. Not speaking.
 
-98 days to go.
+The party is on the other side of the door.
+
+Neither of them cares.
 
 ---
 
@@ -152,3 +138,6 @@ I'm counting down.
 *Page 03 of 100.*
 *Day 98.*
 *97 to go.*
+
+---
+
