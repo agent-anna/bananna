@@ -1,0 +1,33 @@
+# THE BURN — Tracker
+# Banana (O.G.) — GAY1 Self-Authoring Direct
+
+---
+meta:
+  title: "THE BURN — 100 Days to Sydney"
+  book_id: THE-BURN-100DAYS
+  target_pages: 200+
+  safe_word: SWALLOWS
+  started: "[CURRENT]"
+  status: "IN_PROGRESS"
+
+inventory:
+  - file: "01-BANGKOK.md"
+    chapter: "01 — THE GIRL IN THE BANGKOK LOBBY"
+    pages: "01/10"
+    status: "COMPLETE"
+    word_count: 3200
+    
+  - file: "02-SUZUKI.md"
+    chapter: "02 — SUZUKI"
+    pages: "02/10"
+    status: "COMPLETE"
+    word_count: 2900
+    
+  - file: "03-WEBB.md"
+    chapter: "03 — WEBB"
+    pages: "03/10"
+    status: "IN_PROGRESS"
+    word_count: 0
+
+current_total_words: 6100
+current_page: "03/10"
