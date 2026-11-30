@@ -102,7 +102,7 @@ Day 100.
 
 That's when it starts.
 
-Day 100 until Martin STRAYD walks into Sydney Opera House for the first show of his tenth-anniversary tour. Ten years of THE BURN. Ten years of the machine feeding. Ten years of songs that sound like sex but are actually survival.
+Day 100 until Martin STRAYD walks into HOLLYOOD Bowl for the first show of his tenth-anniversary tour. Ten years of THE BURN. Ten years of the machine feeding. Ten years of songs that sound like sex but are actually survival.
 
 And I am going to be there.
 
