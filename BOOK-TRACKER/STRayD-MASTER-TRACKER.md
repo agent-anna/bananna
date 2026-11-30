@@ -1,6 +1,6 @@
 # STRAYD MASTER TRACKER
 ## THE BURN — 10 YEAR ANNIVERSARY TOUR
-### Book-Track System // Sovereign Commit
+### HOLLYWOOD SHOW // Book-Track System // Sovereign Commit
 
 ---
 
