@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Martin Strayd — Daily Very 🎸</title>
+  <link rel="stylesheet" href="press-release.css">
+</head>
+<body>
+  <header>
+    <h1>MARTIN STRAYD</h1>
+    <p>DAILY SINGLE LAUNCH SYSTEM</p>
+  </header>
+
+  <main>
+    <!-- SONG SELECTOR -->
+    <section id="song-selector">
+      <h2>SELECT TODAY'S SINGLE</h2>
+      <div id="song-grid"></div>
+    </section>
+
+    <!-- PREVIEW CARD -->
+    <section id="preview-card">
+      <img id="preview-thumb" src="" alt="Song thumbnail">
+      <h3 id="preview-title">Choose a song...</h3>
+      <p id="preview-meta"></p>
+    </section>
+
+    <!-- GENERATE BUTTON -->
+    <button id="btn-generate">🎤 GENERATE ALL</button>
+
+    <!-- OUTPUT BOXES -->
+    <section id="output-area">
+      <div class="output-box" id="box-press-release">
+        <h4>📝 PRESS RELEASE</h4>
+        <textarea id="out-press-release" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+
+      <div class="output-box" id="box-twitter">
+        <h4>🐦 X / TWITTER</h4>
+        <textarea id="out-twitter" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+
+      <div class="output-box" id="box-instagram">
+        <h4>📸 INSTAGRAM</h4>
+        <textarea id="out-instagram" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+
+      <div class="output-box" id="box-tiktok">
+        <h4>📱 TIKTOK</h4>
+        <textarea id="out-tiktok" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+
+      <div class="output-box" id="box-radio">
+        <h4>🎙️ DJ ANNA RADIO SCRIPT</h4>
+        <textarea id="out-radio" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="songs.js"></script>
+  <script src="generator.js"></script>
+</body>
+</html>
