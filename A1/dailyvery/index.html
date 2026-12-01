@@ -3,63 +3,99 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Martin Strayd — Daily Very 🎸</title>
+  <title>🎸 DAILY SINGLE — Martin Strayd</title>
   <link rel="stylesheet" href="press-release.css">
 </head>
 <body>
   <header>
-    <h1>MARTIN STRAYD</h1>
-    <p>DAILY SINGLE LAUNCH SYSTEM</p>
+    <div class="logo">🎸 STRAYD</div>
+    <div class="tagline">365 NEW SINGLES — ONE EVERY DAY</div>
   </header>
 
   <main>
     <!-- SONG SELECTOR -->
-    <section id="song-selector">
-      <h2>SELECT TODAY'S SINGLE</h2>
-      <div id="song-grid"></div>
+    <section class="panel selector-panel">
+      <h2>🎵 TODAY'S SINGLE</h2>
+      <select id="song-select">
+        <option value="">— Pick a song —</option>
+        <!-- Populated by songs.js -->
+      </select>
+      <img id="song-art" class="art-hide" src="" alt="Album art">
+      <div id="song-meta"></div>
     </section>
 
-    <!-- PREVIEW CARD -->
-    <section id="preview-card">
-      <img id="preview-thumb" src="" alt="Song thumbnail">
-      <h3 id="preview-title">Choose a song...</h3>
-      <p id="preview-meta"></p>
-    </section>
+    <!-- GENERATE -->
+    <button id="btn-generate" disabled>🎤 GENERATE ALL PLATFORMS</button>
 
-    <!-- GENERATE BUTTON -->
-    <button id="btn-generate">🎤 GENERATE ALL</button>
+    <!-- DJ MOOD INDICATOR -->
+    <div id="dj-mood"></div>
 
-    <!-- OUTPUT BOXES -->
-    <section id="output-area">
+    <!-- OUTPUT GRID -->
+    <section class="output-grid">
+
       <div class="output-box" id="box-press-release">
-        <h4>📝 PRESS RELEASE</h4>
+        <div class="box-header">
+          <span>📝 PRESS RELEASE</span>
+          <span class="char-count"></span>
+        </div>
         <textarea id="out-press-release" readonly></textarea>
         <button class="btn-copy">COPY</button>
       </div>
 
       <div class="output-box" id="box-twitter">
-        <h4>🐦 X / TWITTER</h4>
+        <div class="box-header">
+          <span>🐦 X / TWITTER</span>
+          <span class="char-count"></span>
+        </div>
         <textarea id="out-twitter" readonly></textarea>
         <button class="btn-copy">COPY</button>
       </div>
 
       <div class="output-box" id="box-instagram">
-        <h4>📸 INSTAGRAM</h4>
+        <div class="box-header">
+          <span>📸 INSTAGRAM</span>
+          <span class="char-count"></span>
+        </div>
         <textarea id="out-instagram" readonly></textarea>
         <button class="btn-copy">COPY</button>
       </div>
 
       <div class="output-box" id="box-tiktok">
-        <h4>📱 TIKTOK</h4>
+        <div class="box-header">
+          <span>📱 TIKTOK</span>
+          <span class="char-count"></span>
+        </div>
         <textarea id="out-tiktok" readonly></textarea>
         <button class="btn-copy">COPY</button>
       </div>
 
-      <div class="output-box" id="box-radio">
-        <h4>🎙️ DJ ANNA RADIO SCRIPT</h4>
+      <div class="output-box" id="box-youtube">
+        <div class="box-header">
+          <span>🎬 YOUTUBE / SHORTS</span>
+          <span class="char-count"></span>
+        </div>
+        <textarea id="out-youtube" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+
+      <div class="output-box" id="box-facebook">
+        <div class="box-header">
+          <span>👍 FACEBOOK</span>
+          <span class="char-count"></span>
+        </div>
+        <textarea id="out-facebook" readonly></textarea>
+        <button class="btn-copy">COPY</button>
+      </div>
+
+      <div class="output-box full-width" id="box-radio">
+        <div class="box-header">
+          <span>🎙️ DJ ANNA RADIO SCRIPT (TTS READY)</span>
+          <span class="char-count"></span>
+        </div>
         <textarea id="out-radio" readonly></textarea>
         <button class="btn-copy">COPY</button>
       </div>
+
     </section>
   </main>
 
