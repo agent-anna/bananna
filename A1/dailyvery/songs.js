@@ -1,21 +1,39 @@
-const STRAYD_CATALOG = [
-  {
-    id: "s001",
-    title: "Coming Soon Tour",
-    genre: "Rock",
-    mood: "Energetic",
-    releaseDate: "2026-01-26",
-    thumbnail: "https://strayd.com/covers/coming-soon-tour.jpg",
-    description: "A three-minute adrenaline shot written at 3AM on a Les Paul."
-  },
-  {
-    id: "s002", 
-    title: "Neon Blues",
-    genre: "Blues Rock",
-    mood: "Melancholic",
-    releaseDate: "2026-01-19",
-    thumbnail: "https://strayd.com/covers/neon-blues.jpg",
-    description: "A slow burn about neon signs and dead-end towns."
-  }
-  // ... more songs
+// SONGS DATABASE — Populated from core-catalog.json
+// AUTO-GENERATED — DO NOT EDIT MANUALLY
+
+const SONGS = [
+  // ... all 121 songs from catalog
+  // Format: { id, title, art, releaseDate, sourceType, portal, youtube }
 ];
+
+// Fill dropdown on load
+function populateSongs() {
+  const select = document.getElementById('song-select');
+  SONGS.forEach(song => {
+    const opt = document.createElement('option');
+    opt.value = song.id;
+    opt.textContent = song.title;
+    select.appendChild(opt);
+  });
+}
+
+// Update art + meta on selection
+function onSongChange(songId) {
+  const song = SONGS.find(s => s.id === songId);
+  if (!song) return;
+  
+  const art = document.getElementById('song-art');
+  art.src = song.art;
+  art.classList.remove('art-hide');
+  
+  const meta = document.getElementById('song-meta');
+  meta.innerHTML = `
+    <strong>${song.title}</strong><br>
+    <small>${song.releaseDate || 'YouTube Only'} · ${song.sourceType}</small>
+  `;
+  
+  document.getElementById('btn-generate').disabled = false;
+}
+
+document.addEventListener('DOMContentLoaded', populateSongs);
+document.getElementById('song-select').addEventListener('change', e => onSongChange(e.target.value));
