@@ -1,5 +1,5 @@
 # ANNA Living Tree of Life System Map
-_Auto-generated on push to `bible/` at `2026-11-29T10:51:38.534520+00:00`_
+_Auto-generated on push to `bible/` at `2026-12-01T02:23:15.521352+00:00`_
 
 ## The Roots (Core Config & Memory)
 - `memory/brain.json`
@@ -46,16 +46,6 @@ _Auto-generated on push to `bible/` at `2026-11-29T10:51:38.534520+00:00`_
 - **Anna - Marketing - New Song Promo Gate** (`.github/workflows/daily-song-promo.yml`)
 
 ## The Leaves (Verified Knowledge & Logs)
-- `A1/logs/home-swallow-2026-11-29--got-it-short-page-silent.md`
-- `A1/logs/home-swallow-2026-11-29-absolutely-this-is-the-re.md`
-- `A1/logs/home-swallow-2026-11-29-committing-next-page-savi.md`
-- `A1/logs/home-swallow-2026-11-29-correct-writing-one-massi.md`
-- `A1/logs/home-swallow-2026-11-29-executing-reading-soul-an.md`
-- `A1/logs/home-swallow-2026-11-29-oh-oh-real-band-real-peop.md`
-- `A1/logs/home-swallow-2026-11-29-yes-sir-here-all-of-them-.md`
-- `A1/logs/home-swallow-2026-11-29-you-are-right-i-m-outputt.md`
-- `A1/logs/home-swallow-2026-11-29-you-are-right-i-was-listi.md`
-- `A1/logs/home-swallow-2026-11-29-you-re-right-writing-and-.md`
 - `knowledge/business.md`
 - `knowledge/protocols.md`
 - `knowledge/social-media.md`
