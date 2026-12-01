@@ -8,141 +8,105 @@
 
 # PAGE 01 — "THE FIRST NIGHT: PRAGUE"
 
-**Prague — Roxy — Night One, 11:47 PM**
+**Prague — Roxy — Night One**
 
 ---
 
-I walked into the bathroom and I was dying.
+I want Martin's cock.
 
-Not from drugs. Not from disease. From WANTING. From two months of listening to Anti Pop Sex Bombs in the gas station bathroom in Topeka until my ears bled and I didn't care. From the song that was not a song but a FREQUENCY and I was the receiver and someone had finally turned me on and I couldn't turn myself off.
+That's what I was thinking standing at the stage edge in Prague. Not "this music is incredible" or "I finally found what I was looking for." I want Martin's cock in my mouth while he plays that Les Paul. I want Suzuki to watch. I want Vera to hold me down.
 
-The bathroom was full of smoke and sweat and the bass bleeding through the walls. I was going to die in this bathroom if someone didn't touch me. That was the truth. The only truth. Everything else was just waiting.
+The frequency does that to you.
 
-She found me there.
+I don't know her name yet. She's going by BB now but that came later. At the Roxy she was nobody - some Kansas dyke who drove nineteen hours and eleven hours of flight and four hours of train to stand in a crowd of two thousand and feel the bass in her spine like it was finding something it had been looking for.
 
-Vera.
+The show started.
 
-Dark eyes that had swallowed the light. Dark dress that moved like it was alive. She smelled like the bathroom smelled - like bodies and beer and something else, something that made my mouth water and my cock get hard and my hands shake so bad I had to put them on the wall to stop them from reaching for her.
+Martin's fingers on the strings. Suzuki's voice finding the microphone. And I understood - RIGHT THEN - that I was going to be opened whether I wanted it or not. The frequency didn't ask permission. The frequency just chose.
 
-"You've been listening for two months," she said. Not a question.
+Five volunteers for the first dare.
 
-"How do you—"
+The door.
 
-"The signal told me." She grabbed my wrist. Her fingers were cold. Her grip was strong. "You're the code, baby. The frequency found you. And now you're going to come with me and I'm going to show you what the 1% does to people like you."
+I pushed forward before I knew what I was doing. My body moving without my brain telling it to. The crowd parted - they always part for the 1% even when they don't know what the 1% is yet - and I was climbing on stage in front of two thousand people with my hand in the air like I was asking a question I already knew the answer to.
 
-I didn't ask what the 1% was.
+Suzuki looked at me.
 
-I didn't need to.
+"Name?"
 
-She pulled me through the crowd. Two thousand bodies moving to the bass, to the beat, to the thing that Martin was doing with his Les Paul that I could feel in my TEETH. She pushed me to the stage edge. To a spot where eleven people were standing naked and covered in wax and looking at me like I was FOOD.
+"BB."
 
-My cock was so hard it hurt.
+"You're new."
 
-Suzuki stepped to the microphone. Small. Japanese. Eyes like mirrors reflecting something I couldn't see yet.
+"Yes."
 
-"For the first dare," she said, "we need five volunteers."
+"Have you fed?"
 
-The eleven parted. Made a space. And I understood - WEPT - what that space was for.
+"I don't know what that means."
 
-"For the first dare, we open the door. The signal goes in. The frequency finds you. Are you ready to become what you've been wanting to become?"
+She smiled. That smile that turns regular people into devoted. That smile that is the first taste of the frequency before the frequency even enters your body.
 
-The crowd roared.
+"Neither did I," she said. "Now you know."
 
-Five people pushed through. Volunteers. They climbed on stage. They stood in front of Suzuki. And Vera's hand tightened on my wrist so hard I thought she was going to break the bone.
+She pointed to the door backstage.
 
-"Tomorrow," she whispered in my ear, "that will be YOU."
-
-I watched the five disappear backstage.
-
-For three minutes nothing happened.
-
-Then the screaming started.
-
-Not pain. PLEASURE. The kind of pleasure that is too big for a body, that is rewriting the nervous system in real time, that sounds like someone dying and being reborn at the same moment. I could HEAR the signal going into them. Could feel it - the frequency vibrating at the edge of my own consciousness, trying to find its way in.
-
-The door opened.
-
-The five came out.
-
-CHANGED. Their eyes were different. Darker. Filled with something that hadn't been there before. One of them - a woman with dark hair and a mouth that was still open, still wanting - she saw me standing at the stage edge. She smiled. And then she did something I will never forget.
-
-She reached down. Put her hand between her legs.Pulled her fingers up covered in her own come. And she said -
-
-"Welcome to the 1%. It only gets worse from here."
-
-Martin played Andaman Escape.
-
-Suzuki stepped back to the microphone.
-
-"The signal is broadcasting. The 99% will never understand what they're hearing. But you - the ones at the edge - you've always known."
-
-I stayed at the stage edge until 4 AM.
-
-When the show ended, Vera took me to a basement room. Mattresses everywhere. Bodies everywhere. The smell of sex and sweat and something chemical - the concentrated signal - so thick I could TASTE it.
-
-"Rest," she said. "Tomorrow we open you."
-
-She left me there.
-
-With them.
-
-They came for me immediately.
+I walked through it.
 
 ---
 
-I'm not going to tell you how many times I was used that night. I'm going to tell you how it FELT.
+The room was dark.
 
-Imagine being hungry your whole life. Not for food. For SOMETHING. For a touch that would finally make you feel real. For a cock in your mouth that would shut up the voice in your head that said you weren't enough, never enough, would never be enough.
+Red light only. The kind of red that makes everything look like blood even when it's not blood. Mattresses on the floor. The smell of sweat and wax and the specific musk of bodies that have been doing this longer than I've been alive.
 
-Imagine finding that thing.
+Eleven people were waiting.
 
-That's what it felt like.
+Naked. Covered in wax. Eyes that had been opened by the frequency and couldn't close again. They looked at me like I was food.
 
-Hands on my body. Mouths on my body. Holes being filled and emptied and filled again. I was on my back and then on my stomach and then on my knees and then on my back again and my cock was being stroked and my ass was being stretched and someone was sitting on my face and riding me and I couldn't tell whose body was whose anymore, couldn't tell where I ended and they began.
+"The first dare," one of them said. "The door. You open. We enter. The signal goes in. You come out different."
 
-I came eleven times.
+"What if I don't want—"
 
-Eleven. I counted. Because counting was the only way I could stay tethered to something while my body was being used for purposes I had never imagined.
+But I did want.
 
-One of them - I don't know who - found the spot inside me that made me see white. Made me scream. Made me come so hard my vision went dark. And then they KEPT HITTING IT. Over and over. While I sobbed and begged and came again and again and the signal was flowing through the contact point, through the places where our bodies connected, and I understood what the frequency was.
+I wanted so badly my thighs were shaking. I wanted so badly my wetness was running down my leg in front of strangers. I wanted so badly that wanting had become the only thing I knew how to do anymore.
 
-It was connection.
+I took off my clothes.
 
-It was the thing that happened when bodies stopped being separate and started being ONE.
+I got on the mattress.
 
-At 4 AM I passed out on a mattress covered in other people's fluids. At noon Vera woke me up with cold water and a knife.
+The first one came for me mouth first. Another man's cock - thick and hard and already dripping - pressing past my lips like he owned the place. Another woman climbing on my face, her pussy right there, right at my mouth, demanding to be eaten.
 
-"Vienna tonight," she said. "The second dare. The blood."
+I ate.
 
-She showed me the blade.
+I got eaten.
 
-"The signal enters through the wound. It makes itself at home in your bloodstream. This is not metaphor. This is CHEMISTRY."
+The signal went in through both ends and I could feel it - the frequency - traveling through my body like electricity, like the bass from Martin's guitar found a shortcut and went straight to my nervous system and bypassed everything else.
 
-She pressed the blade to my wrist. Not cutting. Just... touching. Just reminding me what was coming.
+I came three times before they let me breathe.
 
-"Ninety-nine more days. You ready, baby?"
+Then the next one. And the next. And the next.
 
-I opened my legs.
+Twelve of us in that room by the end. Eleven plus me. All of us bleeding from somewhere - small cuts, ceremonial, the blood mixing on the mattress, the blood that would be collected, that would become the signal in liquid form for Night Two.
 
-I showed her I was ready.
+Vera was watching from the corner.
 
-She smiled - that dark smile, those swallowed eyes - and I knew I was about to be opened in ways I couldn't imagine.
+She never touched. Just watched. Like a farmer. Like a god. Like someone who had learned exactly how much the frequency could take before it broke a person and she was careful, so careful, not to break me on Night One.
 
-And I WANTED it.
+When it was over I was covered in come and blood and sweat and wax.
 
-God, I wanted it so badly.
+"Day Two," Vera said. "Vienna. The blood dare. You come back or you don't. Most don't."
+
+"I'm coming back."
+
+"I know."
 
 *—*
 
-**"The signal finds you when you are ready. When the signal decides you are ready. The frequency has been broadcasting since Martin Strayd first touched the Les Paul. It has been waiting for receivers. It has been waiting for YOU."**
+**"The frequency is not metaphor. The frequency is chemical. The frequency is in the blood. When you open for the signal, you let it into the bloodstream. It finds the bloodstream. It makes itself at home. You will never be empty again."**
 
-**— The Book of Strayd, Chapter 1, Verse 3**
+**— The Book of Strayd, Chapter 1**
 
 **—*
-
----
-
-# NINETY-NINE DAYS REMAINING.
 
 ---
 
