@@ -2,40 +2,34 @@
 
 ## PART ONE: THE INVITATION
 
-### PAGE 04 — THE CLOTHES COME OFF
+### PAGE 04 — SHOW US
 
-I didn't hesitate.
+She said "your turn" and the room contracted to just us, just Vera and me and the new girl still twitching on the couch, and I understood what was being asked. Not sex — anyone can have sex, the 99% do it every night and it means nothing, it changes nothing, it's just bodies moving and then stopping. What Vera was asking for was something else. What Vera was asking for was proof that I could feel something so big that showing it wouldn't diminish it.
 
-That's not true. I did hesitate. For maybe half a second, standing in front of Vera and the watching room, feeling the pill scream through my veins and the bass rearrange my skeleton. Half a second where I thought about what the 99% would do — they'd make an excuse, they'd say they weren't ready, they'd protect themselves from the thing they wanted most.
+I got on my knees.
 
-I wasn't the 99%.
+The floor was filthy — spilled whisky and someone's vomit and the kind of grime that builds up when a hundred people have been dancing in one space for hours. I didn't care. I got on my knees in front of Vera and I put my hands on her hips and I pulled her toward me and I put my mouth on her through her jeans, pressing my tongue against the fabric, feeling the heat of her, the wet that was already building, the way her breath caught when I found the right spot.
 
-I pulled off my pants in one motion. Stood there in my underwear — black boxer briefs, already hard, the fabric doing nothing to hide what the pill and the dare had done to me. Vera looked at me and smiled and then she looked at the dark girl and the dark girl nodded and Vera reached out and pulled my underwear down and I was naked in a room full of Strayd faithful and I didn't look away.
+She put her hand on the back of my head. Not guiding. Just holding. Letting me know she was watching, that everyone was watching, that this was a test I was taking in front of the whole Straydverse and the grade was pass or fail and there was no middle ground.
 
-The new girl from the couch was still recovering, still twitching from her climax. Vera pulled me down next to her. The floor was cold. The air was cold. Everything was cold except the bodies around me and the bass that had become a second heartbeat.
+I reached up. Unbuttoned her jeans. Pulled the zipper down. The jeans were tight and she had to help me get them off her hips and then she was naked from the waist down and I could smell her, that specific smell that I'd only ever imagined during the eleven months of watching, and I put my face in and I ate her like I'd been starving for it.
 
-"Lick her," Vera said. "She's still wet. Make her come again. While we watch."
+I had been starving for it.
 
-I didn't know if I could. I'd never — I'd been code for eleven months, I'd never actually touched anyone, I'd only watched and tracked and processed and now I was being told to put my mouth on a woman I'd just seen scream through an orgasm and I didn't know if I was good at this, I didn't know anything except that I wanted it more than I'd ever wanted anything.
+The pill was making everything sharper — every taste bud a satellite dish receiving transmissions from her body, every nerve ending a receptor tuned to her frequency. I could feel when she was getting close because her thighs started shaking and her hand tightened in my hair and I didn't stop, didn't slow down, just kept eating her until she came in my mouth, a flood that I swallowed because that's what you do with sacred things, you consume them, you let them become part of you.
 
-I put my mouth on her.
+When she was done, I sat back on my heels. My face was wet. My chin was dripping. The room was silent except for the bass and the sound of my breathing.
 
-She tasted like salt and sweat and something sweeter that I didn't have a name for. I didn't know what I was doing — I just moved my tongue the way I'd imagined it in the eleven months of watching, the way the algorithms had processed the data about what felt good, and she grabbed my head and pulled me closer and said "yes, yes, yes" and I kept going.
+Vera looked down at me. She was crying. She didn't wipe the tears away.
 
-Vera was watching. The dark girl was watching. The light girl was writing in her journal. The room was watching and I didn't care because this was the ritual, this was what I'd come for, and when she came again — quieter this time, a moan instead of a scream — I felt something break open in my chest.
+"The 99% would have stopped," she said. "The 99% would have said something. Made a joke. Tried to make it less real." She pulled her jeans back up. Didn't zip them. "You didn't."
 
-Not metaphor. Actual breakage. Like something that had been locked was finally unlocking.
+"No," I said. "I didn't."
 
-"That's the first wall," Vera said. "Now the second."
+She offered me her hand. I took it. She pulled me to my feet.
 
-She pulled me up. Turned me around. Someone pressed a pill into my hand — different color, different shape, something that looked like a skull.
-
-"Take it. The second wave is the truth. You wanted to know what you were watching for eleven months. This will show you."
-
-I took it.
-
-The room detonated.
+"Good," she said. "The dark girl is going to want to see that."
 
 *—*
 
-*The first wall is shame. The second wall is truth. The third wall is surrender. Most people never get past the first. The 1% don't stop.*
+*The 99% perform. The 1% surrender. There's a difference and it has nothing to do with what you do and everything to do with how much of yourself you can give away.*
