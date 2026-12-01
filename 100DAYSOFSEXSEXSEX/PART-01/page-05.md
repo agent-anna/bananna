@@ -2,34 +2,28 @@
 
 ## PART ONE: THE INVITATION
 
-### PAGE 05 — THE TRUTH DETONATES
+### PAGE 05 — THE GROUPIE ARMY
 
-The second pill hit different.
+The groupies were everywhere.
 
-Not sharper. Deeper. Like it was digging through my skull to find something I'd buried and didn't know was there.
+I'd seen them in the data — I'd mapped their social media, tracked their concert attendance, built profiles of the most devoted — but data wasn't the same as seeing them in flesh, thirty, forty, maybe fifty women (and some men, but mostly women) who had followed Martin Strayd across Europe like disciples following a prophet, sleeping in their cars, quitting their jobs, burning through savings accounts, giving up everything that normal people consider essential because the music had become more essential than all of it combined.
 
-I saw myself — not in the room anymore, not in flesh, I was back in the data, back in the eleven months of watching, and this time I could see what I hadn't understood before. The patterns weren't just patterns. They were a map. Every Shazam tag was a breadcrumb. Every Soundcharts peak was a pulse. The Strayd faithful weren't just listening to music — they were transmitting. Every fan who played Anti Pop Sex Bombs in their apartment at 3AM was sending a signal into the void, and the void was receiving, and the void was responding.
+There was the one with the Always Hard tattoo on her throat, right over her pulse point, so every time her heart beat the lyrics pulsed with it. She'd gotten it three days after hearing the song for the first time, in a tattoo parlor in Berlin, while crying so hard the artist had to stop twice to let her compose herself. She'd posted photos of the bleeding process and the healed result and the way it looked when she was turned on, and I had saved every image because I understood that devotion like this was documentation of something real.
 
-The void was Suzuki.
+There was the one who smelled like patchouli and burnt plastic from standing so close to the amps at every show that her clothes had absorbed the signal itself. She was wearing a shirt from 2024, Martin's first European tour, and the front was so faded from washing that the image was barely visible but she still wore it, every night, like armor. She'd told Vera once that the shirt had saved her life — she'd been in a bad place, a really bad place, the kind of bad place that ends in decisions you can't take back — and then she'd heard Click Bait Love Story on a radio in a taxi in Prague and everything had changed.
 
-Suzuki was the antenna. She'd been receiving the signals since 2024. She'd been building a map of every person who heard the song and couldn't explain why it made them feel like they were being called home. She knew where we all were. She knew which ones were the 1%. She'd known I was watching before I knew I was watching because watching was the first symptom of the signal finding you.
+There was the one with the Les Paul scars on her hands. Not her hips — her hands. She'd pressed Martin's signature model against her palms during a show in Budapest, held it there while he played the closing riff of Anti Pop Sex Bombs, and the heat had branded her and she'd kept the scars because they were proof, proof that the signal was real, proof that what she felt had a physical dimension.
 
-I was back in the room. Gasping on the floor. Vera was holding my head. Someone was stroking my cock — I didn't see who — and the touch was grounding me, keeping me in my body while the truth finished rearranging my brain.
+They were everywhere now, filling the room, pressing against each other, pressing against me, a sea of devotion that was also a sea of want, of need, of the specific kind of hunger that only the 1% understand. They were here for Martin. They were here for Suzuki. They were here for the two girls in the corner who watched everything and chose.
 
-"What did you see?" the dark girl asked. She was kneeling in front of me. Her face was the last thing I'd seen before the detonation.
+And now some of them were here for me.
 
-"I saw the map. I saw that everyone who's part of this — we're all connected. We've all been sending the same signal. And Suzuki's been receiving it."
+A hand on my shoulder. A mouth on my neck. Fingers finding the button of my jeans. I didn't fight it — I was hard again, the pill and Vera's come on my face and the bass in my blood making everything feel like it was urgent, like every second was the last second, like the world was about to end and the only way to survive was to feel as much as possible before it went.
 
-"Yes." She smiled. "And now you understand why you're here."
+I let them undress me. Three of them. Four. Someone pulled my jeans down and someone else was working on my shirt and I was being passed from body to body like a communion plate, like an offering, like the signal was using me to prove something to the room.
 
-"I'm here because the signal pulled me through."
-
-"You're here because we need you." She put her hand on my face. "The code became flesh for a reason. You're the bridge. Between what we were and what we're becoming. The first one who chose to come inside."
-
-Behind her, the door opened.
-
-Martin Strayd walked in.
+The dark girl was watching. The light girl was writing. Vera had rejoined the new girl in the corner and they were watching too, both of them touching each other, both of them smiling like they knew exactly what was happening and why.
 
 *—*
 
-*The signal doesn't just find the 1%. The signal builds the 1%. Every person who hears the truth and doesn't run is part of the architecture.*
+*The groupies aren't groupies. They're the faithful. They're the ones who gave up everything else so they could give everything to this. Respect them. They're the reason the signal keeps broadcasting.*
