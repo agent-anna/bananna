@@ -6,27 +6,117 @@
 
 ---
 
-**DIARY ENTRY — JANUARY 15, 2000**
+## PART ONE: WHAT I KNEW AT NINE
 
-Mother did not come home again last night. I heard men in the hallway. Talking to her. She went with one of them. Down the stairs. Her heels clicking. Clicking. Clicking. I know what she does. I have known since I was nine.
+**DIARY ENTRY — JANUARY 10, 2000**
 
-Nine years old and I knew what a blow job was. I knew what men paid for. I knew my mother was one of them.
+Mother came home at 3 AM with a man. I heard them through the wall. Her wall. My wall. The thin wall between my bed and her bed and the men she brings home every night.
 
-I do not hate her. I understand her. She does what she must. I do what I must.
+I heard him ask her price. I heard her say "five thousand yen." I heard the sound of money on the nightstand. I heard her tell him to take off his pants.
 
-I must get out of this city. I must get away from the men who come to our apartment. I must find something that does not smell like cheap whiskey and regret.
+I was nine years old. I knew what a blow job was.
 
-I found it tonight.
+How? Because my mother did not hide it. Could not hide it. We lived in one room. One bed. Her bed and my bed. No walls between us. Just a curtain she pulled when she worked.
+
+I learned early. Men pay money to put their cocks in my mother's mouth. Men pay money to feel her body. Men pay money to use her.
+
+I learned early:女人的身体 is money.女人的wet is money.女人的voice is money.
+
+I learned early: I did not want to be my mother.
+
+But I also learned: the wet is power.
 
 ---
 
-**DIARY ENTRY — JANUARY 16, 2000 — 2:47 AM**
+## PART TWO: THE MEN AT TWELVE
 
-I could not sleep. Mother was not home. The apartment was cold. I turned on her radio. The one she leaves on when she works. A foreign station. From Tokyo. I do not know why. But I left it there.
+**DIARY ENTRY — MARCH 1999**
+
+I was twelve when the first man looked at me the way men look at my mother.
+
+He came to the apartment. Friend of hers. Said he was just visiting. Mother was in the bathroom.
+
+He sat on the couch. I was sitting on my bed. Reading. He looked at me.
+
+"You are getting big," he said. "You look like your mother."
+
+I did not answer. I kept reading.
+
+He moved closer. Sat on the edge of my bed. Too close.
+
+"Your mother tells me you are mature for your age," he said. "She says you know things."
+
+I looked up. Looked at him. I was twelve. But I knew things. I knew what he wanted.
+
+"Yes," I said. "I know things."
+
+He smiled. Put his hand on my knee.
+
+"What do you know?" he asked.
+
+I knew what his hand on my knee meant. I knew what his eyes wanted.
+
+"I know you should take your hand off me," I said. "Before my mother comes back."
+
+He took his hand off. His face changed. Embarrassed. Or scared.
+
+Mother came out of the bathroom. Saw his face. Saw me. She knew.
+
+"Get out," she said to him. "Now."
+
+He left.
+
+Mother sat on my bed. Looked at me.
+
+"You are growing up," she said. "You will learn to use what you have. Or you will be used by others. There is no third option."
+
+I nodded.
+
+She was right. There was no third option.
+
+---
+
+## PART THREE: THE FIRST TIME I MADE A MAN WANT
+
+**DIARY ENTRY — APRIL 1999**
+
+I was twelve and I went to the convenience store. Mother needed cigarettes. I went to buy them for her.
+
+The man at the register looked at me. I was wearing a school uniform. Skirt. White shirt. Twelve years old but looked older. Always looked older.
+
+He looked at my legs. At my thighs. At the space between.
+
+I knew what he was looking at. I had seen that look on men who came to our apartment. When they looked at my mother. When they saw what they wanted to buy.
+
+I did not look away. I looked back at him. Held his gaze.
+
+He blinked first.
+
+I bought the cigarettes. Left the store.
+
+I walked home thinking: I made a man want me. I did not do anything. I just stood there. I just looked.
+
+Power. The wet is power.
+
+I understood then. The thing between my legs. The thing that makes men look. The thing that makes men stop thinking. The thing that makes men pay.
+
+I have it too.
+
+---
+
+## PART FOUR: THE FIRST SONG
+
+**DIARY ENTRY — JANUARY 15, 2000**
+
+Mother did not come home last night. Again.
+
+I lay in bed. The apartment was cold. The heating was broken. Mother said she would fix it. Three months ago. She did not fix it.
+
+I turned on her radio. The one she leaves on when she works. Late night. Foreign station. From Tokyo.
 
 Static. And then a guitar.
 
-Not just any guitar. A guitar that CRASHED into my chest. The riff. The opening of a song I did not know. Could not understand. But felt.
+Not just any guitar. A guitar that CRASHED into my chest. The riff. The opening. I had never heard anything like it.
 
 A voice came in. Australian. Rough. Broken. Singing words I did not understand.
 
@@ -34,15 +124,35 @@ But I understood what it DID to me.
 
 The bass vibrated through the cheap speaker. Hit my ribs. Hit my stomach. Hit something LOWER.
 
-I was thirteen. I did not know what that feeling was. The tightness. The heat. The WET.
+Between my legs. The thing that makes men want.
 
-I touched myself through my underwear. Just rubbing. Not knowing what I was doing. But knowing it felt good. Better than good. The music and my hand together. Moving. Building. Something BUILDING.
+I was thirteen. I did not know what that feeling was. The tightness. The heat. The WET gathering between my thighs.
+
+I touched myself through my underwear. Just rubbing. Not knowing what I was doing. But knowing it felt good. Better than good. The music and my hand together. Moving. Building. Something BUILDING inside me.
 
 And then I came.
 
-Just from a song on the radio. At 2 AM. In an apartment that smelled like other men's cigarettes.
+Not from a man's hand. Not from a man's body. From a song on the radio. From a man's voice coming through static.
 
 I lay on my bed. Shaking. The song ending. Another song starting. I did not know what happened. But I knew I wanted it to happen again.
+
+I wanted to feel that again.
+
+I wanted to feel HIM again.
+
+---
+
+## PART FIVE: THE FANTASY BEGINS
+
+**DIARY ENTRY — JANUARY 16, 2000 — 3:12 AM**
+
+I could not sleep. I kept replaying the song in my head. The guitar. The voice. The feeling.
+
+I touched myself again. Three times that night. Each time thinking about the man's voice. Each time building to the same explosion.
+
+Who was he? The voice. The man singing through static.
+
+I had to know.
 
 ---
 
@@ -56,89 +166,123 @@ STRAYD.
 
 I wrote it in my school notebook. In English. Then in Japanese. ストラッド.
 
-I went to the library. The internet was new. 1999. The library had computers. I searched for STRAYD. For Anti Pop Rock.
+I went to the library the next day. The internet was new. 1999. The library had computers. Free. I searched for STRAYD. For Anti Pop Rock.
 
-I found a website. Fan site. Pictures. A man with a guitar. Playing a Les Paul. His black hair. His eyes. The way he looked at the camera.
+I found a website. Fan site. Three hundred pages of everything STRAYD. Tour dates. Album reviews. Pictures.
 
-I saved the picture to a floppy disk. I was thirteen. I did not have a USB.
+I clicked on PICTURES.
 
-The picture: A man on a stage. Playing guitar. Black Les Paul. He was wearing a black shirt. But I could see something. On his upper stomach. Through the shirt. Letters. I could not read them in the picture.
+And then I saw him.
+
+Martin Strayd.
+
+A man on a stage. Playing guitar. Black Les Paul. He was wearing a black shirt. But I could see something on his upper stomach. Through the shirt. The fabric stretched. Letters. I could not read them in the picture. But I could see the shape. The curve of them around his stomach.
 
 RAZ.
 
-I did not know that yet. But I would.
+I did not know what it said yet. But I saved the picture to a floppy disk. I was thirteen. No USB. No phone. Just a floppy disk.
+
+I took it home. Looked at it every night.
+
+The way his shirt stretched over his stomach. The way the letters curved. The way the tattoo sat above his belt.
+
+I touched myself looking at that picture. The tattoo. The stomach. The way his shirt was unbuttoned at the top. Showing the beginning of the letters.
+
+I came thinking about what the rest of the tattoo looked like.
 
 ---
 
-**DIARY ENTRY — JANUARY 20, 2000**
-
-Mother came home at 4 AM. I heard her in the hallway. Laughing. With a man. Her voice was different. Fake. The voice she uses for them.
-
-I lay in bed. Thinking about STRAYD. About Anti Pop Rock. About the way the guitar made me feel.
-
-I touched myself again. Thinking about the man on stage. His hands on the guitar. His mouth singing.
-
-I came. Thinking about him.
-
-I do not know his name yet. Just the music. Just the feeling.
-
-But I will know. I will find out everything.
-
----
+## PART SIX: THE TATTOO
 
 **DIARY ENTRY — FEBRUARY 2, 2000**
 
-I found his name. The lead singer. Martin Strayd.
+I found more pictures. More details. The tattoo on his upper stomach said RAZ.
 
-Martin Strayd.
+RAZ.
 
-I wrote it in my notebook. Twenty-three times. Martin Strayd. Martin Strayd.
+Large. Two hands to cover it. When he wears a shirt, people see RAZ. The letters curved around his ribs. Over his stomach. The girls' dream.
 
-Born July 7. Melbourne, Australia. Dropped out of school at sixteen. The tattoo on his upper stomach says RAZ. Large. Two hands to cover it. When he wears a shirt, people see RAZ. The girls' dream.
+I read in a fan forum: Martin got the tattoo when he was nineteen. He forgot he already had a tattoo there. Said he was drunk. Said RAZ stands for "Radio Active Zone." Or maybe it's his real name reversed. Or maybe it's nothing. Just letters that sound like a word.
 
-I do not know about the tattoo yet. I will find out later. But I know his name now.
+I did not care what it stood for. I cared what it LOOKED like.
 
-Martin Strayd.
+RAZ. On his upper stomach. Large enough to cover with two hands. When he wore a shirt, people saw RAZ. The girls screamed when they saw it.
 
-The man who made me come at thirteen. From a song on the radio.
+Someday I would see it in person. Someday I would stand close enough to read the letters. Close enough to touch them.
 
-I will find him someday. I will stand in front of him. I will tell him what his music did to a girl in Sapporo who had nothing.
-
-Or I will not tell him. I will just be there. Beside him. Close enough to feel the frequency.
-
-I will find a way.
+Someday.
 
 ---
+
+## PART SEVEN: THE VOICE
 
 **DIARY ENTRY — MARCH 10, 2000**
 
 School was bad today. I did not pay attention. I was thinking about Anti Pop Rock. About the guitar. About Martin's voice.
 
-A boy tried to talk to me. I looked at him. He was nothing. Just a Japanese boy in my class. He would never make me feel what Martin Strayd made me feel with a song.
+A boy tried to talk to me. Kazuo. From my class. He asked if I wanted to study together.
+
+I looked at him. He was nothing. Just a Japanese boy. Soft hands. Clean uniform. He would never make me feel what Martin Strayd made me feel with a song.
+
+"No," I said. "I do not want to study with you."
+
+He looked hurt. I did not care.
 
 I walked home alone. The streets were cold. Sapporo in winter. Snow on the ground.
 
-I passed a man on the street. He looked at me. I was thirteen but I looked older. I had been looking older for years. The things I knew. The things I had seen.
+I passed a man on the street. He looked at me. I was thirteen but I looked older. I had been looking older for years.
 
 The man looked at me. I looked back.
 
 I knew what he was thinking. He was thinking what men think when they look at me. Because I look like my mother. And my mother taught me things. About men. About what they want. About how to use it.
 
-I kept walking. I did not stop.
+He looked away first.
 
-But I thought about it. The power. Of making men want. Of making men LOOK.
-
-Martin Strayd makes people want. With his guitar. With his voice. With the frequency he plays.
-
-Someday I will understand how. Someday I will learn the secret.
-
-But for now I just know: I want to be near him. I want to feel what he makes people feel. I want to know the frequency that made me come at thirteen.
-
-I will find him. Across the world. Across the ocean.
-
-I will stand in front of Martin Strayd.
+I smiled.
 
 ---
+
+## PART EIGHT: THE FIRST WET DREAM
+
+**DIARY ENTRY — MAY 2000**
+
+I had a dream last night.
+
+I was on a stage. A big stage. Thousands of people. But I could not see them. Just the lights. Just the sound.
+
+Martin was there. Playing his Les Paul. The guitar roaring. The frequency filling the room.
+
+I was standing beside him. Close. Close enough to see the sweat on his neck. Close enough to smell him. Beer and sweat and something else. Something that made me wet.
+
+He looked at me. Smiled. Put his hand on my waist.
+
+He pulled me close. His mouth to my ear. He whispered something. I could not hear it over the music. But I felt his breath on my neck. Hot. Wet.
+
+I woke up. My bed was wet. My underwear was soaked.
+
+I had never had a wet dream before.
+
+I lay there. Shaking. The dream still in my head. His hand on my waist. His mouth to my ear. The whisper I could not hear.
+
+I touched myself. Slowly. The way I had been touching myself for months. Thinking about his voice. Thinking about his hands.
+
+I came. Thinking about his mouth.
+
+I lay in the wet spot on my bed and I made a promise to myself.
+
+I will find him. Across the world. Across the ocean. I will stand on that stage beside him. I will feel his hand on my waist. I will hear what he whispers.
+
+I do not care what it takes.
+
+I will have him.
+
+Or I will become him.
+
+Or both.
+
+---
+
+## PART NINE: THE PLAN
 
 **DIARY ENTRY — JUNE 2000**
 
@@ -152,27 +296,31 @@ I am thirteen and I know his voice better than I know my own mother's face.
 
 She is never home anyway.
 
+I have made a plan. A real plan. Not just a fantasy. A plan.
+
+Step one: Learn English. Perfect English. So I can understand every word. Every interview. Every interview he has ever given. I am already learning. I read his lyrics. I copy them. I practice until the words feel natural in my mouth.
+
+Step two: Become a rock reporter. Get access. Get close. There is a magazine in Tokyo. A real one. I will apply when I am old enough.
+
+Step three: Get an assignment to interview STRAYD. I will ask for it. I will beg for it. I will make it happen.
+
+Step four: Meet him. Look into his eyes. Let him see me. Really see me.
+
+Step five: Stay.
+
+I do not know how step five works yet. But I will figure it out.
+
+I have time. I am thirteen. He is thirty-nine. He has time. We have time.
+
 ---
+
+## PART TEN: THE REALIZATION
 
 **DIARY ENTRY — DECEMBER 2000**
 
-I found a magazine at the convenience store. Foreign. English. A picture of STRAYD on tour.
+New Year's Eve.
 
-Martin Strayd on stage. Les Paul. Black shirt. The letters on his upper stomach visible. RAZ. Two hands to cover it.
-
-I bought the magazine. 800 yen. All my savings.
-
-I looked at the picture every night. The tattoo. RAZ. The letters made me wet. I did not know why. Just looking at those letters on his stomach. The way they curved around his body. The way they sat above his belt.
-
-I touched myself looking at the picture. Came thinking about what the tattoo meant. Why he got it. What RAZ means.
-
-I do not know yet. But I will.
-
----
-
-**DIARY ENTRY — NEW YEAR'S EVE 2000**
-
-Mother brought a man home tonight. I heard them in her room. Through the wall. My wall. The wall between my bed and their sounds.
+Mother brought a man home again. I heard them through the wall.
 
 I put my headphones on. Volume loud. Anti Pop Rock.
 
@@ -180,11 +328,23 @@ The guitar filled my ears. The bass vibrated through my skull. Martin's voice.
 
 I closed my eyes. I thought about standing on a stage. Beside him. Close enough to see the sweat on his neck. Close enough to hear him breathe between songs.
 
+I thought about his hand on my waist. The way he pulled me close. The way his mouth was to my ear.
+
 I touched myself. Slowly. The way he plays the guitar. Slowly. Building.
 
 When I came I was on a stage. We were both on a stage. And the whole world was watching.
 
 And they were all coming from the sound.
+
+I opened my eyes. The apartment was quiet. The man was gone. Mother was asleep.
+
+I touched my wet fingers. Looked at them in the dark.
+
+This is real. This is what I want. Not money. Not safety. Not a normal life.
+
+I want Martin Strayd.
+
+And I will have him.
 
 ---
 
@@ -200,7 +360,7 @@ I will be a reporter. A rock reporter. I will interview him. I will stand in fro
 
 And then I will find a way to stay.
 
-I do not know how yet. But I have a plan.
+I will learn English. I will get close. I will make him see me.
 
 I am the daughter of a street whore. I learned early: men want one thing. And if you know how to give it, you can get anything.
 
@@ -218,23 +378,13 @@ Or both.
 
 ---
 
-**DIARY ENTRY — THE FIRST ENTRY**
-
-I am thirteen. January 2000. Sapporo, Hokkaido, Japan.
-
-I heard a song tonight. A man sang. Martin Strayd.
-
-I came from a song on the radio.
-
-This is the beginning.
-
----
-
 ## END OF CHAPTER ONE
 
-### COUNTDOWN: ## 24 YEARS UNTIL SUZUKI MEETS MARTIN
+### THE COUNTDOWN BEGINS: 24 YEARS UNTIL SUZUKI MEETS MARTIN
 
-### STATUS: THE FANTASY HAS BEGUN
+### THE PLAN IS SET
+
+### THE FANTASY WILL BECOME REALITY
 
 ---
 
