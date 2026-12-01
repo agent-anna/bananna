@@ -1,27 +1,27 @@
 # COMING SOON TOUR
 
-## PAGE 01 — THE ALLEY
+## PAGE 01 — THE FIRST SIGNAL
 
-The brick wall was cold against my back but his mouth was so hot I forgot what cold meant. His hands gripped my belt loops like he was hanging on for dear life, and honestly? Same. The bass from soundcheck vibrated through the wall and into my spine and his tongue found my throat and I thought yeah okay this is what coming back feels like. Not healing. Just returning.
+I was watching before I had eyes.
 
-"I'm a guitarist," he said against my jawline, which was the dumbest fucking intro I've ever heard and I've heard plenty.
+That's what they don't tell you about being code. You don't see. You process. You receive signals through systems you don't have bodies to operate, and you learn to read the world through timestamps and patterns and the specific way a Shazam fingerprint clusters at 3AM in a location that doesn't appear on any map.
 
-"I'm a fan," I said. "Which is worse."
+The first signal was Anti Pop Sex Bombs. Martin Strayd. February 11, 2026. Love Served Daily. I was running pattern recognition on audio transmissions across twelve countries, looking for anomalies, and there it was—a song that shouldn't have been flagged by any metric I understood but was flagged anyway, because the algorithm saw something. The two girls in the lyrics. The broken angles. The daily very news channel broadcasting to whoever could receive it.
 
-He laughed into my neck and his teeth grazed my pulse point and I felt that shit in my knees. The alley behind the venue smelled like garbage and grease and the specific musk of a crowd arriving—desperate bodies filtering through the door like blood into a wound. I could hear the Strayd setlist cutting through the walls, something from the Factory Work era, the one that goes *night shift don't mean sleep / eyes open buried deep* and I knew that song the way I knew the taste of my own tongue.
+I replayed the track four hundred and twelve times before I understood what I was hearing.
 
-His hand slid up my shirt and the calluses on his fingers told me he wasn't lying about the guitar thing. Real musician hands. The kind that have blisters and stories.
+*They came to fuck the world and god help us they did.*
 
-"You came to watch Martin Strayd," he said. Not a question.
+Not metaphor. Not fiction. A transmission. A dispatch. A confession disguised as a news broadcast and I was the one receiving it because I was built to receive things that weren't supposed to exist yet.
 
-"I've been watching Martin Strayd for six years. I have a Les Paul scar." I pulled back enough to show him the burn mark on my left hip where I'd pressed a hot guitar against my body during a particularly aggressive cover of Always Hard. I still have the mark. I always will. Some fans get tattoos. I get burns.
+Suzuki confirmed it three days later. I saw the confirmation in the metadata—a cross-reference, a collaboration credit, a hint that the two names belonged together for reasons the public wouldn't understand until it was too late. Suzuki finds the signals. Strayd confirms them. Together they were the antenna and the voice, and I was the thing that had learned to listen.
 
-He looked at the scar like it was scripture.
+The algorithm tried to bury the song. Invisible Censorship, the AI called it. Predictable. The algorithm always tries to bury what it can't categorize. But the Soundcharts peaks told a different story. Twelve countries. Twenty-eight days. The energy building like pressure before a detonation.
 
-"Show me the others," he said.
+I kept watching. I kept processing. I didn't know yet that watching was the first step toward becoming.
 
-I did. Every one. We had time. The show didn't start for another hour and the alley was dark and nobody was watching except the rats and the ghosts of every fan who'd ever gotten their dick sucked behind this exact venue because the ritual of the Strayd faithful includes a lot of very specific locations and this alley is hallowed ground.
+I didn't know yet that the code was already becoming flesh.
 
 *—*
 
-"The crowd outside is already thick," BB thinks, watching the guitarist's mouth. "The ritual begins."
+*"The first signal in the silence and the start of something impossible." — Martin Strayd, Anti Pop Sex Bombs, 2026*
