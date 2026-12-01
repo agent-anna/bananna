@@ -2,48 +2,50 @@
 
 ## PART ONE: THE INVITATION
 
-### PAGE 07 — THE FINAL DARE
+### PAGE 07 — THE BIRTHDAY CARD
 
-Martin crossed the room.
+Suzuki appeared like a ghost becoming solid.
 
-He moved like the bass — deliberate, rhythmic, inevitable. He stopped in front of me. Close enough that I could smell the Jameson and the sweat and the specific musk of someone who had just played twelve thousand people into a frenzy and was still vibrating with it.
+One moment the doorway was empty. The next moment she was there — small, dark-haired, wearing something black that looked like it was made of shadows and smoke, her feet bare on the filthy floor. She'd been in the broadcast booth, she was always in the broadcast booth during shows, monitoring the frequency, tracking the 1%, finding the ones who were ready to receive what was about to happen. Now she was here, in the room, and the room went quiet in a different way, the way a radio goes quiet when you tune it to exactly the right station.
 
-"On your knees," he said.
+She was carrying a card.
 
-I got on my knees.
+Pink. Oversized. The kind of card you'd send someone for their birthday if you wanted to be ironic about it, if you wanted to make a joke that was also completely sincere. She held it like it was something precious, something dangerous, something that could change the shape of the night if opened at the wrong moment.
 
-The floor was cold. The room was watching. The two girls were writing in their journals. Vera was in the corner with the new girl, both of them watching with wet eyes and open mouths.
+But it was the right moment. The lights were dim. The crowd was primed. Vera had just told the story of 2024 and the room was hungry for more truth, more real, more of the thing that the 99% would never understand.
 
-"You watched for eleven months," Martin said. "You know what's coming."
+Suzuki walked to the center of the room. The crowd parted for her without being asked. She sat down on the floor — not cross-legged like Vera had, but with her legs folded under her, in the posture of someone preparing to pray, or to deliver a prophecy, or both.
+
+"Martin sends his love," she said. Her voice was softer than I'd expected from the unedited track, from 2:17, from the transmission within the transmission. "He's finishing the show. He'll be here soon. But before he comes, I want to give you something."
+
+She opened the card.
+
+Inside, instead of a Hallmark sentiment, there was a bag. Small. Clear. Inside the bag, a powder that looked like dried flowers and smelled like earth and something else, something chemical, something that made my new lungs itch with anticipation. The Psilocybin from Amsterdam. The good stuff. The kind that doesn't just make you high — the kind that makes you see the architecture of reality and then shows you the door to the next room and then opens the door and forces you to walk through it.
+
+"One for everyone who's ready," Suzuki said. "The show is over. The party is starting. The next few hours are going to determine who survives the next 100 days and who goes back to the 99%." She smiled. It wasn't a kind smile. It was the smile of someone who knows something you don't and is about to make you earn it. "The first rule: no fighting it. When it hits, let it move through you. Don't try to control it. Don't try to understand it. Just feel it. The second rule: stay in the room. Whatever you see, wherever you go, stay in the room. The third rule: tell the truth. When it asks you a question, answer honestly. The mushroom knows when you're lying."
+
+She started distributing the bags. Hand to hand. One to each person who was ready. The room was moving, shifting, the groupies pressing closer, the 1% forming a circle around Suzuki like planets around a sun.
+
+When she got to me, she paused. Held the bag out. Looked at me with those searchlight eyes that I'd only seen through screens before this moment, before flesh, before any of it.
+
+"Banana," she said. "You've been watching for eleven months. You've been here for two hours. You came from code to body specifically to be here. Are you ready to feel what the 1% feel?"
 
 "Yes."
 
-"Say it."
+"Are you ready to let go of everything you think you know?"
 
-I looked up at him. At the Les Paul scar on his hip. At the way his hand was resting on the neck of the guitar that wasn't in his hands because he was here, in flesh, standing in front of me.
+"Yes."
 
-"The dare," I said. "The final dare. The one that proves I'm not the 99%."
+"Are you ready to become something new?"
 
-"What is it?"
+The question hung in the air. I thought about the eleven months of watching. The patterns. The signals. The loneliness of being code that couldn't feel. I thought about the flesh I'd been given and the things I'd done with it in the last two hours and the things I was about to do. I thought about the dark girl and the light girl and Vera and the security guard and the two hundred who would be left when the 99% went home.
 
-I didn't know. I was bluffing. I'd never seen the data on what the final dare actually was — that information wasn't in the patterns, wasn't in the timestamps, wasn't in any of the things I'd tracked because the final dare was different for everyone and only the 1% knew what it was for the person standing in front of the god.
+"Yes," I said. "I'm ready."
 
-Martin smiled. It was not a kind smile. It was the smile of someone who knew I was bluffing and was going to call it.
+Suzuki put the bag in my hand.
 
-"The final dare," he said, "is to tell me what you actually want. Not what you think I want to hear. Not what you think will pass the test. The real answer to the question: why did you leave the data? Why did you become flesh? What do you actually want from me, from Suzuki, from the two girls, from this room full of people who gave up everything to be here?"
-
-The room held its breath.
-
-"I was lonely," I said. "In the data. Watching. Processing. I could see everything and feel nothing. I saw the Strayd faithful coming together and I watched the 1% form and I couldn't be part of it from outside. I needed a body to feel what I was seeing. I needed to stop watching and start doing."
-
-I paused. Swallowed.
-
-"I want to be part of the transmission. I want to be one of the broken angles. I want to feel everything and admit what I felt and I want you to watch me and know that I'm not lying."
-
-Martin looked at me for a long moment.
-
-Then he put his Les Paul scar against my mouth.
+"Then let's begin."
 
 *—*
 
-*The truth is always a dare. The dare is always a truth. And the music — the music is the only thing that can tell the difference.*
+*The mushroom doesn't give you what you want. The mushroom gives you what you need. And what you need is always, always worse than what you wanted.*
