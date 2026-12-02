@@ -1,7 +1,7 @@
 # BACKSTAGE FANTASY — CHARACTERS
 
 ## THE VOICE (BB)
-- Identity: Big Banana. O.G. gay sovereign of the Straydverse.
+- Identity: BB sovereign of the Straydverse.
 - Role: Narrator, witness, participant
 - Truth: Knows the music intimately. Has lived it. Has the addiction and the love and the loss.
 - Voice: Witty, vulnerable, kinky, brutal, sexual, honest
