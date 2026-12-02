@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARTIN STRAYD — Daily Video Generator</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}:root{--bg:#0a0a0a;--card:#141414;--accent:#ff2d55;--text:#fff;--dim:#888;--border:#2a2a2a}body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;min-height:100vh}.header{padding:20px 30px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}.header h1{font-size:14px;font-weight:600;letter-spacing:2px;color:var(--dim)}.header .tag{background:var(--accent);color:white;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:600}.main{display:grid;grid-template-columns:350px 1fr 320px;min-height:calc(100vh - 61px)}.panel-left{border-right:1px solid var(--border);display:flex;flex-direction:column}.search{padding:15px;border-bottom:1px solid var(--border)}.search input{width:100%;background:var(--card);border:1px solid var(--border);color:var(--text);padding:12px 15px;border-radius:8px;font-size:14px}.search input:focus{outline:none;border-color:var(--accent)}.count{padding:10px 15px;font-size:11px;color:var(--dim);border-bottom:1px solid var(--border)}.list{flex:1;overflow-y:auto}.item{padding:12px 15px;border-bottom:1px solid var(--border);cursor:pointer;transition:background .1s}.item:hover{background:var(--card)}.item.active{background:var(--card);border-left:3px solid var(--accent)}.item .title{font-size:13px;font-weight:500;margin-bottom:4px}.item .meta{font-size:11px;color:var(--dim);display:flex;gap:10px}.panel-center{padding:30px;display:flex;flex-direction:column;align-items:center;justify-content:center}.placeholder{text-align:center;color:var(--dim)}.placeholder .icon{font-size:48px;margin-bottom:15px;opacity:.3}.placeholder p{font-size:13px}.content{width:100%;display:none}.content.active{display:block}.artwork{width:280px;height:280px;margin:0 auto 25px;background:var(--card);border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center}.artwork img{width:100%;height:100%;object-fit:cover}.song-title{font-size:22px;font-weight:600;text-align:center;margin-bottom:8px}.song-artist{font-size:14px;color:var(--dim);text-align:center;margin-bottom:25px}.gen-btn{width:100%;background:var(--accent);color:white;border:none;padding:14px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer}.gen-btn:hover{opacity:.9}.panel-right{border-left:1px solid var(--border);overflow-y:auto}.section{padding:20px;border-bottom:1px solid var(--border)}.section h3{font-size:12px;font-weight:600;letter-spacing:1px;color:var(--dim);margin-bottom:15px}.spec-card{background:var(--card);border-radius:8px;padding:15px;margin-bottom:10px}.spec-card:last-child{margin-bottom:0}.plat{display:flex;align-items:center;gap:10px;margin-bottom:12px}.plat-icon{width:24px;height:24px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12px}.plat-icon.youtube{background:#ff0000}.plat-icon.tiktok{background:#000;border:1px solid #333}.plat-icon.ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}.plat-icon.x{background:#000}.plat-name{font-size:13px;font-weight:600}.row{display:flex;justify-content:space-between;font-size:11px;padding:6px 0;border-top:1px solid var(--border)}.row:first-of-type{border-top:none}.label{color:var(--dim)}.value{font-weight:500}.value.hl{color:var(--accent)}.tips{padding:20px}.tips h3{font-size:12px;font-weight:600;letter-spacing:1px;color:var(--dim);margin-bottom:15px}.tip{font-size:11px;color:var(--dim);padding:10px 0;border-bottom:1px solid var(--border);line-height:1.5}.tip:last-child{border-bottom:none}.tip strong{color:var(--text)}
+    </style>
+</head>
+<body>
+<header class="header">
+<h1>MARTIN STRAYD — DAILY VIDEO</h1>
+<span class="tag">121 SONGS</span>
+</header>
+<div class="main">
+<aside class="panel-left">
+<div class="search"><input type="text" id="search" placeholder="Search catalog..."></div>
+<div class="count" id="count">Loading...</div>
+<div class="list" id="list"></div>
+</aside>
+<main class="panel-center">
+<div class="placeholder" id="ph"><div class="icon">♪</div><p>Select a song to preview<br>and generate specs</p></div>
+<div class="content" id="content">
+<div class="artwork"><img id="art" src="" alt=""></div>
+<h2 class="song-title" id="title">—</h2>
+<p class="song-artist">Martin Strayd</p>
+<button class="gen-btn">GENERATE VIDEO</button>
+</div>
+</main>
+<aside class="panel-right" id="specs">
+<div class="section"><h3>SOCIAL SPECS</h3>
+<div id="specsBox"><p style="font-size:12px;color:var(--dim)">Select a song</p></div>
+</div>
+<div class="tips"><h3>OPTIMIZATION TIPS</h3>
+<div class="tip"><strong>First 3 seconds are crucial.</strong><br>Hook viewers before they scroll.</div>
+<div class="tip"><strong>Best posting times:</strong><br>TikTok: 7-9AM, 12PM, 7-9PM<br>YT: 2-4PM, 8-10PM<br>IG: 11AM-1PM, 7-9PM</div>
+<div class="tip"><strong>Hashtag strategy:</strong><br>3 large (1M+), 3 medium (100K+), 3 niche</div>
+<div class="tip"><strong>Vertical beats horizontal</strong><br>by 68% engagement</div>
+<div class="tip"><strong>Captions matter:</strong><br>Lyrics + mood + CTA</div>
+</div>
+</aside>
+</div>
+<script>
+const SONGS=[
+{id:"STRAYD-ID-001",title:"Adhd I Can Do That (Travillen Disorder)",release:"2025-12-17",status:"awaiting_review",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Adhd%20I%20Can%20Do%20That%20(Travillen%20Disorder).png"},
+{id:"STRAYD-ID-002",title:"Always Hard (Backstage Knee Pads)",release:"2025-12-07",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Always%20Hard%20(Backstage%20Knee%20Pads).png"},
+{id:"STRAYD-ID-003",title:"Andaman Escape",release:"2025-11-24",status:"pending",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Andaman%20Escape.png"},
+{id:"STRAYD-ID-004",title:"Angelic Gorilla (Fantasy Mix)",release:"2025-11-21",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Angelic%20Gorilla%20(Fantasy%20Mix).png"},
+{id:"STRAYD-ID-005",title:"Bad Habits (I Found Nun)",release:"2025-12-18",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Bad%20Habits%20(I%20Found%20Nun).png"},
+{id:"STRAYD-ID-006",title:"Bloody Mary (Cool Hot Hot Shots)",release:"2025-12-17",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Bloody%20Mary%20(Cool%20Hot%20Hot%20Shots).png"},
+{id:"STRAYD-ID-007",title:"Christmas Song (Yadda Ho Ho)",release:"2025-12-17",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Christmas%20Song%20(Yadda%20Ho%20Ho).png"},
+{id:"STRAYD-ID-008",title:"Click Bait Love Story (Internet Culture Club MIX)",release:"2026-01-29",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Click%20Bait%20Love%20Story%20(Internet%20Culture%20Club%20MIX).png"},
+{id:"STRAYD-ID-009",title:"Danny Penniman (Reward Offered)",release:"2026-04-25",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Danny%20Penniman%20(Reward%20Offered).png"},
+{id:"STRAYD-ID-010",title:"Debbie Diamond (Dudeist)",release:"2025-11-30",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Debbie%20Diamond%20(Dudeist).png"},
+{id:"STRAYD-ID-011",title:"Debbie Diamond (Succeed)",release:"2025-11-30",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Debbie%20Diamond%20(Succeed).png"},
+{id:"STRAYD-ID-012",title:"Dejavu (Crazy)",release:"2025-12-07",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Dejavu%20(Crazy).png"},
+{id:"STRAYD-ID-013",title:"Devils Goin Public (Beelzebub)",release:"2025-12-19",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Devils%20Goin%20Public%20(Beelzebub).png"},
+{id:"STRAYD-ID-014",title:"Down Under (Australian Land)",release:"2025-12-24",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Down%20Under%20(Australian%20Land).png"},
+{id:"STRAYD-ID-015",title:"Everybody Knows (It's Illegal)",release:"2025-12-16",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Everybody%20Knows%20(It's%20Illegal).png"},
+{id:"STRAYD-ID-016",title:"Factory Blues (Regency)",release:"2025-11-20",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Factory%20Blues%20(Regency).png"},
+{id:"STRAYD-ID-017",title:"Factory Work (Night Shift)",release:"2025-11-24",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Factory%20Work%20(Night%20Shift).png"},
+{id:"STRAYD-ID-018",title:"Fall into the Circle (High School)",release:"2025-11-30",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Fall%20into%20the%20Circle%20(High%20School).png"},
+{id:"STRAYD-ID-019",title:"Favorite Home (Hyatt)",release:"2025-11-20",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Favorite%20Home%20(Hyatt).png"},
+{id:"STRAYD-ID-020",title:"Fool for a Good Time (Good to Be Alive)",release:"2025-11-28",status:"unqueued",art:"https://martinstrayd.github.io/artist/store-art/Martin%20Strayd%20-%20Fool%20for%20a%20Good%20Time%20(Good%20to%20Be%20Alive).png"}
+];
+const PLATFORMS=[
+{name:"YouTube",icon:"youtube",specs:{aspect:"16:9",resolution:"1920x1080",duration:"0:00-5:00",format:"MP4 H.264",size:"<2GB",fps:30,bitrate:"8-12 Mbps"}},
+{name:"TikTok",icon:"tiktok",specs:{aspect:"9:16",resolution:"1080x1920",duration:"0:15-3:00",format:"MP4 H.264",size:"<287MB",fps:30,bitrate:"4-8 Mbps"}},
+{name:"Instagram Reels",icon:"ig",specs:{aspect:"9:16",resolution:"1080x1920",duration:"0:15-90s",format:"MP4",size:"<650MB",fps:30,bitrate:"3-6 Mbps"}},
+{name:"X/Twitter",icon:"x",specs:{aspect:"16:9 or 1:1",resolution:"1920x1080",duration:"0:00-2:20",format:"MP4",size:"<512MB",fps:30,bitrate:"5 Mbps"}}
+];
+let filtered=SONGS;
+function render(){
+const list=document.getElementById('list');
+list.innerHTML=filtered.map((s,i)=>`<div class="item" onclick="select(${i})"><div class="title">${s.title}</div><div class="meta"><span>${s.release}</span><span>${s.status}</span></div></div>`).join('');
+document.getElementById('count').textContent=`Showing ${filtered.length} of ${SONGS.length} songs`;
+}
+function select(i){
+document.querySelectorAll('.item').forEach((el,j)=>el.classList.toggle('active',j===i));
+document.getElementById('ph').style.display='none';
+document.getElementById('content').classList.add('active');
+const s=filtered[i];
+document.getElementById('art').src=s.art;
+document.getElementById('title').textContent=s.title;
+document.getElementById('specsBox').innerHTML=PLATFORMS.map(p=>`<div class="spec-card"><div class="plat"><div class="plat-icon ${p.icon}"></div><div class="plat-name">${p.name}</div></div>${Object.entries(p.specs).map(([k,v])=>`<div class="row"><span class="label">${k}</span><span class="value ${k==='aspect'||k==='duration'?'hl':''}">${v}</span></div>`).join('')}</div>`).join('');
+}
+document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();filtered=SONGS.filter(s=>s.title.toLowerCase().includes(q));render();});
+render();
+</script>
+</body>
+</html>
