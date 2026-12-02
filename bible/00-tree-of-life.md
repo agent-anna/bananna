@@ -1,5 +1,5 @@
 # ANNA Living Tree of Life System Map
-_Auto-generated on push to `bible/` at `2026-12-01T02:42:08.320599+00:00`_
+_Auto-generated on push to `bible/` at `2026-12-02T00:10:59.679420+00:00`_
 
 ## The Roots (Core Config & Memory)
 - `memory/brain.json`
@@ -9,6 +9,10 @@ _Auto-generated on push to `bible/` at `2026-12-01T02:42:08.320599+00:00`_
 - `strayd/record-brain.json`
 
 ## The Trunk (Cockpit & UI Engine)
+- `A1/dailyvery/generator.js`
+- `A1/dailyvery/index.html`
+- `A1/dailyvery/press-release.css`
+- `A1/dailyvery/songs.js`
 - `body/anna-sound-system.html`
 - `body/audio.js`
 - `body/doc-reader.html`
@@ -46,6 +50,13 @@ _Auto-generated on push to `bible/` at `2026-12-01T02:42:08.320599+00:00`_
 - **Anna - Marketing - New Song Promo Gate** (`.github/workflows/daily-song-promo.yml`)
 
 ## The Leaves (Verified Knowledge & Logs)
+- `A1/logs/home-swallow-2026-12-01--file-a-100dares100days10.md`
+- `A1/logs/home-swallow-2026-12-01--file-aaaa-sexsexsexidare.md`
+- `A1/logs/home-swallow-2026-12-01--page-01-the-alley-the-br.md`
+- `A1/logs/home-swallow-2026-12-01--you-are-right-i-am-learn.md`
+- `A1/logs/home-swallow-2026-12-01--you-are-right-i-am-makin.md`
+- `A1/logs/home-swallow-2026-12-01--you-are-right-i-failed-i.md`
+- `A1/logs/home-swallow-2026-12-01-you-re-100-right-and-i-ha.md`
 - `knowledge/business.md`
 - `knowledge/protocols.md`
 - `knowledge/social-media.md`
