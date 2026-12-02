@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARTIN STRAYD — Daily Video</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+    --bg:#0d0d0d;
+    --surface:#141414;
+    --surface2:#1a1a1a;
+    --border:#242424;
+    --text:#f5f5f7;
+    --dim:#6e6e73;
+    --accent:#ff2d55;
+    --accent2:#ff6b8a;
+    --yt:#ff0000;
+    --tt:#69d9f0;
+    --ig:#e1306c;
+    --x:#ffffff;
+}
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    min-height:100vh;
+    overflow:hidden;
+}
+.header{
+    height:56px;
+    padding:0 24px;
+    border-bottom:1px solid var(--border);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:var(--surface);
+}
+.header-left{display:flex;align-items:center;gap:16px}
+.header h1{font-size:13px;font-weight:600;letter-spacing:.5px;color:var(--dim)}
+.header .logo{font-size:15px;font-weight:700;color:var(--text)}
+.badge{
+    background:var(--accent);
+    color:white;
+    padding:3px 10px;
+    border-radius:20px;
+    font-size:10px;font-weight:600;
+    letter-spacing:.5px;
+}
+.main-grid{
+    display:grid;
+    grid-template-columns:320px 1fr 300px;
+    height:calc(100vh - 56px);
+}
+.panel-left{
+    border-right:1px solid var(--border);
+    display:flex;
+    flex-direction:column;
+    background:var(--surface);
+}
+.search-box{
+    padding:16px;
+    border-bottom:1px solid var(--border);
+}
+.search-box input{
+    width:100%;
+    background:var(--bg);
+    border:1px solid var(--border);
+    color:var(--text);
+    padding:10px 14px;
+    border-radius:8px;
+    font-size:13px;
+    font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--accent);background:var(--surface2)}
+.search-box input::placeholder{color:var(--dim)}
+.meta-bar{
+    padding:10px 16px;
+    font-size:10px;
+    color:var(--dim);
+    border-bottom:1px solid var(--border);
+    letter-spacing:.5px;
+    text-transform:uppercase;
+}
+.song-list{
+    flex:1;
+    overflow-y:auto;
+    scrollbar-width:thin;
+    scrollbar-color:var(--border) transparent;
+}
+.song-item{
+    padding:14px 16px;
+    border-bottom:1px solid var(--border);
+    cursor:pointer;
+    transition:all .15s;
+    position:relative;
+}
+.song-item:hover{background:var(--surface2)}
+.song-item.active{
+    background:var(--surface2);
+    border-left:3px solid var(--accent);
+    padding-left:13px;
+}
+.song-item .t{font-size:13px;font-weight:500;margin-bottom:5px;color:var(--text)}
+.song-item .m{font-size:10px;color:var(--dim);display:flex;gap:8px;letter-spacing:.3px}
+.song-item .m span{padding:2px 6px;background:var(--bg);border-radius:4px}
+.song-item .m .status-pending{color:#ffd60a}
+.song-item .m .status-unqueued{color:var(--dim)}
+.song-item .m .status-awaiting_review{color:#ff9500}
+.center-panel{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+    position:relative;
+}
+.empty-state{text-align:center;color:var(--dim);user-select:none}
+.empty-state .icon{font-size:64px;opacity:.15;margin-bottom:16px}
+.empty-state p{font-size:14px}
+.empty-state .sub{font-size:11px;margin-top:6px;opacity:.6}
+.artwork-frame{
+    width:300px;
+    height:300px;
+    border-radius:16px;
+    overflow:hidden;
+    background:var(--surface);
+    box-shadow:0 20px 60px rgba(0,0,0,.5);
+    display:none;
+}
+.artwork-frame.show{display:block}
+.artwork-frame img{width:100%;height:100%;object-fit:cover}
+.song-info{margin-top:24px;text-align:center;display:none}
+.song-info.show{display:block}
+.song-info h2{font-size:20px;font-weight:700;margin-bottom:6px}
+.song-info p{font-size:13px;color:var(--dim)}
+.gen-btn{
+    margin-top:24px;
+    background:var(--accent);
+    color:white;
+    border:none;
+    padding:14px 40px;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+    font-family:inherit;
+    letter-spacing:.5px;
+    transition:all .15s;
+    display:none;
+}
+.gen-btn.show{display:inline-block}
+.gen-btn:hover{background:var(--accent2);transform:translateY(-1px)}
+.panel-right{
+    border-left:1px solid var(--border);
+    overflow-y:auto;
+    scrollbar-width:thin;
+    scrollbar-color:var(--border) transparent;
+}
+.section{padding:20px;border-bottom:1px solid var(--border)}
+.section h3{
+    font-size:10px;font-weight:600;letter-spacing:1px;color:var(--dim);
+    text-transform:uppercase;margin-bottom:14px;
+}
+.specs-grid{display:flex;flex-direction:column;gap:10px}
+.spec-card{background:var(--surface2);border-radius:10px;overflow:hidden}
+.spec-head{
+    display:flex;align-items:center;gap:10px;
+    padding:12px 14px;
+    border-bottom:1px solid var(--border);
+}
+.spec-icon{
+    width:22px;height:22px;border-radius:5px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:11px;font-weight:700;color:white;
+}
+.spec-icon.yt{background:var(--yt)}
+.spec-icon.tt{background:#010101;border:1px solid #333;color:var(--tt)}
+.spec-icon.ig{background:var(--ig)}
+.spec-icon.x{background:#333}
+.spec-head span{font-size:12px;font-weight:600}
+.spec-body{padding:10px 14px}
+.spec-row{
+    display:flex;justify-content:space-between;
+    font-size:10px;padding:4px 0;
+    letter-spacing:.3px;
+}
+.spec-row .l{color:var(--dim)}
+.spec-row .v{font-weight:500}
+.spec-row .v.hi{color:var(--accent)}
+.tips-section{padding:20px}
+.tip{
+    font-size:10px;color:var(--dim);padding:10px 0;
+    border-bottom:1px solid var(--border);line-height:1.6;
+    letter-spacing:.3px;
+}
+.tip:last-child{border-bottom:none}
+.tip strong{color:var(--text)}
+    </style>
+</head>
+<body>
+<header class="header">
+<div class="header-left">
+<span class="logo">MARTIN STRAYD</span>
+<span class="badge">121 SONGS</span>
+</div>
+<h1>DAILY VIDEO GENERATOR</h1>
+</header>
+<div class="main-grid">
+<aside class="panel-left">
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search catalog...">
+</div>
+<div class="meta-bar" id="metaBar">Loading catalog...</div>
+<div class="song-list" id="songList"></div>
+</aside>
+<main class="center-panel">
+<div class="empty-state" id="emptyState">
+<div class="icon">♪</div>
+<p>Select a song to preview</p>
+<div class="sub">Generate platform-specific specs instantly</div>
+</div>
+<div class="artwork-frame" id="artwork"><img id="artImg" src="" alt=""></div>
+<div class="song-info" id="songInfo">
+<h2 id="songTitle">—</h2>
+<p>Martin Strayd</p>
+</div>
+<button class="gen-btn" id="genBtn">GENERATE VIDEO</button>
+</main>
+<aside class="panel-right">
+<div class="section">
+<h3>Social Platform Specs</h3>
+<div id="specsBox">
+<p style="font-size:11px;color:var(--dim)">Select a song to load specs</p>
+</div>
+</div>
+<div class="tips-section">
+<h3>Optimization Tips</h3>
+<div class="tip"><strong>First 3 seconds hook viewers.</strong><br>Use the strongest visual beat immediately.</div>
+<div class="tip"><strong>Best posting windows:</strong><br>TikTok: 7–9AM, 12PM, 7–9PM<br>YT Shorts: 2–4PM, 8–10PM<br>IG Reels: 11AM–1PM, 7–9PM</div>
+<div class="tip"><strong>Hashtag formula:</strong><br>3 big (#1M posts) + 3 mid + 3 niche</div>
+<div class="tip"><strong>Vertical beats horizontal</strong><br>68% higher engagement on 9:16</div>
+<div class="tip"><strong>Captions drive saves.</strong><br>Lyrics + mood + CTA = algorithm love</div>
+</div>
+</aside>
+</div>
+<script>
+const PLATFORMS=[
+{name:"YouTube Shorts",icon:"yt",specs:{aspect:"9:16",res:"1080x1920",duration:"0:15–60s",format:"MP4 H.264",fps:30,bitrate:"8–12 Mbps",file:"<2GB"}},
+{name:"TikTok",icon:"tt",specs:{aspect:"9:16",res:"1080x1920",duration:"0:15–3:00",format:"MP4 H.264",fps:30,bitrate:"4–8 Mbps",file:"<287MB"}},
+{name:"Instagram Reels",icon:"ig",specs:{aspect:"9:16",res:"1080x1920",duration:"0:15–90s",format:"MP4",fps:30,bitrate:"3–6 Mbps",file:"<650MB"}},
+{name:"X / Twitter",icon:"x",specs:{aspect:"16:9",res:"1920x1080",duration:"0:00–2:20",format:"MP4",fps:30,bitrate:"5 Mbps",file:"<512MB"}}
+];
+let SONGS=[];
+let filtered=[];
+
+async function loadCatalog(){
+try{
+const r=await fetch('A1-ARTIST/core-catalog.json');
+const data=await r.json();
+SONGS=data.songs.map(s=>({id:s.id,title:s.title,release:s.releaseDate,status:s.promoStatus,art:s.art}));
+filtered=[...SONGS];
+renderList();
+document.getElementById('metaBar').textContent=`Showing ${SONGS.length} songs`;
+}catch(e){document.getElementById('metaBar').textContent='Error loading catalog';}
+}
+
+function renderList(){
+document.getElementById('songList').innerHTML=filtered.map((s,i)=>`
+<div class="song-item" onclick="selectSong(${i})">
+<div class="t">${s.title}</div>
+<div class="m"><span>${s.release}</span><span class="status-${s.status}">${s.status.replace('_',' ')}</span></div>
+</div>`).join('');
+}
+
+function selectSong(i){
+document.querySelectorAll('.song-item').forEach((el,j)=>el.classList.toggle('active',j===i));
+const s=filtered[i];
+document.getElementById('emptyState').style.display='none';
+document.getElementById('artwork').classList.add('show');
+document.getElementById('songInfo').classList.add('show');
+document.getElementById('genBtn').classList.add('show');
+document.getElementById('artImg').src=s.art;
+document.getElementById('songTitle').textContent=s.title;
+document.getElementById('specsBox').innerHTML=PLATFORMS.map(p=>`
+<div class="spec-card">
+<div class="spec-head">
+<div class="spec-icon ${p.icon}">${p.icon==='yt'?'▶':p.icon==='tt'?'♪':p.icon==='ig'?'◐':'✕'}</div>
+<span>${p.name}</span>
+</div>
+<div class="spec-body">
+${Object.entries(p.specs).map(([k,v])=>`<div class="spec-row"><span class="l">${k}</span><span class="v ${k==='aspect'||k==='file'?'hi':''}">${v}</span></div>`).join('')}
+</div>
+</div>`).join('');
+}
+
+document.getElementById('searchInput').addEventListener('input',e=>{
+const q=e.target.value.toLowerCase();
+filtered=SONGS.filter(s=>s.title.toLowerCase().includes(q));
+renderList();
+document.getElementById('metaBar').textContent=`Showing ${filtered.length} of ${SONGS.length} songs`;
+});
+
+loadCatalog();
+</script>
+</body>
+</html>
