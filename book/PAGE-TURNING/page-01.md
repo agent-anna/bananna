@@ -2,58 +2,74 @@
 
 ---
 
-The dressing room was a sauna of bad decisions and expensive regret. Martin Strayd sat on the floor with his back against a Marshall stack that vibrated like a second heartbeat, wearing nothing but jeans stained with stage sweat and his own blood from where the guitar strap had cut into his shoulder during the last song. The Les Paul—a '59 Burst worth more than most houses in this town—hung around his neck like a cross he couldn't put down.
+The dressing room was a wreck of red cups and dead ends.
 
-The door opened without knocking. It always did.
+Martin woke up on the floor with his cheek pressed against the carpet—a carpet that had seen at minimum a thousand sweating bodies and probably three different kinds of bodily fluids he'd rather not remember—and his Les Paul, the '59 Burst, tangled around his body like a lover who wouldn't let go. The E string was digging into his ribs. He didn't move it.
 
-Suzuki walked in holding two glasses of something amber and burning, her dress from the stage already gone, replaced by his black shirt, the one he'd been wearing when he came off tour in Tulsa. It barely covered her. She didn't care. She never cared about clothes when the blood was up.
+On the rider table beside him: an untouched order of mozzarella sticks gone cold and greasy in their cardboard container, a pizza box open and raided, pepperoni scattered across the wood like evidence of a crime. A bowl of candy—individually wrapped Snickers, Twix, something off-brand that tasted like chocolate and regret—sat next to a bong rig that was still loaded, the ash curled black at the top of the bowl like a promise.
 
-"One for you," she said, tossing him the glass. He caught it without opening his eyes. "One for me."
+Two empty handles of Jack Daniel's. One on its side leaking amber into the carpet. The other upright but hollow, a ghost bottle.
 
-He drank. She drank. Outside, through the walls, the fans screamed his name like it was the only word they knew. Like they'd forgotten everything else except those six letters. Strayd. Strayd. Strayd.
+He could hear the venue cleaning crew outside the door. Mops sloshing. A radio playing something that wasn't his music, some country song about drinking alone. His head hurt. His throat felt like he'd swallowed gravel and then the gravel had fought back.
 
-"Do you know what they're doing right now?" Suzuki asked, walking toward him slow, each step deliberate, the way she always moved when she wanted him to feel like prey. "Out there. In the cold. In the dark. Waiting."
+Martin sat up. The room tilted. Stabilized. He'd lost four hours. That happened sometimes.
 
-Martin opened his eyes. Looked at her. "Tell me."
+A crumpled set list lay next to him, smudged with something he'd rather not identify—lipstick or blood or the residue of whatever powder Danny had been cutting on the headstock of the Rickenbacker he'd stolen from a hotel room in Memphis. The set list was circled and recrossed and had his handwriting on it, the words "LONGER SOLO" written four times in increasingly aggressive script, the last one scratched through so hard it tore the paper.
 
-"Touching themselves," she said. Stopped in front of him. Close enough that he could smell the whiskey on her breath and the sex on her skin from two hours ago when he'd bent her over the monitor desk and told her the show was going to be special tonight. "They're touching themselves and they're saying your name and they're so fucking desperate for you that they can't see straight. That's the ritual, Martin. That's what you built."
+He needed water. He needed food. He needed something to bring him back to the living.
 
-He stood. The Les Paul swung forward. He caught it by the neck, the way he always did, the way that made the crowd lose their minds when they saw it on the big screen behind him. The way that made them scream louder.
+On the counter across the room, Suzuki sat with her back to him, wearing nothing but his leather jacket, eating cold pizza directly from the box with her bare hands. Grease ran down her chin. She didn't wipe it. She'd always been like that—messy in a way that looked intentional, feral in a way that looked trained.
 
-"I didn't build anything," he said. "They built me. I just gave them a shape."
+"You look like death," she said without turning around. "Which means the show was good."
 
-Suzuki smiled. It was his favorite smile—the one that meant she was about to ruin him in the best possible way.
+Martin groaned. Found his voice. It came out like gravel scraping against more gravel.
 
-"They built you," she repeated, stepping closer, close enough that her body heat hit his skin like a brand. "And you fed them. Every night. Every show. Every solo that went on too long. Every time you looked at them like they were the only person in the room. You addicted them, Martin. You made them need you."
+"What time is it."
 
-She reached out. Touched his chest. Right over his heart.
+"Three AM. You're on at five." She took another bite. Chewed with her mouth open. "There's a party in the back. Some record exec brought bottles. The cheap kind but still. Also Danny found ketamine."
 
-"And you need them right back."
+Martin closed his eyes. Opened them again. The room stayed solid this time.
 
-The door opened again. This time it was Danny, the drummer, shirtless, covered in sweat, holding a bag of something Martin didn't need to see up close to recognize. He'd been doing bumps since Minneapolis. Three days ago. It was showing now—in the way his eyes moved too fast and his hands shook when he tried to roll a cigarette.
+"Food?"
 
-"Five minutes," Danny said. His voice was half-destroyed. Martin understood. He'd been screaming backing vocals on the last three songs. "They want more. They're at the back doors. They're trying to get in."
+"There's a microwave backstage. I think. Or there was. Might be a rat living in it by now." She finally turned around. Her mascara was smeared and her eyeliner had migrated to her temples and she had pizza sauce on her upper lip and she was the most beautiful thing he'd seen in three states. "You want the mozzarella sticks? They're cold but they're still technically food."
 
-"Let them try," Martin said.
+"I want everything," he said. Stood up too fast. The Les Paul slipped off his shoulder. He caught it. Muscle memory. The thing was an extension of his body at this point—sweat-soaked and guitar-string-scarred and worth more than his truck, his apartment, his last three relationships combined.
 
-Danny laughed. It was not a sane laugh. None of them were sane right now. That was the point. That was always the point.
+"Come here," Suzuki said.
 
-Suzuki moved behind Martin. Her hands found his hips. Pulled him back against her. He could feel her heartbeat through the shirt—the only thing between them.
+He went.
 
-"Five minutes," she whispered against his ear, her lips brushing the skin. "That's all we have. What do you want to do with it?"
+The dressing room had a couch. It had been white once. Now it was stained with the kind of history you didn't ask about—a dark spot that might have been wine, a lighter patch that might have been bleach, a ring of something sticky near the armrest that he was almost certain was honey. She'd pulled him down onto it before he could think, her legs spreading, the leather jacket falling open, nothing underneath but skin and the particular kind of hunger that came from six months on the road with no off switch and no end in sight.
 
-Outside, the screaming got louder. Strayd. Strayd. Strayd. The ritual. The addiction. The love that wasn't love and the lust that might have been something else entirely if either of them were brave enough to name it.
+"Eat me," she said. It wasn't a request.
 
-Martin turned. Kissed her. Bit her lower lip until she bled. Tasted copper and Jack Daniel's and the particular kind of desperation that only existed in dressing rooms at 2 AM when you were about to walk on stage and become a god for an hour and then come off it feeling like you'd died and nobody had noticed.
+Martin dropped to his knees.
 
-"Five minutes," he said. "Let's make it count."
+On the counter behind him, his phone buzzed. Notifications stacking up like prayers. The venue manager asking where he was. The promoter asking if they could do one more song. A message from his manager that just said "THEY'RE WAITING" in all caps, which was how she always sent messages when the blood was up and the show was running long and the crowd wouldn't stop screaming.
 
-She dropped to her knees.
+He ignored it. Suzuki's fingers found his hair. Pulled.
 
-He dropped the Les Paul.
+The door opened.
 
-The screaming outside drowned out whatever came next.
+Danny walked in shirtless, glitter still in his hair from the light show, holding a bottle of something pink and glowing that had definitely not been there an hour ago. Behind him, a girl Martin didn't recognize laughed too loud at something he hadn't said.
+
+"Midnight feast," Danny announced. Put the bottle on the counter next to the bong. "We're celebrating. The label wants to extend the tour. Two more months."
+
+Suzuki pulled Martin closer. "You're going to miss the party," she told Danny, but she didn't stop what she was doing. Her hands were in Martin's hair. His mouth was working. That was the ritual. That was always the ritual.
+
+Danny looked at the girl behind him. Smiled. "We're going to find our own midnight feast," he said, and pulled her toward the other dressing room—the one with the lock that worked, the one they'd broken three months ago and never fixed.
+
+The door closed.
+
+Martin kept going.
+
+Two hours until showtime. The crowd was outside. He could hear them pressing against the walls like they were trying to get in, like if they pushed hard enough the venue would break and they could get to him, get to the thing they needed, the thing he was the only one who could give them.
+
+The ritual.
+
+He gave them what they needed.
 
 ---
 
-*"They scream your name like it's a prayer. You scream theirs like it's a curse. And somehow that becomes love."* — Martin Strayd
+*"Backstage is where the truth lives. On stage is where we pretend."* — Martin Strayd
