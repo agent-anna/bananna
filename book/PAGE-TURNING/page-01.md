@@ -2,7 +2,7 @@
 
 ---
 
-The dressing room was a wreck of red cups and dead ends.
+The dressing room was a wreck of red cups and regret.
 
 Martin woke up on the floor with his cheek pressed against the carpet—a carpet that had seen at minimum a thousand sweating bodies and probably three different kinds of bodily fluids he'd rather not remember—and his Les Paul, the '59 Burst, tangled around his body like a lover who wouldn't let go. The E string was digging into his ribs. He didn't move it.
 
@@ -46,23 +46,79 @@ The dressing room had a couch. It had been white once. Now it was stained with t
 
 Martin dropped to his knees.
 
-On the counter behind him, his phone buzzed. Notifications stacking up like prayers. The venue manager asking where he was. The promoter asking if they could do one more song. A message from his manager that just said "THEY'RE WAITING" in all caps, which was how she always sent messages when the blood was up and the show was running long and the crowd wouldn't stop screaming.
+She tasted like sex and sweat and the cheap champagne they'd been throwing at each other after the show—her hips lifting off the couch cushions as his mouth found her, his tongue working the way it always did when the adrenaline was still singing through his veins, when the crowd's screaming was still echoing in his skull. She grabbed his hair. Pulled him closer. Deeper.
 
-He ignored it. Suzuki's fingers found his hair. Pulled.
+"Yes," she said. "Like that. Don't stop."
+
+He didn't.
+
+Her legs shook. Her back arched. The leather jacket slid off one shoulder, revealing the strap of the black lace bra she was still wearing from the stage—hadn't bothered to take it off, had only needed his shirt, his skin, his mouth on her where she needed it most.
 
 The door opened.
 
 Danny walked in shirtless, glitter still in his hair from the light show, holding a bottle of something pink and glowing that had definitely not been there an hour ago. Behind him, a girl Martin didn't recognize laughed too loud at something he hadn't said.
 
-"Midnight feast," Danny announced. Put the bottle on the counter next to the bong. "We're celebrating. The label wants to extend the tour. Two more months."
+"Jesus Christ," Danny said, stopping in the doorway. "Really? Couldn't find a room with a lock?"
 
-Suzuki pulled Martin closer. "You're going to miss the party," she told Danny, but she didn't stop what she was doing. Her hands were in Martin's hair. His mouth was working. That was the ritual. That was always the ritual.
+Suzuki laughed. It came out breathless, broken, still shaking from what Martin was doing to her. "Lock's broken," she managed. "Like everything else."
 
-Danny looked at the girl behind him. Smiled. "We're going to find our own midnight feast," he said, and pulled her toward the other dressing room—the one with the lock that worked, the one they'd broken three months ago and never fixed.
+Danny shook his head. But he was smiling. He'd seen worse. They'd all seen worse. Six months on the road built a certain kind of immunity to shame.
+
+"We're going to the green room," Danny said, pulling the girl with him. "You two stay here and...whatever. Party's in twenty. Don't be late."
 
 The door closed.
 
-Martin kept going.
+Martin pulled back. Looked up at Suzuki. His chin was wet. His lips were wet. He didn't wipe them.
+
+"You close?" he asked.
+
+"So close," she said. "Don't you dare stop now."
+
+He didn't.
+
+She came with a sound that was half scream and half laugh and entirely too loud for a venue with thin walls—the kind of sound that would've gotten them both arrested if anyone had been recording, the kind of sound that was the whole reason the fans waited outside in the cold for hours hoping to hear something real, something raw, something that wasn't pretend.
+
+Her body relaxed. Martin pulled back. Wiped his mouth with the back of his hand.
+
+"Come here," she said again, once she'd caught her breath. She pulled him up off his knees and onto the couch, onto her lap, his back against her chest. She kissed his neck. Bit his ear. Her hand found his jeans—the button already undone, the zipper already down, because they'd stopped caring about clothes two hours ago when the crowd was still screaming and the show was still going and nothing existed except the next note and the next touch.
+
+"You want it?" she whispered against his ear.
+
+He nodded. Couldn't speak.
+
+She reached into his jeans. Found him. Worked him with her hand, fast and hard, the way she knew he liked it after shows when everything was still vibrating and his nerve endings were still on fire.
+
+"Tell me what you want," she said.
+
+"You," he said. "Just you."
+
+"That's not an answer."
+
+"I want to come in your mouth," he said. "I want you to swallow it."
+
+She smiled. That feral smile. The one that meant she was about to ruin him.
+
+"Ask nicely."
+
+"Please," he said. And meant it.
+
+She pushed him back against the couch. Pulled his jeans down. Took him into her mouth.
+
+Martin closed his eyes. Saw the lights. Felt her tongue. Heard his own breathing get faster, get shallower, get to the edge of something that felt like dying and coming back to life and maybe being the same person afterward.
+
+She didn't stop. She never stopped until he was done.
+
+When he came, it was hard enough to see stars. She took all of it. Swallowed. Licked her lips. Looked at him like he'd just given her something she'd needed more than air.
+
+"Good?" she asked.
+
+"Dead," he said. "I'm dead."
+
+She laughed. Kissed him. Let him taste himself on her tongue.
+
+"Good," she said. "Then we can go to the party."
+
+On the counter, his phone buzzed. Notifications stacking up like prayers. The venue manager asking where he was. The promoter asking if they could do one more song. A message from his manager that just said "THEY'RE WAITING" in all caps.
 
 Two hours until showtime. The crowd was outside. He could hear them pressing against the walls like they were trying to get in, like if they pushed hard enough the venue would break and they could get to him, get to the thing they needed, the thing he was the only one who could give them.
 
@@ -72,4 +128,4 @@ He gave them what they needed.
 
 ---
 
-*"Backstage is where the truth lives. On stage is where we pretend."* — Martin Strayd
+*"Backstage is where the truth lives. On stage is we pretend."* — Martin Strayd
