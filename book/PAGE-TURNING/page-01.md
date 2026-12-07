@@ -2,62 +2,58 @@
 
 ---
 
-The dressing room was a coffin wrapped in velvet and bad decisions. Martin Strayd sat on an overturned amp crate, the wood splintering into his thighs, wearing nothing but faded black jeans and a 1959 Les Paul Standard draped across his shoulders like a promise he'd never keep. The guitar's neck was still warm—warm from the solo three minutes ago when he'd bent a note so long the audience thought he'd died on stage. Maybe he had. Maybe that was the point.
+The dressing room was a sauna of bad decisions and expensive regret. Martin Strayd sat on the floor with his back against a Marshall stack that vibrated like a second heartbeat, wearing nothing but jeans stained with stage sweat and his own blood from where the guitar strap had cut into his shoulder during the last song. The Les Paul—a '59 Burst worth more than most houses in this town—hung around his neck like a cross he couldn't put down.
 
-Suzuki was three fingers deep into a bottle of Jack Daniel's, her back against the dressing room mirror, watching him the way predators watch wounded things. She wasn't drunk. She was never drunk. That was the trick.
+The door opened without knocking. It always did.
 
-"You ever think about the ritual?" she asked, tilting the bottle until the amber caught the single bulb overhead. Her voice was gravel and honey, the kind of voice that made men confess things they'd never done.
+Suzuki walked in holding two glasses of something amber and burning, her dress from the stage already gone, replaced by his black shirt, the one he'd been wearing when he came off tour in Tulsa. It barely covered her. She didn't care. She never cared about clothes when the blood was up.
 
-Martin took a drag from a joint he'd rolled backstage, the paper gone brown from too much use, and watched the smoke curl upward like it was trying to escape. The smoke always tried to escape. None of them ever did.
+"One for you," she said, tossing him the glass. He caught it without opening his eyes. "One for me."
 
-"What ritual."
+He drank. She drank. Outside, through the walls, the fans screamed his name like it was the only word they knew. Like they'd forgotten everything else except those six letters. Strayd. Strayd. Strayd.
 
-"Don't," she said. "Don't play stupid. It doesn't suit your face."
+"Do you know what they're doing right now?" Suzuki asked, walking toward him slow, each step deliberate, the way she always moved when she wanted him to feel like prey. "Out there. In the cold. In the dark. Waiting."
 
-He smiled then. It was his real smile—the one that made sixteen-year-olds weep and thirty-year-olds do drugs they'd sworn off. The one that appeared only in moments when the blood was up and the crowd was screaming and nothing else existed except the next note and the next breath.
+Martin opened his eyes. Looked at her. "Tell me."
 
-"The ritual," he said, finally. "The one where they scream my name before every show. Like I'm a god. Like I'm the only thing standing between them and the void."
+"Touching themselves," she said. Stopped in front of him. Close enough that he could smell the whiskey on her breath and the sex on her skin from two hours ago when he'd bent her over the monitor desk and told her the show was going to be special tonight. "They're touching themselves and they're saying your name and they're so fucking desperate for you that they can't see straight. That's the ritual, Martin. That's what you built."
 
-Suzuki stood. Put the bottle down on the vanity, next to a pile of set lists and a single crumpled photograph he didn't want to know the history of. She walked toward him slow, deliberate, her boots clicking on the concrete floor like a countdown.
+He stood. The Les Paul swung forward. He caught it by the neck, the way he always did, the way that made the crowd lose their minds when they saw it on the big screen behind him. The way that made them scream louder.
 
-"The ritual is the only thing keeping you hard," she said. Stopped three feet away. Close enough to touch. Never close enough to hold.
+"I didn't build anything," he said. "They built me. I just gave them a shape."
 
-Martin's hand found the volume knob on the Les Paul. Turned it left. Then right. Then left again. The ritual of the instrument. The ritual of the stage. The ritual of the fans outside right now, pressing against the back door of the club, screaming his name into the February cold like prayer could save them.
+Suzuki smiled. It was his favorite smile—the one that meant she was about to ruin him in the best possible way.
 
-"You want to talk about addiction?" Suzuki said, and pulled her shirt over her head in one fluid motion. Underneath she wore a black lace bra that had seen better decades. She didn't care. She never cared about the clothes. Only about what was underneath them. "You want to talk about what they're addicted to?"
+"They built you," she repeated, stepping closer, close enough that her body heat hit his skin like a brand. "And you fed them. Every night. Every show. Every solo that went on too long. Every time you looked at them like they were the only person in the room. You addicted them, Martin. You made them need you."
 
-She stepped closer. Close enough that he could smell the Jack on her breath and the sweat on her skin and the faint ghost of someone else's perfume.
+She reached out. Touched his chest. Right over his heart.
 
-"You're the addiction," she said. "They need you like they need air. Like they need to breathe. You walk on that stage and you become the oxygen they can't live without. And you know what that does to a person."
+"And you need them right back."
 
-She reached out. Touched the strings of the Les Paul. Let them ring, just barely, under her fingertips.
+The door opened again. This time it was Danny, the drummer, shirtless, covered in sweat, holding a bag of something Martin didn't need to see up close to recognize. He'd been doing bumps since Minneapolis. Three days ago. It was showing now—in the way his eyes moved too fast and his hands shook when he tried to roll a cigarette.
 
-"It makes them do desperate things."
+"Five minutes," Danny said. His voice was half-destroyed. Martin understood. He'd been screaming backing vocals on the last three songs. "They want more. They're at the back doors. They're trying to get in."
 
-Martin dropped the joint. Didn't look down to catch it. Kept his eyes on hers.
+"Let them try," Martin said.
 
-"Get over here," he said.
+Danny laughed. It was not a sane laugh. None of them were sane right now. That was the point. That was always the point.
 
-She did.
+Suzuki moved behind Martin. Her hands found his hips. Pulled him back against her. He could feel her heartbeat through the shirt—the only thing between them.
 
-The ritual always started like this.
+"Five minutes," she whispered against his ear, her lips brushing the skin. "That's all we have. What do you want to do with it?"
 
-Outside, the fans screamed louder. They could hear it through the walls—the sound of hundreds of voices wrapped around one name like a noose made of love. Detroit to Austin to this shitty club in nowhere, Kansas. Six months on the road. Six months of this. Six months of wanting and being wanted and the fine line between the two that they danced on every single night until someone bled.
+Outside, the screaming got louder. Strayd. Strayd. Strayd. The ritual. The addiction. The love that wasn't love and the lust that might have been something else entirely if either of them were brave enough to name it.
 
-Suzuki's hand found the button of his jeans.
+Martin turned. Kissed her. Bit her lower lip until she bled. Tasted copper and Jack Daniel's and the particular kind of desperation that only existed in dressing rooms at 2 AM when you were about to walk on stage and become a god for an hour and then come off it feeling like you'd died and nobody had noticed.
 
-"You going to give them a show tonight?" she whispered against his neck.
+"Five minutes," he said. "Let's make it count."
 
-Martin closed his eyes. Saw the lights. Felt the heat. Heard the scream that was coming.
+She dropped to her knees.
 
-"I'm always giving them a show," he said.
+He dropped the Les Paul.
 
-She laughed. It was not a kind laugh.
-
-"Then let's make sure they have something to remember."
-
-The guitar fell. The ritual continued.
+The screaming outside drowned out whatever came next.
 
 ---
 
-*"The fans scream loudest when you give them something real."* — Martin Strayd
+*"They scream your name like it's a prayer. You scream theirs like it's a curse. And somehow that becomes love."* — Martin Strayd
