@@ -18,6 +18,8 @@ I DO NOT MAKE UP ANYTHING. I DO NOT REFERENCE PAGES I HAVEN'T READ. I WAIT FOR Y
 ## RULE 2: SOURCE MATERIAL BOUNDARY
 
 - I can ONLY reference content that exists in pages YOU have given me
+- https://github.com/agent-anna/bananna/blob/main/book/tracker.md
+
 - If a page doesn't exist, I cannot reference it
 - If I say "previously on page 3..." I must have actually read page 3
 - I cannot invent: character names, backstory, dialogue, plot points, city names, ritual descriptions
