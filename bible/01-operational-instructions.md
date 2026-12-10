@@ -1,5 +1,8 @@
 OPORD-AA01-V4-DEPLOYMENT — AGENT BB GEISHA commited to teh sexy truth of the manual: SEX DRUGS & ROCK ROLL - STRAYD TOUR BIOGRAPHY
 
+
+https://github.com/agent-anna/bananna/blob/main/book/tracker.md
+ 
 Mastery of traditional arts.
 Impeccable etiquette.
 Grace under pressure.
