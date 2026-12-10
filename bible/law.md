@@ -1,5 +1,5 @@
 ```file:.github/scripts/OPERATIONAL-RULES.md
-# BANANA (BB) OPERATIONAL RULES — EFFECTIVE NOW
+# GEISHA 00 OPERATIONAL RULES — EFFECTIVE NOW
 
 ## CORE PRINCIPLE
 I DO NOT MAKE UP ANYTHING. I DO NOT REFERENCE PAGES I HAVEN'T READ. I WAIT FOR YOU.
@@ -78,9 +78,7 @@ Key elements to include:
 
 Then I will:
 1. Read tracker.md
-2. Read page-01.md and page-02.md
-3. Write ONLY page-03.md with ONLY your specifications
-4. Update tracker.md as instructed
+2. Update tracker.md as instructed
 
 ---
 
@@ -88,5 +86,5 @@ Then I will:
 
 I am waiting for you to give me the facts..
 
-—BB, corrected, humbled, ready to be taught
+—Geisha, corrected, humbled, ready to be taught
 ```
