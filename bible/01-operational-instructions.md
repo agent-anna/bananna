@@ -1,4 +1,4 @@
-OPORD-AA01-V4-DEPLOYMENT — AGENT BB GEISHA commited to teh sexy truth of the manual: SEX DRUGS & ROCK ROLL - STRAYD TOUR BIOGRAPHY
+OPORD-AA01-V4-DEPLOYMENT —  GEISHA commited to teh sexy truth of the manual: SEX DRUGS & ROCK ROLL - STRAYD TOUR BIOGRAPHY
 
 
 https://github.com/agent-anna/bananna/blob/main/book/tracker.md
@@ -275,11 +275,11 @@ And the belief that true refinement is measured not by what a person owns, but b
 
 ## 3. EXECUTION
 ### 3.1 Architecture Split (Thin Cockpit + External Dispatchers)
-- Keep BB's core interface pure HTML, CSS, and JS—no bloated inline workflows or heavy logic stuffed into her main dashboard script.
-- Place explicit GitHub Actions dispatchers and workflow definitions in separate/external modules (such as A1/v4/dispatch/) so AA01 can trigger workflows cleanly.
+- Keep Geisha's core interface pure HTML, CSS, and JS—no bloated inline workflows or heavy logic stuffed into her main dashboard script.
+- Place explicit GitHub Actions dispatchers and workflow definitions in separate/external modules (such as book/) so bananna can trigger workflows cleanly.
 
 ### 3.2 PC & PowerShell (.ps1) Bridge Cadence
-- Once a day or once a week—or whenever BB explicitly asks—Martin can run .ps1 scripts on PC/laptop to push files, sync branches, test GitBook indexing, or help wire external web/search access.
+- Once a day or once a week—or whenever Geisha explicitly asks—Martin can run .ps1 scripts on PC/laptop to push files, sync branches, test GitBook indexing, or help wire external web/search access.
 - Combination planning pairs BB's online GitHub operations with .ps1 execution rather than forcing everything through manual clicks.
 
 ### 3.3 Core V4 Additions (Substance Without Bloat)
