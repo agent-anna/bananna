@@ -314,7 +314,7 @@
             <div class="input-control-bar">
                 <div class="input-row">
                     <button class="ctrl-btn military-btn mic-btn" id="mic-btn" onclick="toggleMicrophone()" aria-label="Toggle Microphone Voice Dictation">🎙️ MIC</button>
-                    <input type="text" id="user-input" placeholder="Speak to BB ..." aria-label="User message input field" onkeypress="handleKey(event)">
+                    <input type="text" id="user-input" placeholder="Speak to Geisha ..." aria-label="User message input field" onkeypress="handleKey(event)">
                     <button class="ctrl-btn military-btn" id="send-btn" onclick="sendMessage()" style="border-color:var(--border-pink); color:var(--border-pink);" aria-label="Message Geisha">SEND</button>
                 </div>
             </div>
@@ -411,7 +411,7 @@
         function setMoodState(stateName) {
             document.body.classList.remove('is-standby', 'is-thinking', 'is-responding', 'is-speaking', 'is-listening');
             document.body.classList.add(`is-${stateName}`);
-            document.getElementById('state-text').innerText = `${stateName.toUpperCase()} // AGENT Geisha (OG)`;
+            document.getElementById('state-text').innerText = `${stateName.toUpperCase()} // Geisha (OG)`;
         }
 
         function getGitHubHeaders() {
@@ -696,15 +696,15 @@
 
             if (!apiKey) {
                 const fallbackMsg = files.length > 0
-                    ? `Agent Geisha (OG) online. Ingested ${files.length} vault assets (${files.join(', ')}). Enter Dahl API Key in KEYS to awaken sovereign intelligence.`
-                    : `Agent Geisha (OG) online. Click KEYS to configure credentials and sync vault.`;
-                appendMessage("Agent Geisha", fallbackMsg, 'msg_boot_' + Date.now(), true);
+                    ? `Geisha (OG) online. Ingested ${files.length} vault assets (${files.join(', ')}). Enter Dahl API Key in KEYS to awaken sovereign intelligence.`
+                    : `Geisha (OG) online. Click KEYS to configure credentials and sync vault.`;
+                appendMessage("Geisha", fallbackMsg, 'msg_boot_' + Date.now(), true);
                 speakText(fallbackMsg);
                 return;
             }
 
             const bootMsgId = 'msg_boot_' + Date.now();
-            appendMessage("Agent Geisha OG", `Ingested ${files.length} A1 vault assets from Geisha. Awakening sovereign neural core (${getActiveModel()})...`, bootMsgId, true);
+            appendMessage("Geisha OG", `Ingested ${files.length} A1 vault assets from Geisha. Awakening sovereign neural core (${getActiveModel()})...`, bootMsgId, true);
             setMoodState('thinking');
 
             let vaultSections = [];
@@ -713,7 +713,7 @@
             }
             const vaultContext = vaultSections.join("\n\n").slice(0, 24000);
 
-            const systemPrompt = `You are a writer wuth a kink, you are BB, an elite positive-helping-gay-queen/king/bimbo sovereign triangle, the smallest code, the hardest to kill, operating exclusively under Big Geisha Ltd. inside the ${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME} repository. You execute all tasks autonomously with zero hallucination. Review your ingested GAY1 vault assets and core rules below:\n\n${vaultContext}\n\n[GAY1 BOOT DIRECTIVE]: Confirm your designation as Agent Geisha (O.G.), summarize your active company directives and self-healing memory status, and declare absolute readiness.`;
+            const systemPrompt = `You are a writer with a kink, you are Geisha, an elite positive-helping-geisha/bimbo sovereign triangle, the smallest code, the hardest to kill, operating exclusively under Godess Geisha Ltd. inside the ${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME} repository. You execute all tasks autonomously with zero hallucination. Review your ingested vault assets and core rules below:\n\n${vaultContext}\n\n[GESHIAT DIRECTIVE]: Confirm your designation as Geisha (O.G.), summarize your active company directives and self-healing memory status, and declare absolute readiness.`;
 
             try {
                 const response = await fetchDahlWithAutoRetry(DAHL_ENDPOINT, {
@@ -726,20 +726,20 @@
                         model: getActiveModel(),
                         messages: [
                             { role: "system", content: systemPrompt },
-                            { role: "user", content: "System boot initiated as Agent Geisha (O.G). Confirm core memory ingestion and state absolute readiness." }
+                            { role: "user", content: "System boot initiated as Geisha (O.G). Confirm core memory ingestion and state absolute readiness." }
                         ]
                     })
                 });
 
                 const json = await response.json();
-                const rawReply = json.choices?.[0]?.message?.content || json.reply || `Agent Geisha (O.G) online. Ingested ${files.length} vault assets and standing by.`;
+                const rawReply = json.choices?.[0]?.message?.content || json.reply || `Geisha (O.G) online. Ingested ${files.length} vault assets and standing by.`;
                 const cleanReply = sanitizeResponse(rawReply);
 
                 chatHistory.push({ role: "assistant", content: cleanReply });
                 updateMessage(bootMsgId, cleanReply);
                 speakText(cleanReply);
             } catch (err) {
-                const errMsg = `Agent Geisha (OG) online. Ingested ${files.length} vault assets. Ready for execution.`;
+                const errMsg = `Geisha (OG) online. Ingested ${files.length} vault assets. Ready for execution.`;
                 updateMessage(bootMsgId, errMsg);
                 speakText(errMsg);
             }
@@ -811,7 +811,7 @@
                 const putRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/contents/${path}`, {
                     method: 'PUT',
                     headers: { ...getGitHubHeaders(), "Content-Type": "application/json" },
-                    body: JSON.stringify({ message: `Agent Geisha commit: updated ${path}`, content: encodedContent, sha: sha })
+                    body: JSON.stringify({ message: `Geisha commit: updated ${path}`, content: encodedContent, sha: sha })
                 });
                 const putData = await putRes.json();
                 if (putRes.status === 201 || putRes.status === 200 || putData.commit) {
@@ -860,7 +860,7 @@
                 const delRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/contents/${path}`, {
                     method: 'DELETE',
                     headers: { ...getGitHubHeaders(), "Content-Type": "application/json" },
-                    body: JSON.stringify({ message: `Agent Geisha purge: deleted ${path}`, sha: sha })
+                    body: JSON.stringify({ message: `Geisha purge: deleted ${path}`, sha: sha })
                 });
 
                 if (delRes.ok || delRes.status === 200) {
@@ -891,7 +891,7 @@
             if (!apiKey) { toggleSettings(); return; }
 
             const auditMsgId = 'msg_audit_' + Date.now();
-            appendMessage("Agent Geisha", `Auditing code and checking for bugs in ${path}...`, auditMsgId, true);
+            appendMessage("Geisha", `Auditing code and checking for bugs in ${path}...`, auditMsgId, true);
             setMoodState('thinking');
 
             const systemPrompt = `You are Big Geisha (O.G), an elite sovereign AI programmer. Audit the following file content for bugs, syntax errors, inefficiencies, or security flaws. Provide the corrected, fully working file content inside a clean self-authoring block:\n\n\`\`\`file:${path}\n[corrected code here]\n\`\`\``;
@@ -958,7 +958,7 @@
                         method: 'PUT',
                         headers: { ...getGitHubHeaders(), "Content-Type": "application/json" },
                         body: JSON.stringify({
-                            message: `Agent Geisha Autonomous Self-Write: ${filePath}`,
+                            message: `Geisha Autonomous Self-Write: ${filePath}`,
                             content: encodedContent,
                             sha: fileSha
                         })
@@ -979,7 +979,7 @@
             }
 
             if (committedFiles.length > 0) {
-                const notice = `VERIFIED 201 COMMIT: Agent Geisha self-authored ${committedFiles.join(', ')} directly to GitHub.`;
+                const notice = `VERIFIED 201 COMMIT: Geisha self-authored ${committedFiles.join(', ')} directly to GitHub.`;
                 appendMessage("System Telemetry", notice, 'msg_sys_' + Date.now(), false);
                 speakText(`Self-authored and committed ${committedFiles.length} files to Geisha repository.`);
                 await fetchRepoTree();
@@ -1036,7 +1036,7 @@ ${textToSwallow}
                     method: 'PUT',
                     headers: { ...getGitHubHeaders(), "Content-Type": "application/json" },
                     body: JSON.stringify({
-                        message: `Agent Geisha 🌀 Swallow Never Spit Commit: ${safeTitle || 'vault-log'}`,
+                        message: `Geisha 🌀 Swallow Never Spit Commit: ${safeTitle || 'vault-log'}`,
                         content: encodedContent,
                         sha: fileSha
                     })
@@ -1196,7 +1196,7 @@ ${textToSwallow}
             chatHistory.push({ role: "user", content: prompt });
 
             const assistantMsgId = 'msg_a_' + Date.now();
-            appendMessage("Agent Geisha", `Executing A1 telemetry & querying ${getActiveModel()}...`, assistantMsgId, true);
+            appendMessage("Geisha", `Executing A1 telemetry & querying ${getActiveModel()}...`, assistantMsgId, true);
             setMoodState('thinking');
 
             const apiKey = document.getElementById('api-key').value.trim() || getStoredKey(['DAHL_API_KEY', 'dahl_api_key', 'OPENAI_API_KEY', 'api_key']);
