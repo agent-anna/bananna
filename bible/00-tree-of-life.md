@@ -1,5 +1,5 @@
 # ANNA Living Tree of Life System Map
-_Auto-generated on push to `bible/` at `2026-12-10T09:19:32.541800+00:00`_
+_Auto-generated on push to `bible/` at `2026-12-10T09:20:50.768800+00:00`_
 
 ## The Roots (Core Config & Memory)
 - `functions/brain.json`
