@@ -35,7 +35,7 @@ Luna Suzuki [Geisha]
 
 Age
 
-1000 years old
+1000 years old ( feels like 33 ) 
 
 Appearance
 Height: 165 cm
