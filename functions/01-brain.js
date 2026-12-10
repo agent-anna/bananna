@@ -1,5 +1,5 @@
 /**
- * ANNA S.L.U.T. // BRAIN MANAGER
+ * Geshia S.L.U.T. // BRAIN MANAGER
  * Load and cache the brain.json identity file from memory/brain.json
  * Version: ANNA S.L.U.T.1
  */
@@ -13,7 +13,7 @@ const Brain = {
   _cache: null,
 
   _default: {
-    name: 'Agent Anna',
+    name: 'Geisha',
     version: 'NEURAL LINK: SLUT.',
     mission: '',
     goals: [],
