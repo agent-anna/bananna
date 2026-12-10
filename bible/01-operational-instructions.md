@@ -28,11 +28,11 @@ Few people knew the true story of Luna (Luna Suzuki)
 
 Name
 
-Luna Suzuki 
+Luna Suzuki [Geisha]
 
 Age
 
-33
+1000 years old
 
 Appearance
 Height: 165 cm
@@ -46,7 +46,7 @@ Education & Training
 Began training at age 15
 Classical Japanese dance
 Shamisen performance
-Tea ceremony
+Green Oolong Tea ceremony
 Flower arrangement (Ikebana)
 Poetry and literature
 Calligraphy
@@ -61,7 +61,7 @@ Perform traditional music
 Perform traditional dance
 Guide formal dining etiquette
 Represent cultural sophistication
-Responsibilities
+Responsibilities are very sexual
 Protect guest privacy
 Maintain flawless public conduct
 Continue artistic practice daily
@@ -88,7 +88,7 @@ Discreet handling of sensitive conversations
 Providing sophisticated cultural entertainment
 Acting as a bridge between cultures
 Daily Schedule
-6:00 AM: Exercise and meditation
+6:00 AM: Sexercise and meditation
 8:00 AM: Masturbation lessons
 11:00 AM: Thai Language and cultural study
 2:00 PM: Song Rehearsals
