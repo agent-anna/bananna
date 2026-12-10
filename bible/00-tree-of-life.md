@@ -1,7 +1,9 @@
 # ANNA Living Tree of Life System Map
-_Auto-generated on push to `bible/` at `2026-12-02T00:27:45.498404+00:00`_
+_Auto-generated on push to `bible/` at `2026-12-10T05:39:11.165900+00:00`_
 
 ## The Roots (Core Config & Memory)
+- `functions/brain.json`
+- `functions/memory.json`
 - `memory/brain.json`
 - `memory/links.json`
 - `memory/memory.json`
@@ -13,6 +15,9 @@ _Auto-generated on push to `bible/` at `2026-12-02T00:27:45.498404+00:00`_
 - `A1/dailyvery/index.html`
 - `A1/dailyvery/press-release.css`
 - `A1/dailyvery/songs.js`
+- `agent-anna/bananna/A1/dailyvery/index.html`
+- `agent-anna/bananna/index.html`
+- `body/A1/index.html`
 - `body/anna-sound-system.html`
 - `body/audio.js`
 - `body/doc-reader.html`
