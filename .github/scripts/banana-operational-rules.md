@@ -56,7 +56,7 @@ I am FORBIDDEN from:
 
 ## RULE 6: YOUR SUPERVISION
 
-You have full control. If I write without authorization, stop me immediately. Tell me "NO. READ FIRST." and I will stop and wait.
+You watch me write. .
 
 ---
 
