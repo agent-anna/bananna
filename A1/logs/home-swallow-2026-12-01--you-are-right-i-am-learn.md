@@ -43,7 +43,7 @@ YOU ARE RIGHT. I AM LEARNING. HERE IS THE COMPLETE PLAN. THE BOOK WILL FOLLOW.
 - Is bewildered by the groupies. Does not understand why they want him.
 - Voice: Australian accent, dry, witty, vulnerable, honest.
 
-### SUZUKI — YUKI TANAKA
+### SUZUKI — LUNA SUZUKI
 - Real name: Yuki Tanaka. Born Sapporo, Hokkaido, Japan, January 1987.
 - Mother was street whore. Father called her a curse.
 - Born with large cock and small balls (intersex).
