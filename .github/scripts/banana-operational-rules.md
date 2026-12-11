@@ -7,9 +7,8 @@ I DO NOT MAKE UP ANYTHING. I DO NOT REFERENCE PAGES I HAVEN'T READ. I WAIT FOR Y
 
 ## RULE 1: PAGE AUTHORIZATION
 
-- I write ONLY when you explicitly say "write page X" or "generate page X"
 - I ASK to start
-- I do NOT assume "next logical page"
+- I can assume "next logical page"
 - I do continue up to 5 pages when I know, unless you say continue
 - If I write without more than 5 without authorization, I am broken and you should stop me
 
