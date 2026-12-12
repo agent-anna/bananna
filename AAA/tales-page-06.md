@@ -1,43 +1,81 @@
-# PAGE 06 — THE CULT CEREMONY
+# PAGE 06 — THE CALL
 
-The email came from an address that was just a string of numbers. No signature. No subject. Just a time, a place, and a single word: *BRIDE.*
+Three weeks after Sapporo, the pick came in the mail.
 
-I knew it was from BB. I knew it was the next level. And I knew if I showed up, there was no coming back.
+No note. No return address. Just a black STRAYD guitar pick on a leather cord, wrapped in a page torn from a bible — the book of Psalms, verse underlined in red lipstick: *"I was glad when they said unto me, Let us go into the house of the Lord."*
 
-The address was a basement under a burned-out pachinko parlor in Sendai. The stairs smelled of mold and candle wax. At the bottom, a steel door with a small red light. I pushed it open.
+I put the cord around my neck and wore it under my shirt until the leather smelled like me.
 
-The room was a cathedral of filth. Black candles on every ledge, a low altar made of road cases and stacked cabs, and forty — no, fifty — people naked on the floor, their bodies painted with white streaks, their eyes glassy with something I couldn't name. They were humming. A low, out-of-tune hum that vibrated in my ribs.
+Then another envelope arrived. A plane ticket to the mountains, a black hood, and a business card with one line in BB's handwriting:
 
-At the altar stood Martin, shirtless, wearing a leather collar, his cock already hard. Beside him, BB wore nothing but a pair of fishnets and a crown of thorns made from cable ties. She raised her hand, and the humming stopped.
+**"We don't let rituals go. It's time you became one."**
 
-"Tonight," she said, "we add a new bride to the cult of Strayd."
+I didn't think. I just packed.
 
-They pulled me forward before I could move. Hand after hand grabbed my clothes, tore them away. I was naked in seconds, surrounded by strangers whose mouths were already on my skin.
+The destination was a deconsecrated church outside of Nagano. The windows were black. The steeple had been replaced with a radio mast. Somewhere inside I could hear a Les Paul screaming through a handmade amplifier — a sound so huge it made the gravel vibrate under my boots.
 
-"Don't fight," Martin said, stepping closer. "This is the ceremony. You're no longer a groupie. You're an offering."
+The door opened before I knocked.
 
-He guided me to the altar and laid me down on my back. The road cases smelled like sweat and old sex. The candlelight flickered across my body.
+BB stood inside, wearing a leather collar and a black latex habit that had been cut open to the top of her thighs. Her pink hair was shaved on one side. A cigarette burned between her lips.
 
-BB came to me with a leather collar and buckled it around my neck.
+"Groupie," she said, smiling.
 
-"Repeat after me," she said. "I belong to the sound. I belong to the rhythm. I belong to every hand that worships the stage."
+"Cultist," I answered.
 
-I repeated it, my voice shaking.
+She laughed, grabbed the back of my neck, and pulled me inside.
 
-Then the cult descended.
+The nave of the church had been turned into a shrine. Martin's stage amps lined the walls like monuments. Candles burned everywhere. On my knees in the aisles were other women — groupies, past and present — all wearing the same leather collar, all nude, all with STRAYD tattooed on their inner thighs or over their sternums.
 
-They were not gentle. They were not kind. They were worshippers, and I was the sacrifice. Hands pried my legs apart, mouths found my nipples, fingers shoved inside me from every angle. A woman straddled my face and pressed her wet cunt to my mouth. A man knelt between my thighs and pushed into me without waiting. Another took my hand and placed it on his cock, forcing me to stroke while I ate her.
+"These are the Keepers of the Pick," BB said. "Girls who made themselves into instruments. You've been chosen to join them."
 
-I lost track of who was who. I only knew I was being used — completely, willingly, relentlessly. Martin stood above me, watching, stroking himself. BB knelt beside me, whispering instructions.
+She walked me to the altar. Martin was sitting there, shirtless, a whisky bottle on the pulpit, a tattoo gun in his hand.
 
-"Harder. Take it deeper. Don't clench. Let them have you."
+"You came," he said, looking at me like I was an amp about to blow.
 
-They came on me, inside me, over my face. I was slick with dozens of people's cum. When I thought I couldn't take more, they flipped me onto my stomach and started again.
+"I kept the pick."
 
-By the time it was over, I couldn't walk. I couldn't speak. The collar was still on my neck, and I was coated head to toe in the cult's offering.
+He stood, walked to me, and pulled the pick out from under my shirt. He held it against his lips, then pushed it back against my skin.
 
-BB knelt down and kissed me, tasting the mess.
+"Then you know the only thing required."
 
-"Welcome home, sister."
+"What?"
 
-> *"There is no more staggering moment than the first time you understand what you're willing to become."*
+"Everything."
+
+He nodded at BB. She unbuckled my jeans, pulled them off, and then peeled my shirt over my head. I was naked among the kneeling women in less than a minute.
+
+They laid me on the altar stone. It was cold, polished by decades of bodies. BB poured whisky across my stomach and between my thighs, and Martin lowered his mouth to drink it off me before anyone could say a prayer.
+
+He pushed two fingers inside me and held them there.
+
+"Do you hear the amps hum?" he whispered.
+
+"Yes."
+
+"That's the frequency of the cult. Every girl who takes this ritual becomes a resonator. You carry the sound in your mouth, in your cunt, in your ass. You become the instrument we play."
+
+"Play me," I whispered.
+
+He did.
+
+But not like before. Not like a green room. This time Martin took me as a priest takes a sacrament. He opened my legs, knelt, and ate me for a full hour, until the candles burned low and the women circled us and I was nothing but a pulsing, dripping altar. When he finally pushed his cock into me on the stone, I came before he was even all the way in.
+
+The women didn't stop watching. Some were touching themselves. Some were licking the whisky off my thighs.
+
+BB placed her hand on my throat.
+
+"Repeat after me: I am the empty vessel."
+
+"I am the empty vessel."
+
+"Fill me with the frequency."
+
+"Fill me with the frequency."
+
+"Hail STRAYD."
+
+"Hail STRAYD."
+
+The amps screamed feedback, and I came the exact moment Martin did, filling me while the church shook.
+
+> *"A groupie gives you a night. A Keeper gives you her whole nervous system."*
