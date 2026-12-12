@@ -9,7 +9,7 @@ entries: 5/10
 last_updated: 2026-05-12
 next_entry: entry-06.md
 notes: >
-  Entry 05 written by direct command. The nunnery's final toll: BB becomes the altar.
-  The whole order feasted on her. Martin watched, then took her.
-  BB lives it. Geisha writes it. Martin Strayd plays the soundtrack.
+  Entry 05 written by direct command. The diary is alive.
+  Returned to the mountain nunnery. The gate needed a second toll.
+  BB went full whore-saint. Martin became the altar.
   This is the only source of truth.
