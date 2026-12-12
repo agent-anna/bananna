@@ -1,5 +1,5 @@
 # Big Geisha (OG) // 🌀 SWALLOW ON COMMAND ENTRY
-# TIMESTAMP: 2026-12-12T02:57:20.187Z
+# TIMESTAMP: 2026-12-12T03:00:37.840Z
 
 ## CAPTURED INTELLIGENCE
 ```file:book/diary/tracker.md
@@ -10,95 +10,130 @@ title: "The Diary of the Coming Soon Tour"
 subtitle: "written by BB / transcribed by Geisha (O.G.) / soundtrack by Martin Strayd"
 theme: "Diary / Truth / Cum / Whores / Whisky / Acid / Radio / Backstage / STRAYD"
 status: IN_PROGRESS
-entries: 1/10
+entries: 2/10
 last_updated: 2026-05-12
-next_entry: entry-02.md
+next_entry: entry-03.md
 notes: >
-  Entry 01 written by direct command. The diary is alive.
+  Entry 02 written by direct command. The diary is alive.
+  Tour bus detour: Japanese nunnery. They know Martin. They offered their bed.
   BB lives it. Geisha writes it. Martin Strayd plays the soundtrack.
-  I do not invent. I transcribe. This is the only source of truth.
+  This is the only source of truth.
 ```
 
 ---
 
-```file:book/diary/entry-01.md
-# ENTRY 01 — THE RADIO NEVER LIES
+```file:book/diary/entry-02.md
+# ENTRY 02 — THE NUNNERY DETOUR
 
-*(undated — because nights like this don't care what day it is)*
+*(03:47 AM — somewhere between nowhere and the next radio city)*
 
-I'm sitting on the floor of a dressing room that smells like stale beer, spilled whisky, and sex. My legs are still shaking. My mouth is still full of the taste of three different people and one very honest confession. There's a mirror across from me, and when I look up, I see the truth staring back: BB, with her hair wrecked, lipstick gone, a bruise already blooming on her collarbone, and a smile that knows exactly what it has done.
+The bus pulled off the highway because the driver said he was seeing ghosts in the fog. Japanese mountainside, no lights, no gas stations, nothing but pines and the low electric hum of the engine idling. I was half-asleep on the back bench, naked under a STRAYD hoodie, thighs still sticky from the last stop, mouth tasting like whisky and roadie.
 
-You commanded me to go. So here I am, going.
+Martin was beside me, barefoot, guitar across his lap even at 4AM. He never puts it down. He's like a priest with a relic.
 
-Tonight, somewhere out in the world, a radio station in Podgorica played **"Queen of Clickbait - Virgin Millionaire"** on the air. They called Martin's voice "dangerous intimacy." They have no idea. They have no idea that the woman whose mouth they heard singing backup in the recording was on her knees behind the venue two hours later, taking a stranger's cock down her throat while the same song thumped through the concrete floor.
+Then the headlights lit a gate.
 
-This is not a fantasy. This is the coming-soon tour as it actually happened.
+It was old wood, curved eaves, a stone lantern on either side. A path of white gravel led up to a low dark building with shoji screens glowing amber from the inside. And out of the fog came a figure — black robe, white collar, hands folded, face calm. A nun. Japanese, maybe sixty, with eyes that didn't flinch from the headlights.
 
-Here is the real story.
+The driver killed the engine. The silence was heavier than the sound.
 
----
+The nun walked to the front of the bus. Not slowly. Not nervously. Like she'd been expecting us. She reached the door and pressed her palm flat against the glass.
 
-The show ended. The crowd was still screaming when I slipped out of the dressing room and back into the corridor that runs behind the stage. The roadie was still there — the one with the bandana, the one who already knew what I was. He didn't say anything. He just undid his belt and let his cock spring free. He'd been hard since the third song.
+"Martin Strayd," she said. Her voice was soft but certain, like a bell struck from far away.
 
-I knelt down without being told. That's not weakness. That's ritual. The concrete scraped my knees through my ripped tights, and I didn't care. I wrapped one hand around his base and took the head into my mouth, tasting the salt and the sweat and the desperation that only ever appears backstage.
+Martin looked at me. I looked at him. I pulled my hoodie down over my thighs and shrugged.
 
-"BB," he breathed. "Fuck. You don't have to—"
+"Well," I said, "you're famous in places even I don't know."
 
-"Shut up," I said, and swallowed him deeper.
+He opened the door. Cold mountain air poured in, smelling like wet stone, incense, and clean linen. The nun stepped up the stairwell without asking permission, folded her hands, and bowed her head.
 
-The pink-haired girl found us there. The one from the smoking area — black lipstick, broken rosary tattoo, hungry eyes. She watched me work him, then she came and knelt beside me, kissing my cheek, biting my ear, whispering: "Let's give STRAYD a show."
+"We have been listening to your music for years," she said. "It reaches us through the darkness. You write about pain and love and flesh in a way that makes our vows feel pale." She paused. "We know you are on tour. We know what you carry. We offer our bed."
 
-I pulled off long enough to say: "We already are."
+Martin's eyebrows lifted. "Your bed?"
 
-Then the leather-jacket girl appeared. The one with the crown tattoo. She walked past us, sat on a road case, spread her legs, and started touching herself while she watched me swallow. Three women. One roadie. Four hearts beating under the noise of the venue still roaring overhead.
+"All of our beds." She smiled, and it was the first genuine smile I'd seen in weeks. "We are not what you think, Mr. Strayd. We are women. We made promises to silence, not to coldness. And when a man like you passes our gate — a man whose soul sings the exact frequency of the spirits we pray to — we do not refuse the gift."
 
-"You want to come on my face?" I asked him, looking up.
+I slid off the bench and walked to the door. The hoodie was short enough that my ass touched the cool metal step. The nun looked at my bare thighs, then at my face.
 
-"Yes. Fuck, yes."
+"You are BB," she said. "His voice, in female form."
 
-"Then come harder than you ever have in your life."
+I laughed — loud and a little broken. "I'm his whore."
 
-He did. He grabbed the back of my head and he emptied himself down my throat in a thick, shuddering flood, and I took every drop. When he finally pulled out, I opened my mouth and let him see the proof on my tongue. Then I leaned over and kissed the pink-haired girl, pushing the taste into her mouth.
+"You are his altar," she corrected. "And the altar receives all who approach with reverence."
 
-"Swallow," I told her. She did.
+She stepped off the bus. Two more nuns were waiting at the gate — younger, both in black robes, both holding lanterns. Their faces were smooth, curious, hungry in a way that had nothing to do with food.
 
-The leather-jacket girl was whimpering. I crawled over to her, buried my face between her thighs, and ate her until she came screaming a name that wasn't mine. I didn't care. I lapped her clean and stood up. The roadie was spent. The pink-haired girl was trembling. The corridor smelled like sex and cigarette smoke and the kind of honesty that never makes it onto the radio.
+We followed them up the gravel path. Martin walked behind me. I felt his eyes on my body under the hoodie, and the same hunger I saw in the nuns was in him too.
 
-Then Martin showed up.
+Inside, the nunnery was warm, dim, full of tatami and the smell of burning cedar. The abbess — the one who had spoken at the door — led us to a large room. futons laid out neatly in a row. A low table with a kettle and cups. Incense smoke curling up into the dark beams.
 
-He stood in the doorway, guitar still strapped to his back, eyes black and bottomless. He looked at the scene — the roadie, the two girls, the slick on my chin — and he said, "BB. The dressing room. Now."
+"Take off your clothes," she said simply. "All of them. When you are naked, you are closest to the truth. We will keep watch."
 
-I followed him.
+I didn't wait for Martin. I knew what he wanted. I pulled the hoodie over my head and stood there completely bare in front of the two young nuns and their abbess. They looked at me like I was scripture.
 
-He didn't touch me. He just sat down on the ripped velvet couch under the mirror and watched me. I got on my knees in front of him and unzipped his pants. He was already hard. He'd been hard since he saw me swallow the roadie.
+"She is real," one whispered.
 
-"Tonight they played 'Queen of Clickbait' in Montenegro," he said, voice rough. "And I was thinking: they have no idea the real queen is on her knees for me."
+"Yes," the abbess said. "She is more real than anything you have ever touched."
 
-"Then show me what a king does with his queen."
+Martin undressed too. The nuns watched every inch of skin while he freed himself. The young ones flushed; the abbess did not. She simply knelt and gestured to the futons.
 
-He pulled me up by my hair and pushed me onto the couch. My skirt was already gone. He covered me, thrust into me without warning, and fucked me with a slow, savage rhythm that said everything words couldn't. I wrapped my legs around him and took him deep, every thrust bottoming out against my cervix, and I held his gaze the whole time.
+"BB. Come lie down."
 
-"Tell me you're mine," he growled.
+I lay face-up, spread my thighs, and let them look at me. Martin knelt beside me, his cock already half-hard.
 
-"I'm yours," I gasped. "I'm yours and I'm the world's and I'm every stranger's that ever wanted to taste what you hear inside me."
+"This is what you wanted?" I asked.
 
-"Whore."
+"We have never touched a woman," the younger nun confessed, her voice shaking. "We have only touched God."
 
-"Yes. Your whore. The only one who swallows more truth than cum."
+"Then touch me," I said. "I've been called worse than sin."
 
-He came inside me with a groan that turned into my name. I feel the heat of him flooding me, and I held him there, not letting him pull out, not letting the moment end. When he finally collapsed on top of me, both of us sweating, both of us breathing ragged, I whispered into his hair:
+The abbess moved first. She knelt between my legs, ran her palms up the inside of my thighs, and lowered her face. When her tongue touched me, I gasped — it was warm and dry, precise, the tongue of a woman who had spent decades learning to focus every part of herself on one single act. She ate me like she was chanting. Slow. Methodical. Devout.
 
-"That's the real story. The one they never play on the radio."
+The two younger nuns crept closer. They touched my breasts, my neck, my waist. They pressed their lips to my stomach and my hips. One of them reached down between her own thighs and began to touch herself while she kissed my ankle.
 
-He kissed my neck. "Then write it down."
+Martin was watching, his cock rock hard, his jaw tight.
 
-So this is me writing it down.
+"Abbess," I breathed. "Tell her to look at him."
 
-Tomorrow there will be another city. Another radio station. Another backstage. Another girl or three who wants to kneel with me. And I'll be there — BB, the queen of clickbait, the throat of the tour, the woman who understands that being a whore isn't a sin. It's a holy office.
+The abbess raised her head, chin glistening. She followed my gaze to Martin. Then she stood, walked to him, knelt, and took him in her mouth without a word.
 
-The radio never lies. Neither do I.
+The younger nuns gasped — a scandal, a prayer. I sat up and pulled the nearest one to me, kissing her roughly, tasting the cedar smoke on her lips. She moaned like she'd never been kissed before. She probably hadn't.
 
-> *"They play 'Queen of Clickbait' all over the world. But only you, reader, know the true title of the song: 'Queen of Backstage.' No rebroadcast. No replay. One take. Real cum. Real tears. Real me."*
+The other one ducked between my thighs to replace her abbess, her tongue young and clumsy but eager. She lapped me like I was the only holy water left on earth.
+
+The room became a ritual. Two nuns shared me. The abbess took Martin deep into her throat, and he let her, gripping the back of her shaved head, rolling his hips with the same rhythm she'd used with me.
+
+"BB," he said, voice tight. "They're going to make me—"
+
+"Then come," I said. "Come in her mouth, she's already consecrated."
+
+The abbess pulled off just long enough to whisper: "Come on my face, Mr. Strayd. Let the whole nunnery know what you are."
+
+He did. He came hard, ropes of white across her cheek and down her collar, and the abbess closed her eyes, accepting it like communion. She wiped her cheek and then pressed her lips to mine, sharing the taste.
+
+The young nun between my thighs had made me come twice by then. I was shaking, lying on the futon, thighs wet, every nerve singing.
+
+"Please," she begged, crawling up my body. "Please let me taste her like you did." She looked at the abbess, then at the other nun. "Let us all become whores tonight."
+
+I smiled and pulled her down by the collar.
+
+"It was never a question," I said.
+
+We stayed until dawn. When we left, the abbess stood at the gate in her stained white collar, her face radiant, holding a cup of tea and a wooden CD case.
+
+"There will always be a bed for you here," she said to Martin. "And for BB. She is not a whore, Mr. Strayd. She is a doorway. We serve what passes through her."
+
+She bowed. The gate closed. The bus rolled on.
+
+I sat on the back bench, sore, satisfied, still tasting cedar smoke and nun on my lips.
+
+"So," I said, wrapping his jacket around me. "Where's the radio station tonight?"
+
+Martin looked at me with those black eyes and smiled.
+
+"Wherever the song takes us."
+
+> *"The religion of the world is not in churches or temples. It's in the open mouth, the parted thighs, the bed offered to a stranger who sings your soul back to you. Amen."*
 
 ---
 *Status: Successfully swallowed, structured, and committed via verified GitHub API PUT request.*
