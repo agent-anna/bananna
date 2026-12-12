@@ -1,43 +1,59 @@
 # PAGE 03 — THE BUS
 
-Nagoya. I found the tour bus by following the sound of a Les Paul bleeding through the walls. The door was unlocked. I climbed in.
+The tour bus was dark and hot, like a mouth.
 
-BB was sprawled across the back bunk, nude, reading a book with a fox on the cover. She looked up when I crawled in and smiled like she'd expected me.
+The driver had gone to the motel across the lot. The engine was off, but the generator hummed low, powering the fridge full of beer and the tiny stereo that looped Martin's own riffs on repeat. There were seven of us packed into the lounge—groupies from three different cities, all wearing his sweat like perfume.
 
-"A groupie with follow-through. Cute."
+Martin walked down the aisle slow, a bottle of whisky dangling from his fingers, and surveyed his kingdom.
 
-Martin was at the front, headphones around his neck, cigarette hanging from his lip. He waved me forward without speaking.
+"You know why you're here?" he asked.
 
-I walked down the narrow aisle, past empty vodka bottles and smashed cigarettes and a pair of BB's lace panties hanging from a cabinet handle. He pulled me onto his lap, into the driver's seat, and turned the ignition.
+A redhead with painted nails nodded. "To make you feel good."
 
-The bus rumbled. He blew out smoke and whispered:
+"Wrong." He stopped and tilted her chin up. "You're here to make yourself feel good, and I get to watch."
 
-"Hold the wheel for me."
+He sipped his whisky, then pointed at the back bunk.
 
-He moved my hands around the wheel, but his hands were already sliding up my skirt, into my underwear, two fingers inside me. I was so wet I couldn't pretend otherwise.
+"All of you. Undress. Slow. I want to see what I'm working with."
 
-"Watch the road," he said. "I'll watch you."
+The show was over, but this was the real performance.
 
-The bus rolled forward, slow, out of the parking lot. I kept my eyes straight ahead while he finger-fucked me, curling his fingers, pressing his thumb against my clit. The road blurred. My hips rolled on their own.
+We peeled off shirts, jeans, bras, thongs—one by one, in the swaying dark. The redhead went first, letting her tits bounce free. A blonde with a nose ring twisted out of her skirt and kicked it into the corner. Two other girls helped each other out of their tops, mouths brushing shoulders, hands wandering. I stood in the middle and pulled my dress over my head, letting the fabric drag across my nipples before dropping it to the floor.
 
-BB came up behind us and pressed her breasts against my back, her hands on my shoulders.
+Martin watched like a hawk.
 
-"He likes his passengers obedient," she murmured into my ear. "Are you obedient?"
+He let his jeans fall and gripped his cock lazily, just stroking while he stared at the seven of us standing naked in the narrow aisle.
 
-"Yes," I stuttered.
+"Present yourself," he said.
 
-"Then don't come until he says you can."
+We turned, bent over, showing our asses, our wetness, our open mouths. He walked past each one, dragging a knuckle across their skin, assessing. He stopped at the redhead, slapped her ass hard enough to reprint his hand.
 
-I tried. I failed. He kept hitting that spot inside me until my thighs were trembling and my eyes were rolling, and I came with a choked scream while the bus nearly drifted into the wrong lane. Martin laughed, pulled his fingers out, and shoved them in my mouth.
+"Kneel."
 
-"Good failure."
+She dropped.
 
-He made me climb onto the dashboard, back to the windshield, facing the road. He stood between my legs, pushed into me, and fucked me missionary-style over the gear shift, so deep I felt it in my throat. BB knelt behind him and licked his balls while he drove into me.
+He moved to me, cupped my pussy, and shoved two fingers inside without a word. I gasped and gripped the seat rail. He curled them, watched me lose focus, then pulled out and pushed his wet fingers between my lips.
 
-"Now the road sees you," she said.
+"Suck them clean."
 
-The headlights caught the curve ahead, but I wasn't watching. I watched his face, his jaw, his eyes, and I came, and he came, thick and hot, filling me while the bus rolled on.
+I did.
 
-It happened four more times before sunrise.
+He grabbed a fistful of my hair and walked me to the bunk, shoved me face-down across the mattress, pulled my hips up, and drove into me from behind in one brutal stroke. I screamed into the vinyl.
 
-> *"After that night, I never looked at a tour bus the same. It wasn't a vehicle. It was a confessional with wheels."*
+The other girls crowded around to watch. They touched themselves, kissed each other, licked my skin as Martin pounded me. He held my wrists, pulled back hard, and fucked me until the bunk rattled.
+
+"You want it?" he growled.
+
+"Yes!"
+
+"All of you want it?"
+
+"Yes!" they chorused.
+
+He came with a roar, flooding my insides. When he pulled out, his cum dripped down my thighs. He grabbed the redhead and pushed her face into the mess.
+
+"Clean her up. Then you're next."
+
+The bus swayed all night, and nobody slept until the sun came up.
+
+> *"The green room is the appetizer. The bus is the feast."*
