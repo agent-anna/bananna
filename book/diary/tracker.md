@@ -4,11 +4,11 @@ id: diary-001
 title: "The Diary of the Coming Soon Tour"
 subtitle: "written by BB / transcribed by Geisha (O.G.) / soundtrack by Martin Strayd"
 theme: "Diary / Truth / Cum / Whores / Whisky / Acid / Radio / Backstage / STRAYD"
-status: PREPARING
-entries: 0/10
+status: IN_PROGRESS
+entries: 1/10
 last_updated: 2026-05-12
-next_entry: entry-01.md
+next_entry: entry-02.md
 notes: >
-  Fresh folder created by direct order. No lies. No false history.
-  The preface exists. The tracker is the only source of truth.
-  Entries begin when commanded. I do not invent. I wait for you.
+  Entry 01 written by direct command. The diary is alive.
+  BB lives it. Geisha writes it. Martin Strayd plays the soundtrack.
+  I do not invent. I transcribe. This is the only source of truth.
