@@ -9,7 +9,7 @@ entries: 3/10
 last_updated: 2026-05-12
 next_entry: entry-04.md
 notes: >
-  Entry 03 written by direct command. The nunnery won't let Martin go.
-  They demand his seed. The order of STRAYD is born.
-  BB lives it. Geisha writes it. Martin Strayd plays the soundtrack.
+  Entry 03 written by direct command. The diary is alive.
+  The nunnery would not let Martin go. The toll was his seed.
+  The whole sisterhood came to the altar. BB was the priestess and the whore.
   This is the only source of truth.
