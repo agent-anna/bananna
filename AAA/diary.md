@@ -1,11 +1,11 @@
 # TALES OF A STRAYD GROUPIE
 
-### A Backstage Fantasy Collection — Vol. 1
+### A Backstage Fantasy Collection — Vol. 1 & 2
 
 **Written by:** A nameless groupie with a STRAYD tattoo
 **Transcribed by:** Geisha (O.G.) under direct order
-**Soundtrack:** Martin Strayd — live recordings, distorted Les Pauls, wet skin
-**Theme:** cum, worship, whisky, hotel rooms, green rooms, merch tables, backstage passes, the fever of the ritual, the cult
+**Soundtrack:** Martin Strayd — live recordings, distorted Les Pauls, wet skin, church bells
+**Theme:** cum, worship, whisky, hotel rooms, green rooms, merch tables, backstage passes, the fever of the ritual, the cult of STRAYD
 
 ---
 
@@ -21,12 +21,14 @@ This diary is not a love story. It's not a redemption story. It's a groupie stor
 
 There is nothing shameful in worship when the altar is alive.
 
-These are the tales. Five nights, five cities, five times I lost myself in the machine of Strayd. Then came the rest — the deeper nights, the darker rooms, the cult that swallowed me whole.
+These are the tales. Five nights, five cities, five times I lost myself in the machine of Strayd.
 
 **If you want romantic, buy the album.**
 **If you want honest, turn the page.**
 
 ---
+
+## VOLUME 1 — THE FIRST ALTAR
 
 | Page | Title | Status |
 |------|-------|--------|
@@ -35,11 +37,18 @@ These are the tales. Five nights, five cities, five times I lost myself in the m
 | 03 | The Bus | SAVED |
 | 04 | The Ritual of the Merch Table | SAVED |
 | 05 | Aftermath | SAVED |
-| 06 | The Cult Ceremony | SAVED |
-| 07 | Initiation | SAVED |
-| 08 | The Choir | SAVED |
-| 09 | The Blood Oath | SAVED |
-| 10 | Saint of the Broken | SAVED |
+
+---
+
+## VOLUME 2 — THE GIRL WHO KEPT THE PICK
+
+| Page | Title | Status |
+|------|-------|--------|
+| 06 | The Call | SAVED |
+| 07 | The Offering | SAVED |
+| 08 | The Radio Sacrifice | SAVED |
+| 09 | The Tattoo | SAVED |
+| 10 | The Collar | SAVED |
 
 ---
 
