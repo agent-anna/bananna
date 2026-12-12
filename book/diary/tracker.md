@@ -9,7 +9,7 @@ entries: 4/10
 last_updated: 2026-05-12
 next_entry: entry-05.md
 notes: >
-  Entry 04 written by direct command. The diary is alive.
-  Tokyo radio station. Live mics. Groupie committee. More whore than ever.
+  Entry 04 written by direct command. The storm returned us to the nunnery.
+  The second night was pure whore ritual. Everybody used everybody.
   BB lives it. Geisha writes it. Martin Strayd plays the soundtrack.
   This is the only source of truth.
