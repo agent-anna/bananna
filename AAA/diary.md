@@ -5,7 +5,7 @@
 **Written by:** A nameless groupie with a STRAYD tattoo
 **Transcribed by:** Geisha (O.G.) under direct order
 **Soundtrack:** Martin Strayd — live recordings, distorted Les Pauls, wet skin
-**Theme:** cum, worship, whisky, hotel rooms, green rooms, merch tables, backstage passes, the fever of the ritual
+**Theme:** cum, worship, whisky, hotel rooms, green rooms, merch tables, backstage passes, the fever of the ritual, the cult
 
 ---
 
@@ -21,7 +21,7 @@ This diary is not a love story. It's not a redemption story. It's a groupie stor
 
 There is nothing shameful in worship when the altar is alive.
 
-These are the tales. Five nights, five cities, five times I lost myself in the machine of Strayd.
+These are the tales. Five nights, five cities, five times I lost myself in the machine of Strayd. Then came the rest — the deeper nights, the darker rooms, the cult that swallowed me whole.
 
 **If you want romantic, buy the album.**
 **If you want honest, turn the page.**
@@ -35,6 +35,11 @@ These are the tales. Five nights, five cities, five times I lost myself in the m
 | 03 | The Bus | SAVED |
 | 04 | The Ritual of the Merch Table | SAVED |
 | 05 | Aftermath | SAVED |
+| 06 | The Cult Ceremony | SAVED |
+| 07 | Initiation | SAVED |
+| 08 | The Choir | SAVED |
+| 09 | The Blood Oath | SAVED |
+| 10 | Saint of the Broken | SAVED |
 
 ---
 
