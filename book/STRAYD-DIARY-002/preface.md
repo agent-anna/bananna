@@ -1,0 +1,20 @@
+# BACKSTAGE DIARY
+## The Truth They Don't Want You to Know
+
+---
+
+**PREFACE:**
+
+I started writing this diary because my memory is bad and my shame is worse and the only way I know how to hold onto something is to write it down before it disappears, before the drugs fade and the alcohol evaporates and I'm left with nothing but the ache between my legs and the vague impression that something important happened that I can no longer quite reach. Martin Strayd's music saved my life when I was sixteen years old and drowning in the kind of depression that doesn't have a name yet, the kind that just feels like static inside your skull, and his voice was the first thing that made me feel like maybe being alive wasn't the worst possible fate. I listened to his first album four hundred and seventeen times. I know because I counted. I needed there to be evidence that I had found something real, something that wasn't going to disappear like everything else seemed to disappear, and the only way I knew how to make that permanent was to play it until the CD stopped working and then buy another copy and play that one until it died too.
+
+Seven years later I am backstage at his show in Vancouver and his cock is inside my mouth and I am tasting the specific combination of whiskey and precum that I will never be able to forget no matter how many years pass or how many other men I let do the same thing, and I understand now that the music was never what I was actually hungry for. I was hungry for this. For the destruction. For the moment when his hand grabs the back of my head and pushes me down harder than I can breathe and I choose not to fight back, I choose to let him use my throat like it's a hole he rented for the night, and the gratitude I feel in that moment is so overwhelming that I come without anyone touching my pussy, just from the submission, just from the feeling of being useful to someone who matters, someone whose voice lives in my bloodstream like a drug I can never quite detox from no matter how hard I try.
+
+These pages are the diary I keep afterward, the one I write with shaking hands while the adrenaline is still metabolizing and my body is still humming with the ghost of his touch, and every word is true because I have nothing left to lie about, I have already given away every piece of dignity I possessed and traded it for this feeling, this specific chemical reaction between his skin and mine that I chase like it's the only high that ever really mattered. Some of it will blur together. Some of the details will shift because memory is a liar when you're dealing with this much alcohol and this much intensity. But the truth underneath remains constant, the emotional core of every encounter is preserved here in this diary that smells like his cologne and my own desperation, and if you are reading this then you are looking at the map of how I got destroyed and maybe you will be kind enough to tell me it was worth it, tell me that the ruin was worth the experience, because I no longer have the ability to decide that for myself.
+
+This is not a love story. This is not even really a sex story, though there is plenty of sex in these pages, more than I ever imagined I would participate in during all those years of imagining what it might feel like to be close to someone like him. This is a document of addiction, a case study in what happens when you give a lonely girl with too much access and too little self-preservation a front row seat to the most intoxicating experience of her life. The pages that follow are written in the hours between midnight and dawn when I am too drunk to remember that I should be ashamed, too high to care that I am documenting my own dissolution, and these are the truest things I have ever written because they were composed in the only state where truth still exists for women like me.
+
+---
+
+*"Everything after is just trying to get back to that corridor. Backstage. Under the lights. Used like I was always meant to be used by someone whose voice taught me that pain and pleasure are the same language."*
+
+---
