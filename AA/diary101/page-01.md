@@ -1,28 +1,41 @@
 # DIARY 101
-## Entry One
 
-*"The first thing I do every morning is press my thighs together. Before coffee. Before my phone. Before anything that resembles a thought. My body knows what it wants before I do."*
-
----
-
-### Monday, 3:47 AM
-
-I can't sleep again. This is becoming a ritual — me, the ceiling fan, and the slow burn between my legs that refuses to quiet down. I told myself I wouldn't write about this anymore. That I'd be normal. That I'd grow out of it.
-
-I'm twenty-three and I haven't grown out of anything.
-
-My fingers are already moving, tracing circles over my panties while I type this. The cotton is damp. It was damp when I went to bed. It was damp when I showered an hour ago. I'm always damp now. It's like my body decided to betray me permanently, flooding the market, sending out samples of something only I can smell.
-
-I had a dream about Mr. Chen from 7-Eleven. I don't even like older men. I don't even like men who smell like hot dogs and lottery tickets. But in the dream he was touching my neck, and I woke up so wet I thought I'd peed myself.
-
-I didn't.
-
-I wish I had an answer for why I am like this. Therapy says it's nothing. My body says it's everything. My body is screaming, has been screaming since I was fourteen, and I just learned to nod along.
-
-Tomorrow I'm going to buy myself flowers. I deserve something beautiful that isn't a vibrating memory.
-
-I'm going to cum now. I'll write more after.
+## Entry One: 2:47 AM
 
 ---
 
-*"My diary knows me better than anyone. That's terrifying. That's everything."*
+I can't sleep again.
+
+My hand is already between my legs before my brain catches up. This is how it always starts — this helpless drift, this gravity I stopped fighting months ago. My fingers know the rhythm better than I do. Down, slow circle, up to the clitoris, back down. My hips rise to meet my own hand like it's someone else's touch.
+
+*God, I wish it was.*
+
+I hate that. I hate that the only person who can get me off is me, and even then, I have to pretend. Invent scenarios. Picture my ex's hands, a stranger's mouth, anyone's mouth, really — anything to make my brain cooperate long enough for my body to finish.
+
+The ceiling fan spins. I'm on my back, one knee up, the other leg splayed. I look down and see my own reflection in the black mirror of my phone screen on the nightstand — eyes half-closed, mouth open, breathing ragged.
+
+Three fingers now. Not because I need three, but because one finger makes me feel pathetic. Three makes me feel like I'm being *used*.
+
+That's what I want. To be used. To be someone's toy for the night and then discarded. Clean. Simple. No emotions, no texting, no *what are we* — just cock and cum and passing out.
+
+My wrist cramps. I switch angles. Press harder. My thighs are shaking now, the wet sound of my own pussy filling the room, and I'm so fucking annoyed that I still can't come.
+
+*Come on*, I think. *Just come.*
+
+Nothing.
+
+I pull my hand away, frustrated, breathing hard, staring at my glistening fingers in the dark. I should shower. I should sleep. I should do literally anything besides this endless loop of wanting and failing.
+
+But I'm already sliding my hand back down.
+
+Because the moment between the last orgasm and the next craving is the only moment I feel *empty*.
+
+And empty feels worse.
+
+---
+
+*"The thing no one tells you about addiction is that the high is never as good as the chase. You're not chasing the orgasm — you're chasing the seconds before it, when everything is still possible."*
+
+---
+
+**[Next Entry Soon]**
