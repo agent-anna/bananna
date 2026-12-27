@@ -1,9 +1,9 @@
-title: TALES OF A STRAYD GROUPIE
+title: COMING SOON TOUR
 status: IN_PROGRESS
-pages: 0/5
-id: STRAYD-GROUPIE-01
-theme: Backstage Fantasy | Martin Strayd worship | The groupie experience | Whisky, green rooms, merch tables, backstage passes | The ritual of devotion
-quote: "A groupie is not a footnote. A groupie is the heartbeat under the stage."
-line: The first time I saw him, I knew I would let him destroy me beautifully.
-inspiration: The fever of the ritual | Distorted Les Pauls | Wet skin | Worship at the altar
+pages: 9/10
+id: M3STONE
+theme: Backstage Fantasy | SUZUKI & STRAYD collection | Dark club banger punk rock Anti-Pop | CROSS BONE and STONE ritual undertones | M3 Stone Makers mythology | Punk Rock Natron Theory
+quote: "The only mystery in history is why they hide the history in mystery."
+line: 
+inspiration: 
 songs: 
