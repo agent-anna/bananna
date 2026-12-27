@@ -1,25 +1,19 @@
-# THE BUS CHRONICLES — ONE
+# COMING SOON TOUR
 
-### The Bus Chronicles: Page 01
+The bus smelled like sweat, cheap whisky, and the particular musk of four men who hadn't showered in three days. We were somewhere between Memphis and wherever we were going next — the show tonight already a blur of distorted Les Pauls and a crowd that looked like they'd crawled out of a tornado and decided to make it a dance party.
 
-The tour bus smelled like old leather and spilled whiskey and the particular musk that accumulates when too many bodies share too little space with too much need and not enough hours until the next show. Twelve bunks. Seven band members. And me—the girl who started as a fan and became a noun.
+Suzuki drove. Martin owned everything. The rest of us just held on.
 
-Suzuki had claimed the back bunk first. She'd been with Martin since the second album, since before the tattoos, since before the stadiums and the particular worship that follows certain men across continents like a disease you can't cure. Only control. She knew things I didn't know. She'd earned the right to the bed.
+I found the diary in the side pocket of a seat that used to belong to our old bass player. The one who got religion in Tulsa and now works at a Christian bookstore or something equally tragic. His handwriting was careful, almost delicate — like he knew someone would eventually read this.
 
-I got the floor.
+*"Day 47 of the tour. Martin hasn't slept in four days. Suzuki says this is normal. The fans don't understand — they think it's performance. It's not. Martin exists in a state of permanent revelation. Tonight he played for two hours with his eyes closed and when he opened them the whole room felt like they'd seen god and couldn't decide if they wanted to worship or run.*
 
-But the floor had Martin, and Martin had been watching me all night with that particular intensity—the one that made me feel like a rabbit caught before the snake decided whether to eat or play.
+*Three groupies after the show. One asked if Martin was really as dangerous as the rumors said. The truth is worse. He's not dangerous. He's inevitable."*
 
-"Better get used to it," he said, patting the space beside him. "This is where the chosen ones sleep."
+I closed the book.
 
-I wasn't sure if I was chosen or chosen to break. Maybe there wasn't a difference. On STRAYD tours, the line between worship and destruction runs so thin you need a microscope to see it and a death wish to cross it.
+The road doesn't care about your feelings. The road wants everything.
 
-The bus lurched forward into the dark English countryside. The venue was an hour away. The next city. The next crowd. The next version of me being stripped down and rebuilt by hands that didn't care about my comfort—only my surrender. Suzuki poured three glasses of whisky. Handed one to Martin. Kept one for herself. And the third—she handed to me with a smile that said *welcome to the rest of your life.*
+We didn't sleep. We destroyed.
 
-Martin's hand found my throat. Suzuki's hand found my waist. And the bus kept driving into the dark while I tried to remember the girl I'd been before I walked into a Manchester Academy and met my own beautiful destruction at the green room door.
-
-She was gone. I didn't miss her.
-
----
-
-*"The road doesn't care about your feelings. The road wants everything."*
+*"Martin Strayd plays like he's trying to burn the church down and replace god with something louder."*
