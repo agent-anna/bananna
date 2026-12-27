@@ -1,19 +1,27 @@
 # COMING SOON TOUR
 
-The bus smelled like sweat, cheap whisky, and the particular musk of four men who hadn't showered in three days. We were somewhere between Memphis and wherever we were going next — the show tonight already a blur of distorted Les Pauls and a crowd that looked like they'd crawled out of a tornado and decided to make it a dance party.
+The bus smelled like sweat, bourbon, and the particular musk of too many bodies in a space built for twelve. We'd been living in it for six weeks and it had become something between a womb and a coffin — depending on the night.
 
-Suzuki drove. Martin owned everything. The rest of us just held on.
+Martin sat in the back with his Les Paul across his lap, not playing, just holding it like a rosary. Suzuki was somewhere in the middle, probably reading, probably plotting. And the rest of us? We were in various states of collapse, arousal, or regret.
 
-I found the diary in the side pocket of a seat that used to belong to our old bass player. The one who got religion in Tulsa and now works at a Christian bookstore or something equally tragic. His handwriting was careful, almost delicate — like he knew someone would eventually read this.
+I'd found the diary three days ago. Tucked inside a copy of *The Collected Poems of Suzukatto* that nobody actually read. Martin Strayd's handwriting. His actual thoughts. His actual confessions.
 
-*"Day 47 of the tour. Martin hasn't slept in four days. Suzuki says this is normal. The fans don't understand — they think it's performance. It's not. Martin exists in a state of permanent revelation. Tonight he played for two hours with his eyes closed and when he opened them the whole room felt like they'd seen god and couldn't decide if they wanted to worship or run.*
+*"Tonight I watched BB take two strangers back to the bus and didn't say a word. I wanted to watch. I always want to watch."*
 
-*Three groupies after the show. One asked if Martin was really as dangerous as the rumors said. The truth is worse. He's not dangerous. He's inevitable."*
+That's when I understood. This tour wasn't about music. It was about ritual. About what happens when you give a man like Martin Strayd unlimited access to your欲望 and your loyalty.
 
-I closed the book.
+The groupies came and went like weather patterns. The drugs were just the key that unlocked the doors we were already standing behind. And the rock and roll? That was the alibi.
 
-The road doesn't care about your feelings. The road wants everything.
+But the diary — the diary was the truth none of us were supposed to find.
+
+*"The road doesn't care about your feelings,"* Martin had written on page one. *"The road wants everything."*
+
+He was right.
+
+The next show started in four hours. I hadn't slept. Neither had anyone else.
 
 We didn't sleep. We destroyed.
 
-*"Martin Strayd plays like he's trying to burn the church down and replace god with something louder."*
+---
+
+*"Some tours are about the music. This one was about the wreckage we left behind like love letters to no one."*
